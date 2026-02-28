@@ -1,0 +1,81 @@
+{
+  "question_id": "enem2020_d2_q135",
+  "stem": {
+    "text": "Questão 135\nOs diferentes tipos de café que consumimos nem\nsempre vêm da mesma espécie de planta. As duas\nespécies de café mais utilizadas são\nCoffea canephora\ne\n. A primeira é diploide (2n = 22) e a\nCoffea arabica\nsegunda é tetraploide (2n = 44). Acredita-se que a\n. Disponível em:\nespécie tetraploide surgiu de um cruzamento natural\nentre\n.\ne\n.\n, ambas diploides,\nC\ncanephora\nC\neugenioides\nhá milhões de anos. De fato, as análises genéticas atuais\nnos cromossomos de\n.\ndetectam os alelos de\nC\narabica\nambas as origens.\nA alteração cromossômica que poderia explicar o\nsurgimento do café da espécie\n.\né:\nC\narabica\nDuplicação em uma das plantas parentais antes do\nA\ncruzamento.\nInversão durante a meiose gamética em ambas as\nB\nplantas parentais.\nSeparação desigual na meiose gamética de uma das\nC\nplantas parentais.\nFalha na separação durante a meiose gamética em\nD\nambas as plantas parentais.\nDeleções durante as primeiras mitoses zigóticas na\nE\nplanta descendente\n.\n.\nC\narabica",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 562,
+          "y": 1141,
+          "w": 936,
+          "h": 960
+        },
+        "width": 936,
+        "height": 960
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 135,
+    "page_span": [
+      15,
+      16
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 1,
+        "x": 562,
+        "y": 1141,
+        "w": 998,
+        "h": 960
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 562,
+          "y": 1141,
+          "w": 936,
+          "h": 960
+        }
+      ]
+    },
+    "source_pages": [
+      15,
+      16
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 1141,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "visual_markers_abc_not_ordered"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "visual_markers_abc_not_ordered",
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

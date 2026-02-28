@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q092",
+  "stem": {
+    "text": "A enorme quantidade de resíduos gerados pelo consumo crescente da sociedade traz para a humanidade\numa preocupação socioambiental, em especial pela quantidade de lixo produzido. Além da reciclagem e do\nreúso, pode-se melhorar ainda mais a qualidade de vida, substituindo polímeros convencionais por polímeros\nbiodegradáveis.\nEsses polímeros têm grandes vantagens socioambientais em relação aos convencionais porque\nnão são tóxicos.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "não precisam ser reciclados.",
+      "images": []
+    },
+    "B": {
+      "text": "não causam poluição ambiental quando descartados.",
+      "images": []
+    },
+    "C": {
+      "text": "são degradados em um tempo bastante menor que os convencionais.",
+      "images": []
+    },
+    "D": {
+      "text": "apresentam propriedades mecânicas semelhantes aos convencionais.",
+      "images": []
+    },
+    "E": {
+      "text": "DAVIS, J. Disponível em: http://garfield.com. Acesso em: 10 fev. 2015.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 92,
+    "page_span": [
+      2
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 2,
+        "col": 0,
+        "x": 27,
+        "y": 1921,
+        "w": 1709,
+        "h": 553
+      },
+      "options": {
+        "A": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2474,
+          "w": 1709,
+          "h": 76
+        },
+        "B": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2550,
+          "w": 1709,
+          "h": 76
+        },
+        "C": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2626,
+          "w": 1709,
+          "h": 76
+        },
+        "D": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2702,
+          "w": 1709,
+          "h": 77
+        },
+        "E": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2779,
+          "w": 1709,
+          "h": 897
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      2
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1921,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

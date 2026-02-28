@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q151",
+  "stem": {
+    "text": "Uma das Sete Maravilhas do Mundo Moderno é o\nTemplo de Kukulkán, localizado na cidade de Chichén\nItzá, no México. Geometricamente, esse templo pode\nser representado por um tronco reto de pirâmide de base\nquadrada.\nAs quantidades de cada tipo de figura plana que formam\nesse tronco de pirâmide são\n2 quadrados e 4 retângulos.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "1 retângulo e 4 triângulos isósceles.",
+      "images": []
+    },
+    "B": {
+      "text": "2 quadrados e 4 trapézios isósceles.",
+      "images": []
+    },
+    "C": {
+      "text": "1 quadrado, 3 retângulos e 2 trapézios retângulos.",
+      "images": []
+    },
+    "D": {
+      "text": "2 retângulos, 2 quadrados e 2 trapézios retângulos.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 151,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 1,
+        "x": 1384,
+        "y": 2651,
+        "w": 1345,
+        "h": 561
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3212,
+          "w": 1345,
+          "h": 83
+        },
+        "B": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3295,
+          "w": 1345,
+          "h": 82
+        },
+        "C": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3377,
+          "w": 1345,
+          "h": 83
+        },
+        "D": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3460,
+          "w": 1345,
+          "h": 83
+        },
+        "E": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3543,
+          "w": 1345,
+          "h": 133
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 2651,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q147",
+  "stem": {
+    "text": "Questão 147\nMuitos modelos atuais de veículos possuem\ncomputador de bordo. Os computadores informam em\n?\numa tela diversas variações de grandezas associadas\nao desempenho do carro, dentre elas o consumo médio\nde combustível. Um veículo, de um determinado modelo,\npode vir munido de um dos dois tipos de computadores\nde bordo:\n10 cm\n•\nTipo A: informa a quantidade\nde litro de\nX\ncombustível gasto para percorrer 100 quilômetros;\nFigura 2\n•\nTipo B: informa a quantidade de quilômetro que\no veículo é capaz de percorrer com um litro de\ncombustível.\nUm veículo utiliza o computador do Tipo A, e ao fi nal\nde uma viagem o condutor viu apresentada na tela a\ninformação “\n/100”.\nX\nCaso o seu veículo utilizasse o computador do Tipo B, o\nvalor informado na tela seria obtido pela operação",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "100\nX\nA\n∙\nX",
+      "images": []
+    },
+    "B": {
+      "text": "100\n100",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q147\\B_01.webp",
+          "bbox": {
+            "page": 19,
+            "col": 1,
+            "x": 483,
+            "y": 548,
+            "w": 1015,
+            "h": 1553
+          },
+          "width": 1015,
+          "height": 1553
+        }
+      ]
+    },
+    "C": {
+      "text": "X\n1",
+      "images": []
+    },
+    "D": {
+      "text": "X",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 147,
+    "page_span": [
+      19,
+      20
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 19,
+        "col": 1,
+        "x": 483,
+        "y": 548,
+        "w": 1077,
+        "h": 646
+      },
+      "options": {
+        "A": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 1194,
+          "w": 1077,
+          "h": 72
+        },
+        "B": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 1266,
+          "w": 1077,
+          "h": 95
+        },
+        "C": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 1361,
+          "w": 1077,
+          "h": 79
+        },
+        "D": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 1440,
+          "w": 1077,
+          "h": 72
+        },
+        "E": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 1512,
+          "w": 1077,
+          "h": -1309
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 483,
+          "y": 548,
+          "w": 1015,
+          "h": 1553
+        }
+      ]
+    },
+    "source_pages": [
+      19,
+      20
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 548,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

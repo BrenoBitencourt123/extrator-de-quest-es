@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q126",
+  "stem": {
+    "text": "Questão 126\nser detonada.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q126\\stem_01.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 406,
+          "h": 738
+        },
+        "width": 406,
+        "height": 738
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "prótons.",
+      "images": []
+    },
+    "C": {
+      "text": "elétrons.",
+      "images": []
+    },
+    "D": {
+      "text": "pósitrons.",
+      "images": []
+    },
+    "E": {
+      "text": "partículas beta.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 126,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 469,
+        "h": 401
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 604,
+          "w": 469,
+          "h": 38
+        },
+        "B": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 642,
+          "w": 469,
+          "h": 76
+        },
+        "C": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 718,
+          "w": 469,
+          "h": 77
+        },
+        "D": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 795,
+          "w": 469,
+          "h": 76
+        },
+        "E": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 871,
+          "w": 469,
+          "h": 72
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 406,
+          "h": 738
+        }
+      ]
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

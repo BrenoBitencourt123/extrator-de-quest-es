@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q113",
+  "stem": {
+    "text": "Nos desenhos animados, com frequência se vê um\npersonagem correndo na direção de um abismo, mas, ao\ninvés de cair, ele continua andando no vazio e só quando\npercebe que não há nada sob seus pés é que ele para\nde andar e cai verticalmente. No entanto, para observar\numa trajetória de queda num experimento real, pode-se\n), sobre\nlançar uma bolinha, com velocidade constante (V\n0\na superfície de uma mesa e verificar o seu movimento de\nqueda até o chão.\nQual figura melhor representa a trajetória de queda da bolinha?\nV\n0\nMesa",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q113\\A_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 0,
+            "x": 404,
+            "y": 1126,
+            "w": 579,
+            "h": 405
+          },
+          "width": 579,
+          "height": 405
+        }
+      ]
+    },
+    "B": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": []
+    },
+    "C": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": []
+    },
+    "D": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": []
+    },
+    "E": {
+      "text": "Solo",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 113,
+    "page_span": [
+      9
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 915
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 0,
+          "x": 27,
+          "y": 1271,
+          "w": 1357,
+          "h": 510
+        },
+        "B": {
+          "page": 9,
+          "col": 0,
+          "x": 27,
+          "y": 1781,
+          "w": 1357,
+          "h": 510
+        },
+        "C": {
+          "page": 9,
+          "col": 0,
+          "x": 27,
+          "y": 2291,
+          "w": 1357,
+          "h": 510
+        },
+        "D": {
+          "page": 9,
+          "col": 0,
+          "x": 27,
+          "y": 2801,
+          "w": 1357,
+          "h": 509
+        },
+        "E": {
+          "page": 9,
+          "col": 0,
+          "x": 27,
+          "y": 3310,
+          "w": 1357,
+          "h": 366
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 404,
+          "y": 1126,
+          "w": 579,
+          "h": 405
+        }
+      ]
+    },
+    "source_pages": [
+      9
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

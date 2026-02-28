@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q147",
+  "stem": {
+    "text": "Muitos modelos atuais de veículos possuem\ncomputador de bordo. Os computadores informam em\numa tela diversas variações de grandezas associadas\nao desempenho do carro, dentre elas o consumo médio\nde combustível. Um veículo, de um determinado modelo,\npode vir munido de um dos dois tipos de computadores\nde bordo:\n•\nTipo A: informa a quantidade\nde litro de\nX\ncombustível gasto para percorrer 100 quilômetros;\n•\nTipo B: informa a quantidade de quilômetro que\no veículo é capaz de percorrer com um litro de\ncombustível.\nUm veículo utiliza o computador do Tipo A, e ao fi nal\nde uma viagem o condutor viu apresentada na tela a\ninformação “\n/100”.\nX\nCaso o seu veículo utilizasse o computador do Tipo B, o\nvalor informado na tela seria obtido pela operação\n100\nX",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "∙\nX",
+      "images": []
+    },
+    "B": {
+      "text": "100\n100",
+      "images": []
+    },
+    "C": {
+      "text": "X\n1",
+      "images": []
+    },
+    "D": {
+      "text": "X\n1\nX",
+      "images": []
+    },
+    "E": {
+      "text": "∙",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 147,
+    "page_span": [
+      19
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 19,
+        "col": 1,
+        "x": 1384,
+        "y": 960,
+        "w": 1345,
+        "h": 1166
+      },
+      "options": {
+        "A": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 2126,
+          "w": 1345,
+          "h": 125
+        },
+        "B": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 2251,
+          "w": 1345,
+          "h": 166
+        },
+        "C": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 2417,
+          "w": 1345,
+          "h": 139
+        },
+        "D": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 2556,
+          "w": 1345,
+          "h": 125
+        },
+        "E": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 2681,
+          "w": 1345,
+          "h": 995
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      19
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 960,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

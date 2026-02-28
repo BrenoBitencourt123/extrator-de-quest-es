@@ -1,0 +1,342 @@
+{
+  "question_id": "enem2020_d2_q176",
+  "stem": {
+    "text": "formando assim um sólido rígido, como ilustrado na figura.\nplanos quadriculados perpendiculares entre si, durante sua descida.\nplanos citados, durante sua descida é",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q176\\stem_01.webp",
+        "bbox": {
+          "page": 30,
+          "col": 0,
+          "x": 144,
+          "y": 363,
+          "w": 833,
+          "h": 227
+        },
+        "width": 833,
+        "height": 227
+      },
+      {
+        "path": "assets\\enem2020_d2_q176\\stem_02.webp",
+        "bbox": {
+          "page": 30,
+          "col": 0,
+          "x": 229,
+          "y": 1261,
+          "w": 724,
+          "h": 64
+        },
+        "width": 724,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q176\\stem_03.webp",
+        "bbox": {
+          "page": 30,
+          "col": 0,
+          "x": 931,
+          "y": 1418,
+          "w": 46,
+          "h": 54
+        },
+        "width": 46,
+        "height": 54
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q176\\A_01.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 278,
+            "y": 1597,
+            "w": 620,
+            "h": 621
+          },
+          "width": 620,
+          "height": 621
+        },
+        {
+          "path": "assets\\enem2020_d2_q176\\A_02.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 165,
+            "y": 1880,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "B": {
+      "text": "B",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q176\\B_01.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 278,
+            "y": 2257,
+            "w": 620,
+            "h": 623
+          },
+          "width": 620,
+          "height": 623
+        },
+        {
+          "path": "assets\\enem2020_d2_q176\\B_02.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 165,
+            "y": 2541,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "C": {
+      "text": "Em um jogo desenvolvido para uso no computador, objetos tridimensionais vão descendo do alto da tela até\nalcançarem o plano da base. O usuário pode mover ou girar cada objeto durante sua descida para posicioná-lo\nconvenientemente no plano horizontal. Um desses objetos é formado pela justaposição de quatro cubos idênticos,\nPara facilitar a movimentação do objeto pelo usuário, o programa projeta ortogonalmente esse sólido em três\nA figura que apresenta uma possível posição desse sólido, com suas respectivas projeções ortogonais sobre os três",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q176\\C_01.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 278,
+            "y": 2918,
+            "w": 620,
+            "h": 621
+          },
+          "width": 620,
+          "height": 621
+        },
+        {
+          "path": "assets\\enem2020_d2_q176\\C_02.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 165,
+            "y": 3201,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "D": {
+      "text": "D",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q176\\D_01.webp",
+          "bbox": {
+            "page": 30,
+            "col": 1,
+            "x": 1389,
+            "y": 1597,
+            "w": 729,
+            "h": 621
+          },
+          "width": 729,
+          "height": 621
+        }
+      ]
+    },
+    "E": {
+      "text": "E",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q176\\E_01.webp",
+          "bbox": {
+            "page": 30,
+            "col": 1,
+            "x": 1389,
+            "y": 2257,
+            "w": 729,
+            "h": 622
+          },
+          "width": 729,
+          "height": 622
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 176,
+    "page_span": [
+      30
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 30,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 950,
+        "h": 1531
+      },
+      "options": {
+        "A": {
+          "page": 30,
+          "col": 0,
+          "x": 27,
+          "y": 1887,
+          "w": 950,
+          "h": 661
+        },
+        "B": {
+          "page": 30,
+          "col": 0,
+          "x": 27,
+          "y": 2548,
+          "w": 950,
+          "h": 660
+        },
+        "C": {
+          "page": 30,
+          "col": 0,
+          "x": 27,
+          "y": 3208,
+          "w": 950,
+          "h": 468
+        },
+        "D": {
+          "page": 30,
+          "col": 1,
+          "x": 977,
+          "y": 1887,
+          "w": 1752,
+          "h": 661
+        },
+        "E": {
+          "page": 30,
+          "col": 1,
+          "x": 977,
+          "y": 2548,
+          "w": 1752,
+          "h": 1128
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 363,
+          "w": 833,
+          "h": 227
+        },
+        {
+          "role": "stem",
+          "x": 229,
+          "y": 1261,
+          "w": 724,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 931,
+          "y": 1418,
+          "w": 46,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 278,
+          "y": 1597,
+          "w": 620,
+          "h": 621
+        },
+        {
+          "role": "A",
+          "x": 165,
+          "y": 1880,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 278,
+          "y": 2257,
+          "w": 620,
+          "h": 623
+        },
+        {
+          "role": "B",
+          "x": 165,
+          "y": 2541,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 278,
+          "y": 2918,
+          "w": 620,
+          "h": 621
+        },
+        {
+          "role": "C",
+          "x": 165,
+          "y": 3201,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 1389,
+          "y": 1597,
+          "w": 729,
+          "h": 621
+        },
+        {
+          "role": "E",
+          "x": 1389,
+          "y": 2257,
+          "w": 729,
+          "h": 622
+        }
+      ]
+    },
+    "source_pages": [
+      30
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 21 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 21 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

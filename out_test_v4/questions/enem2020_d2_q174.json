@@ -1,0 +1,258 @@
+{
+  "question_id": "enem2020_d2_q174",
+  "stem": {
+    "text": "O fenômeno das manifestações populares de massa traz à discussão como estimar o número de pessoas\npresentes nesse tipo de evento. Uma metodologia usada é: no momento do ápice do evento, é feita uma foto aérea\nda via pública principal na área ocupada, bem como das vias afl uentes que apresentem aglomerações de pessoas\nque acessam a via principal. A foto é sobreposta por um mapa virtual das vias, ambos na mesma escala, fazendo-se\num esboço geométrico da situação. Em seguida, subdivide-se o espaço total em trechos, quantifi cando a densidade,\nda seguinte forma:\n•\n4 pessoas por metro quadrado, se elas estiverem andando em uma mesma direção;\n•\n5 pessoas por metro quadrado, se elas estiverem se movimentando sem deixar o local;\n•\n6 pessoas por metro quadrado, se elas estiverem paradas.\nÉ feito, então, o cálculo do total de pessoas, considerando os diversos trechos, e desconta-se daí 1 000 pessoas\npara cada carro de som fotografado.\nCom essa metodologia, procederam-se aos cálculos para estimar o número de participantes na manifestação cujo\nesboço geométrico é dado na fi gura. Há três trechos na via principal:\n,\ne\nMN\nNO\nda principal:\n.\nQR\n30 m\nQ\n100 m\nM\nN\nO\nP\nR\nVia\n30 m\nprincipal\n100 m\n300 m\n200 m\nObs\n.: a figura não está em escala (considere as medidas dadas).\nSegundo a metodologia descrita, o número estimado de pessoas presentes a essa manifestação foi igual a\n110 000.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q174\\stem_01.webp",
+        "bbox": {
+          "page": 28,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 368,
+          "h": 127
+        },
+        "width": 368,
+        "height": 127
+      },
+      {
+        "path": "assets\\enem2020_d2_q174\\stem_02.webp",
+        "bbox": {
+          "page": 28,
+          "col": 0,
+          "x": 519,
+          "y": 435,
+          "w": 726,
+          "h": 121
+        },
+        "width": 726,
+        "height": 121
+      },
+      {
+        "path": "assets\\enem2020_d2_q174\\stem_03.webp",
+        "bbox": {
+          "page": 28,
+          "col": 0,
+          "x": 1224,
+          "y": 436,
+          "w": 631,
+          "h": 111
+        },
+        "width": 631,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q174\\stem_04.webp",
+        "bbox": {
+          "page": 28,
+          "col": 0,
+          "x": 144,
+          "y": 550,
+          "w": 1711,
+          "h": 233
+        },
+        "width": 1711,
+        "height": 233
+      },
+      {
+        "path": "assets\\enem2020_d2_q174\\stem_05.webp",
+        "bbox": {
+          "page": 28,
+          "col": 0,
+          "x": 144,
+          "y": 1040,
+          "w": 1711,
+          "h": 313
+        },
+        "width": 1711,
+        "height": 313
+      },
+      {
+        "path": "assets\\enem2020_d2_q174\\stem_06.webp",
+        "bbox": {
+          "page": 28,
+          "col": 0,
+          "x": 162,
+          "y": 1391,
+          "w": 1693,
+          "h": 725
+        },
+        "width": 1693,
+        "height": 725
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "104 000.",
+      "images": []
+    },
+    "B": {
+      "text": "93 000.",
+      "images": []
+    },
+    "C": {
+      "text": "92 000.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q174\\C_01.webp",
+          "bbox": {
+            "page": 28,
+            "col": 0,
+            "x": 146,
+            "y": 2378,
+            "w": 279,
+            "h": 330
+          },
+          "width": 279,
+          "height": 330
+        }
+      ]
+    },
+    "D": {
+      "text": "87 000.",
+      "images": []
+    },
+    "E": {
+      "text": ", e um trecho numa via afl uente\nOP\nLegenda:\nAndando em uma\nou\nmesma direção\nMovimentando sem\ndeixar o local\nParado\nCarro de som",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 174,
+    "page_span": [
+      28
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 28,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1828,
+        "h": 2029
+      },
+      "options": {
+        "A": {
+          "page": 28,
+          "col": 0,
+          "x": 27,
+          "y": 2385,
+          "w": 1828,
+          "h": 67
+        },
+        "B": {
+          "page": 28,
+          "col": 0,
+          "x": 27,
+          "y": 2452,
+          "w": 1828,
+          "h": 67
+        },
+        "C": {
+          "page": 28,
+          "col": 0,
+          "x": 27,
+          "y": 2519,
+          "w": 1828,
+          "h": 66
+        },
+        "D": {
+          "page": 28,
+          "col": 0,
+          "x": 27,
+          "y": 2585,
+          "w": 1828,
+          "h": 67
+        },
+        "E": {
+          "page": 28,
+          "col": 0,
+          "x": 27,
+          "y": 2652,
+          "w": 1828,
+          "h": 1024
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 368,
+          "h": 127
+        },
+        {
+          "role": "stem",
+          "x": 519,
+          "y": 435,
+          "w": 726,
+          "h": 121
+        },
+        {
+          "role": "stem",
+          "x": 1224,
+          "y": 436,
+          "w": 631,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 550,
+          "w": 1711,
+          "h": 233
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1040,
+          "w": 1711,
+          "h": 313
+        },
+        {
+          "role": "stem",
+          "x": 162,
+          "y": 1391,
+          "w": 1693,
+          "h": 725
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 2378,
+          "w": 279,
+          "h": 330
+        }
+      ]
+    },
+    "source_pages": [
+      28
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 7 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 7 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

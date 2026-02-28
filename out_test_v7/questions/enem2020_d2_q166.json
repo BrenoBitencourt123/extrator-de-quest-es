@@ -1,0 +1,154 @@
+{
+  "question_id": "enem2020_d2_q166",
+  "stem": {
+    "text": "O consumo de espumantes no Brasil tem\naumentado nos últimos anos. Uma das etapas do\nseu processo de produção consiste no envasamento\nda bebida em garrafas semelhantes às da imagem.\nNesse processo, a vazão do líquido no interior da\ngarrafa é constante e cessa quando atinge o nível de\nenvasamento.\nNível de envasamento\nda garrafa\nQual esboço de gráfi co melhor representa a variação da\naltura do líquido em função do tempo, na garrafa indicada\nna imagem?\naltura",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "0\ntempo\naltura",
+      "images": []
+    },
+    "B": {
+      "text": "0\ntempo\naltura",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q166\\B_01.webp",
+          "bbox": {
+            "page": 25,
+            "col": 1,
+            "x": 1515,
+            "y": 554,
+            "w": 487,
+            "h": 1594
+          },
+          "width": 487,
+          "height": 1594
+        }
+      ]
+    },
+    "C": {
+      "text": "0\ntempo\naltura",
+      "images": []
+    },
+    "D": {
+      "text": "0\ntempo\naltura",
+      "images": []
+    },
+    "E": {
+      "text": "0\ntempo",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q166\\E_01.webp",
+          "bbox": {
+            "page": 25,
+            "col": 1,
+            "x": 1518,
+            "y": 2177,
+            "w": 473,
+            "h": 374
+          },
+          "width": 473,
+          "height": 374
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 166,
+    "page_span": [
+      25
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 25,
+        "col": 0,
+        "x": 27,
+        "y": 1742,
+        "w": 1357,
+        "h": 1934
+      },
+      "options": {
+        "A": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 722,
+          "w": 1345,
+          "h": 406
+        },
+        "B": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 1128,
+          "w": 1345,
+          "h": 406
+        },
+        "C": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 1534,
+          "w": 1345,
+          "h": 406
+        },
+        "D": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 1940,
+          "w": 1345,
+          "h": 405
+        },
+        "E": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 2345,
+          "w": 1345,
+          "h": 211
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 1515,
+          "y": 554,
+          "w": 487,
+          "h": 1594
+        },
+        {
+          "role": "E",
+          "x": 1518,
+          "y": 2177,
+          "w": 473,
+          "h": 374
+        }
+      ]
+    },
+    "source_pages": [
+      25
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1742,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

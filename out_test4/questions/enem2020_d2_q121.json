@@ -1,0 +1,182 @@
+{
+  "question_id": "enem2020_d2_q121",
+  "stem": {
+    "text": "Questão 121\nEm uma aula sobre metabolismo energético,\nfoi apresentado um experimento clássico realizado\npor Engelmann. Um recipiente contendo bactérias\naeróbias e uma alga verde filamentosa foi submetido\nà iluminação de uma fonte de luz, representada\npelo microespectro. Após a explicação, um aluno\nesquematizou na lousa o resultado do referido\nexperimento.\nBactérias aeróbias\nFilamento de alga verde\nVermelho\nAmarelo\nVioleta\nVerde\nAzul\nAnil\nMicroespectro\nConsiderando a figura, a faixa do microespectro em que a\nalga possui maior taxa de realização fotossintética é a do:",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_01.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1397,
+          "y": 1823,
+          "w": 1216,
+          "h": 611
+        },
+        "width": 1216,
+        "height": 611
+      },
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_02.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1426,
+          "y": 2476,
+          "w": 1129,
+          "h": 582
+        },
+        "width": 1129,
+        "height": 582
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Anil.",
+      "images": []
+    },
+    "B": {
+      "text": "Verde.",
+      "images": []
+    },
+    "C": {
+      "text": "Violeta.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q121\\C_01.webp",
+          "bbox": {
+            "page": 11,
+            "col": 1,
+            "x": 1400,
+            "y": 3221,
+            "w": 308,
+            "h": 374
+          },
+          "width": 308,
+          "height": 374
+        }
+      ]
+    },
+    "D": {
+      "text": "Amarelo.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 121,
+    "page_span": [
+      11,
+      12
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 11,
+        "col": 1,
+        "x": 1384,
+        "y": 1815,
+        "w": 1345,
+        "h": 1393
+      },
+      "options": {
+        "A": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3208,
+          "w": 1345,
+          "h": 78
+        },
+        "B": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3286,
+          "w": 1345,
+          "h": 78
+        },
+        "C": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3364,
+          "w": 1345,
+          "h": 77
+        },
+        "D": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3441,
+          "w": 1345,
+          "h": 78
+        },
+        "E": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3519,
+          "w": 1345,
+          "h": -3163
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 1823,
+          "w": 1216,
+          "h": 611
+        },
+        {
+          "role": "stem",
+          "x": 1426,
+          "y": 2476,
+          "w": 1129,
+          "h": 582
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3221,
+          "w": 308,
+          "h": 374
+        }
+      ]
+    },
+    "source_pages": [
+      11,
+      12
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1815,
+      "w": 397,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

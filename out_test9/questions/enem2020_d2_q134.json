@@ -1,0 +1,137 @@
+{
+  "question_id": "enem2020_d2_q134",
+  "stem": {
+    "text": "de um lote de quatro moedas A, B, C e D fabricadas\nsupostamente de 100% cobre e massas 26 g, 27 g, 10 g\ne 36 g, respectivamente. Com o objetivo de testar a\ndensidade das moedas, foi realizado um procedimento\nem que elas foram sequencialmente inseridas em uma\nproveta contendo 5 mL de água, conforme esquematizado.\n16\nVolume de água (mL)\n14\n12\n10\n8\nD\n6\nC\nC\nB\nB\n4\nB\n2\nA\nA\nA\nA\nProveta Proveta Proveta Proveta Proveta\nCom base nos dados obtidos, o investidor adquiriu as moedas",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "e B.",
+      "images": []
+    },
+    "B": {
+      "text": "A e C.",
+      "images": []
+    },
+    "C": {
+      "text": "B e C.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q134\\C_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1400,
+            "y": 1660,
+            "w": 229,
+            "h": 329
+          },
+          "width": 229,
+          "height": 329
+        }
+      ]
+    },
+    "D": {
+      "text": "B e D.",
+      "images": []
+    },
+    "E": {
+      "text": "C e D.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 134,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 2996,
+        "w": 1357,
+        "h": -1349
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1647,
+          "w": 1345,
+          "h": 66
+        },
+        "B": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1713,
+          "w": 1345,
+          "h": 67
+        },
+        "C": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1780,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1847,
+          "w": 1345,
+          "h": 66
+        },
+        "E": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1913,
+          "w": 1345,
+          "h": 84
+        }
+      },
+      "images": [
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 1660,
+          "w": 229,
+          "h": 329
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2996,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 34 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 34 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

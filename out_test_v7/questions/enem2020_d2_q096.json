@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q096",
+  "stem": {
+    "text": "A sacarase (ou invertase) é uma enzima que atua no\nintestino humano hidrolisando o dissacarídeo sacarose\nnos monossacarídeos glicose e frutose. Em um estudo\nH\nO\n),\ncinético da reação de hidrólise da sacarose (C\n12\n22\n11\nforam dissolvidos 171 g de sacarose em 500 mL de\nágua. Observou-se que, a cada 100 minutos de reação,\na concentração de sacarose foi reduzida à metade,\nqualquer que fosse o momento escolhido como tempo\ninicial. As massas molares dos elementos H, C e O são\n, respectivamente.\niguais a 1, 12 e 16 g mol\n−1\nQual é a concentração de sacarose depois de 400 minutos\ndo início da reação de hidrólise?\n2,50 × 10\nmol L\n−3\n−1",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "6,25 × 10\nmol L\n−2\n−1",
+      "images": []
+    },
+    "B": {
+      "text": "1,25 × 10\nmol L\n−1\n−1",
+      "images": []
+    },
+    "C": {
+      "text": "2,50 × 10\nmol L\n−1\n−1",
+      "images": []
+    },
+    "D": {
+      "text": "4,27 × 10\nmol L\n−1\n−1",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 96,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 0,
+        "x": 27,
+        "y": 1527,
+        "w": 1357,
+        "h": 830
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2357,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2424,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2491,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2557,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2624,
+          "w": 1357,
+          "h": 1052
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1527,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

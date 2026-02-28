@@ -1,0 +1,173 @@
+{
+  "question_id": "enem2020_d2_q095",
+  "stem": {
+    "text": "A fragmentação dos hábitats é caracterizada pela\nformação de ilhas da paisagem original, circundadas\npor áreas transformadas. Esse tipo de interferência no\nambiente ameaça a biodiversidade. Imagine que uma\npopulação de onças foi isolada em uma mata pequena.\nElas se extinguiriam mesmo sem terem sido abatidas.\nDiversos componentes da ilha de hábitat, como o\ntamanho, a heterogeneidade, o seu entorno, a sua\nconectividade e o efeito de borda são determinantes para\na persistência ou não das espécies originais.\nUma medida que auxilia na conservação da biodiversidade\nnas ilhas mencionadas no texto compreende a\nformação de micro-hábitats.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q095\\stem_01.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 1366,
+          "y": 430,
+          "w": 18,
+          "h": 1091
+        },
+        "width": 18,
+        "height": 1091
+      },
+      {
+        "path": "assets\\enem2020_d2_q095\\stem_02.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 143,
+          "y": 437,
+          "w": 1216,
+          "h": 463
+        },
+        "width": 1216,
+        "height": 463
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "ampliação do efeito de borda.",
+      "images": []
+    },
+    "B": {
+      "text": "construção de corredores ecológicos.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q095\\B_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 0,
+            "x": 146,
+            "y": 1171,
+            "w": 62,
+            "h": 350
+          },
+          "width": 62,
+          "height": 350
+        }
+      ]
+    },
+    "C": {
+      "text": "promoção da sucessão ecológica.",
+      "images": []
+    },
+    "D": {
+      "text": "introdução de novas espécies de animais e vegetais.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 95,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 0,
+        "x": 27,
+        "y": 430,
+        "w": 1357,
+        "h": 803
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1178,
+          "w": 1357,
+          "h": 127
+        },
+        "B": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1250,
+          "w": 1357,
+          "h": 127
+        },
+        "C": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1322,
+          "w": 1357,
+          "h": 127
+        },
+        "D": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1394,
+          "w": 1357,
+          "h": 127
+        },
+        "E": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1466,
+          "w": 1357,
+          "h": 49
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 430,
+          "w": 18,
+          "h": 1091
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 437,
+          "w": 1216,
+          "h": 463
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 1171,
+          "w": 62,
+          "h": 350
+        }
+      ]
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

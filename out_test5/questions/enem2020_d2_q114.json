@@ -1,0 +1,793 @@
+{
+  "question_id": "enem2020_d2_q114",
+  "stem": {
+    "text": "Questão 114\nDois engenheiros estão verificando se uma cavidade\nperfurada no solo está de acordo com o planejamento\nde uma obra, cuja profundidade requerida é de 30 m.\nO teste é feito por um dispositivo denominado oscilador\nde áudio de frequência variável, que permite relacionar\na profundidade com os valores da frequência de duas\nressonâncias consecutivas, assim como em um tubo\nsonoro fechado. A menor frequência de ressonância que\no aparelho mediu foi 135 Hz. Considere que a velocidade\ndo som dentro da cavidade perfurada é de 360 m s\n.\n-\n1\nSe a profundidade estiver de acordo com o projeto, qual\nserá o valor da próxima frequência de ressonância que\nserá medida?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_01.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 363,
+          "w": 302,
+          "h": 59
+        },
+        "width": 302,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_02.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 498,
+          "w": 217,
+          "h": 64
+        },
+        "width": 217,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_03.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1696,
+          "y": 499,
+          "w": 453,
+          "h": 54
+        },
+        "width": 453,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_04.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2314,
+          "y": 499,
+          "w": 299,
+          "h": 63
+        },
+        "width": 299,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_05.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1623,
+          "y": 508,
+          "w": 68,
+          "h": 45
+        },
+        "width": 68,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_06.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1827,
+          "y": 508,
+          "w": 432,
+          "h": 120
+        },
+        "width": 432,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_07.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 565,
+          "w": 69,
+          "h": 54
+        },
+        "width": 69,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_08.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1587,
+          "y": 565,
+          "w": 232,
+          "h": 63
+        },
+        "width": 232,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_09.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2126,
+          "y": 565,
+          "w": 412,
+          "h": 63
+        },
+        "width": 412,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_10.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1474,
+          "y": 574,
+          "w": 106,
+          "h": 45
+        },
+        "width": 106,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_11.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2545,
+          "y": 574,
+          "w": 65,
+          "h": 44
+        },
+        "width": 65,
+        "height": 44
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_12.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 631,
+          "w": 51,
+          "h": 55
+        },
+        "width": 51,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_13.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1572,
+          "y": 631,
+          "w": 149,
+          "h": 55
+        },
+        "width": 149,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_14.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1890,
+          "y": 632,
+          "w": 725,
+          "h": 63
+        },
+        "width": 725,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_15.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1451,
+          "y": 633,
+          "w": 120,
+          "h": 53
+        },
+        "width": 120,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_16.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1676,
+          "y": 641,
+          "w": 238,
+          "h": 120
+        },
+        "width": 238,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_17.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 698,
+          "w": 276,
+          "h": 54
+        },
+        "width": 276,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_18.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1917,
+          "y": 698,
+          "w": 191,
+          "h": 60
+        },
+        "width": 191,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_19.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2113,
+          "y": 698,
+          "w": 502,
+          "h": 63
+        },
+        "width": 502,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_20.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1447,
+          "y": 764,
+          "w": 292,
+          "h": 64
+        },
+        "width": 292,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_21.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2175,
+          "y": 764,
+          "w": 238,
+          "h": 64
+        },
+        "width": 238,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_22.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1927,
+          "y": 765,
+          "w": 243,
+          "h": 54
+        },
+        "width": 243,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_23.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2419,
+          "y": 765,
+          "w": 194,
+          "h": 54
+        },
+        "width": 194,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_24.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1745,
+          "y": 774,
+          "w": 177,
+          "h": 45
+        },
+        "width": 177,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_25.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 832,
+          "w": 760,
+          "h": 60
+        },
+        "width": 760,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_26.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2504,
+          "y": 832,
+          "w": 109,
+          "h": 54
+        },
+        "width": 109,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_27.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2173,
+          "y": 841,
+          "w": 318,
+          "h": 45
+        },
+        "width": 318,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_28.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 1111,
+          "w": 115,
+          "h": 55
+        },
+        "width": 115,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_29.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2507,
+          "y": 1112,
+          "w": 104,
+          "h": 63
+        },
+        "width": 104,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_30.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1932,
+          "y": 1177,
+          "w": 238,
+          "h": 64
+        },
+        "width": 238,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_31.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 1178,
+          "w": 532,
+          "h": 63
+        },
+        "width": 532,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_32.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2172,
+          "y": 1178,
+          "w": 441,
+          "h": 63
+        },
+        "width": 441,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q114\\stem_33.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 1244,
+          "w": 303,
+          "h": 55
+        },
+        "width": 303,
+        "height": 55
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "137 Hz.",
+      "images": []
+    },
+    "B": {
+      "text": "138 Hz.",
+      "images": []
+    },
+    "C": {
+      "text": "141 Hz.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q114\\C_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 1,
+            "x": 1400,
+            "y": 1334,
+            "w": 258,
+            "h": 320
+          },
+          "width": 258,
+          "height": 320
+        }
+      ]
+    },
+    "D": {
+      "text": "144 Hz.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 114,
+    "page_span": [
+      9
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 965
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1321,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1388,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1454,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1521,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1588,
+          "w": 1345,
+          "h": 66
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 363,
+          "w": 302,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 498,
+          "w": 217,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1696,
+          "y": 499,
+          "w": 453,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2314,
+          "y": 499,
+          "w": 299,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1623,
+          "y": 508,
+          "w": 68,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1827,
+          "y": 508,
+          "w": 432,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 565,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1587,
+          "y": 565,
+          "w": 232,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2126,
+          "y": 565,
+          "w": 412,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1474,
+          "y": 574,
+          "w": 106,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2545,
+          "y": 574,
+          "w": 65,
+          "h": 44
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 631,
+          "w": 51,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1572,
+          "y": 631,
+          "w": 149,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1890,
+          "y": 632,
+          "w": 725,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1451,
+          "y": 633,
+          "w": 120,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1676,
+          "y": 641,
+          "w": 238,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 698,
+          "w": 276,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1917,
+          "y": 698,
+          "w": 191,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2113,
+          "y": 698,
+          "w": 502,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1447,
+          "y": 764,
+          "w": 292,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 2175,
+          "y": 764,
+          "w": 238,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1927,
+          "y": 765,
+          "w": 243,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2419,
+          "y": 765,
+          "w": 194,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1745,
+          "y": 774,
+          "w": 177,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 832,
+          "w": 760,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2504,
+          "y": 832,
+          "w": 109,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2173,
+          "y": 841,
+          "w": 318,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1111,
+          "w": 115,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 2507,
+          "y": 1112,
+          "w": 104,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1932,
+          "y": 1177,
+          "w": 238,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1178,
+          "w": 532,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2172,
+          "y": 1178,
+          "w": 441,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1244,
+          "w": 303,
+          "h": 55
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 1334,
+          "w": 258,
+          "h": 320
+        }
+      ]
+    },
+    "source_pages": [
+      9
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 395,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

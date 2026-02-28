@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q108",
+  "stem": {
+    "text": "Na indústria farmacêutica, é muito comum o emprego\nde substâncias de revestimento em medicamentos de uso\noral, pois trazem uma série de benefícios como alteração de\nsabor em medicamentos que tenham gosto ruim, melhoria\nda assimilação do composto, entre outras ações. Alguns\ncompostos poliméricos à base do polissacarídeo celulose\nsão utilizados para garantir que o fármaco somente seja\nliberado quando em contato com soluções aquosas cujo pH\nse encontre próximo da faixa da neutralidade.\nBORTOLINI, K.\n. Análise de perfil de dissolução de cápsulas gastrorresistentes\net al\nutilizando polímeros industriais com aplicação em farmácias magistrais.\nRevista da Unifebe\n, n. 12, 2013 (adaptado).\nQual é a finalidade do uso desse revestimento à base de\ncelulose?\nDiminuir a absorção do princípio ativo no intestino.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Impedir que o fármaco seja solubilizado no intestino.",
+      "images": []
+    },
+    "B": {
+      "text": "Garantir que o fármaco não seja afetado pelas",
+      "images": []
+    },
+    "C": {
+      "text": "secreções gástricas.\nPermitir a liberação do princípio ativo pela ação das",
+      "images": []
+    },
+    "D": {
+      "text": "amilases salivares.\nFacilitar a liberação do fármaco pela ação dos sais",
+      "images": []
+    },
+    "E": {
+      "text": "biliares sobre o revestimento.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 108,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 864
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1220,
+          "w": 1357,
+          "h": 66
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1286,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1353,
+          "w": 1357,
+          "h": 133
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1486,
+          "w": 1357,
+          "h": 133
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1619,
+          "w": 1357,
+          "h": 127
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

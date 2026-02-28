@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q170",
+  "stem": {
+    "text": "Antônio, Joaquim e José são sócios de uma\nempresa cujo capital é dividido, entre os três, em\npartes proporcionais a: 4, 6 e 6, respectivamente. Com\na intenção de igualar a participação dos três sócios no\ncapital da empresa, Antônio pretende adquirir uma fração\ndo capital de cada um dos outros dois sócios.\nA fração do capital de cada sócio que Antônio deverá\nadquirir é\n1",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "2\n1",
+      "images": []
+    },
+    "B": {
+      "text": "3\n1",
+      "images": []
+    },
+    "C": {
+      "text": "9\n2",
+      "images": []
+    },
+    "D": {
+      "text": "3\n4",
+      "images": []
+    },
+    "E": {
+      "text": "3",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 170,
+    "page_span": [
+      26
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 26,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 581
+      },
+      "options": {
+        "A": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 937,
+          "w": 1345,
+          "h": 163
+        },
+        "B": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1100,
+          "w": 1345,
+          "h": 148
+        },
+        "C": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1248,
+          "w": 1345,
+          "h": 148
+        },
+        "D": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1396,
+          "w": 1345,
+          "h": 148
+        },
+        "E": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1544,
+          "w": 1345,
+          "h": 116
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      26
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "question_id": "enem2020_d2_q129",
+  "stem": {
+    "text": "Questão 129\nEm uma pesquisa estão sendo testados\ncinco quimioterápicos quanto à sua capacidade\nantitumoral. No entanto, para o tratamento de\npacientes, sabe-se que é necessário verificar também\no quanto cada composto agride células normais. Para o\nexperimento, partiu-se de cultivos de células tumorais\n(colunas escuras na figura) e células normais (colunas\nclaras) com o mesmo número de células iniciais.\nDois grupos-controle não receberam quimioterápicos:\ncontrole de células tumorais (CT) e de células normais\n(CN). As colunas I, II, III, IV e V correspondem aos\ngrupos tratados com os cinco compostos. O número de\ncélulas viáveis após os tratamentos está representado\npelas colunas.\n60\nNúmero de células (milhão)\n50\n40\n30\n20\n10\n0\nCT\nI\nII\nIII\nIV\nV\nCN\nI\nII\nIII\nIV\nV\nQual quimioterápico deve ser escolhido para tratamento\ndesse tipo de tumor?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_01.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1398,
+          "y": 915,
+          "w": 1215,
+          "h": 292
+        },
+        "width": 1215,
+        "height": 292
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_02.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1398,
+          "y": 1258,
+          "w": 389,
+          "h": 177
+        },
+        "width": 389,
+        "height": 177
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_03.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1788,
+          "y": 1258,
+          "w": 825,
+          "h": 168
+        },
+        "width": 825,
+        "height": 168
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_04.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1580,
+          "y": 1381,
+          "w": 106,
+          "h": 45
+        },
+        "width": 106,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_05.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1767,
+          "y": 1381,
+          "w": 174,
+          "h": 45
+        },
+        "width": 174,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_06.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1400,
+          "y": 1429,
+          "w": 112,
+          "h": 54
+        },
+        "width": 112,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_07.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1882,
+          "y": 1429,
+          "w": 731,
+          "h": 110
+        },
+        "width": 731,
+        "height": 110
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_08.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1399,
+          "y": 1541,
+          "w": 403,
+          "h": 64
+        },
+        "width": 403,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_09.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1398,
+          "y": 1542,
+          "w": 1215,
+          "h": 1022
+        },
+        "width": 1215,
+        "height": 1022
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_10.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1398,
+          "y": 2611,
+          "w": 114,
+          "h": 57
+        },
+        "width": 114,
+        "height": 57
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_11.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 1959,
+          "y": 2612,
+          "w": 299,
+          "h": 54
+        },
+        "width": 299,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_12.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 2260,
+          "y": 2613,
+          "w": 353,
+          "h": 62
+        },
+        "width": 353,
+        "height": 62
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "I",
+      "images": []
+    },
+    "B": {
+      "text": "II",
+      "images": []
+    },
+    "C": {
+      "text": "III",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q129\\C_01.webp",
+          "bbox": {
+            "page": 13,
+            "col": 1,
+            "x": 1400,
+            "y": 2768,
+            "w": 143,
+            "h": 329
+          },
+          "width": 143,
+          "height": 329
+        }
+      ]
+    },
+    "D": {
+      "text": "IV",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 129,
+    "page_span": [
+      13,
+      14
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 1,
+        "x": 1384,
+        "y": 907,
+        "w": 1345,
+        "h": 1848
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 2755,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 2822,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 2888,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 2955,
+          "w": 1345,
+          "h": 66
+        },
+        "E": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 3021,
+          "w": 1345,
+          "h": -2665
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 915,
+          "w": 1215,
+          "h": 292
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1258,
+          "w": 389,
+          "h": 177
+        },
+        {
+          "role": "stem",
+          "x": 1788,
+          "y": 1258,
+          "w": 825,
+          "h": 168
+        },
+        {
+          "role": "stem",
+          "x": 1580,
+          "y": 1381,
+          "w": 106,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1767,
+          "y": 1381,
+          "w": 174,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1400,
+          "y": 1429,
+          "w": 112,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1882,
+          "y": 1429,
+          "w": 731,
+          "h": 110
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1541,
+          "w": 403,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1542,
+          "w": 1215,
+          "h": 1022
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2611,
+          "w": 114,
+          "h": 57
+        },
+        {
+          "role": "stem",
+          "x": 1959,
+          "y": 2612,
+          "w": 299,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2260,
+          "y": 2613,
+          "w": 353,
+          "h": 62
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 2768,
+          "w": 143,
+          "h": 329
+        }
+      ]
+    },
+    "source_pages": [
+      13,
+      14
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 907,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q127",
+  "stem": {
+    "text": "Plantas pioneiras são as que iniciam o processo\nnatural de cicatrização de uma área desprovida de\nvegetação. Em geral, têm pequeno porte e crescem\nmuito rápido, desenvolvem-se a pleno sol e são pouco\nexigentes quanto às condições do solo. Produzem\ngrande quantidade de sementes e possuem ciclo de\nvida curto.\nLista preliminar de espécies vegetais pioneiras nativas do Paraná\nBLUM, C. T.\n– versão\n2008. Disponível em: www.chaua.org.br. Acesso em: 10 fev. 2015.\nEssas plantas são importantes em um projeto de\nrestauração ambiental, pois promovem, no solo,\naumento da incidência de luz solar.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "diminuição da absorção de água.",
+      "images": []
+    },
+    "B": {
+      "text": "estabilização da umidade.",
+      "images": []
+    },
+    "C": {
+      "text": "elevação de temperatura.",
+      "images": []
+    },
+    "D": {
+      "text": "liberação de oxigênio.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 127,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 27,
+        "y": 1651,
+        "w": 1357,
+        "h": 817
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2468,
+          "w": 1357,
+          "h": 73
+        },
+        "B": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2541,
+          "w": 1357,
+          "h": 73
+        },
+        "C": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2614,
+          "w": 1357,
+          "h": 73
+        },
+        "D": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2687,
+          "w": 1357,
+          "h": 73
+        },
+        "E": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2760,
+          "w": 1357,
+          "h": 60
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1651,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

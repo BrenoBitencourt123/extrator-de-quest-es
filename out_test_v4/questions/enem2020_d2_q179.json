@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q179",
+  "stem": {
+    "text": "Um pé de eucalipto em idade adequada para o corte\nrende, em média, 20 mil folhas de papel A4. A densidade\nsuperficial do papel A4, medida pela razão da massa de\numa folha desse papel por sua área, é de 75 gramas por\nmetro quadrado, e a área de uma folha de A4 é 0,062\nmetro quadrado.\nDisponível em: http://revistagalileu.globo.com. Acesso em: 28 fev. 2013 (adaptado).\nNessas condições, quantos quilogramas de papel rende,\nem média, um pé de eucalipto?\n4 301",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q179\\stem_01.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1398,
+          "y": 789,
+          "w": 1217,
+          "h": 931
+        },
+        "width": 1217,
+        "height": 931
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1 500",
+      "images": []
+    },
+    "B": {
+      "text": "930",
+      "images": []
+    },
+    "C": {
+      "text": "267",
+      "images": []
+    },
+    "D": {
+      "text": "93",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 179,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 1,
+        "x": 1384,
+        "y": 781,
+        "w": 1345,
+        "h": 611
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 1392,
+          "w": 1345,
+          "h": 68
+        },
+        "B": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 1460,
+          "w": 1345,
+          "h": 68
+        },
+        "C": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 1528,
+          "w": 1345,
+          "h": 68
+        },
+        "D": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 1596,
+          "w": 1345,
+          "h": 68
+        },
+        "E": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 1664,
+          "w": 1345,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 789,
+          "w": 1217,
+          "h": 931
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 781,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q143",
+  "stem": {
+    "text": "No Brasil, o tempo necessário para um estudante\nrealizar sua formação até a diplomação em um\ncurso superior, considerando os 9 anos de ensino\nfundamental, os 3 anos do ensino médio e os 4 anos de\ngraduação (tempo médio), é de 16 anos. No entanto,\na realidade dos brasileiros mostra que o tempo médio\nde estudo de pessoas acima de 14 anos é ainda muito\npequeno, conforme apresentado na tabela.\nTempo médio de estudo de pessoas acima de 14 anos\nAno da Pesquisa\n1995\n1999\n2003\n2007\nTempo de estudo (em ano)\n5,2\n5,8\n6,4\n7,0\nDisponível em: www.ibge.gov.br. Acesso em: 19 dez. 2012 (adaptado).\nConsidere que o incremento no tempo de estudo,\na cada período, para essas pessoas, se mantenha\nconstante até o ano 2050, e que se pretenda chegar ao\npatamar de 70% do tempo necessário à obtenção do\ncurso superior dado anteriormente.\nO ano em que o tempo médio de estudo de pessoas\nacima de 14 anos atingirá o percentual pretendido será\n2018.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "2023.",
+      "images": []
+    },
+    "B": {
+      "text": "2031.",
+      "images": []
+    },
+    "C": {
+      "text": "2035.",
+      "images": []
+    },
+    "D": {
+      "text": "2043.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 143,
+    "page_span": [
+      18
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 18,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 1444
+      },
+      "options": {
+        "A": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 1800,
+          "w": 1345,
+          "h": 102
+        },
+        "B": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 1902,
+          "w": 1345,
+          "h": 103
+        },
+        "C": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 2005,
+          "w": 1345,
+          "h": 102
+        },
+        "D": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 2107,
+          "w": 1345,
+          "h": 102
+        },
+        "E": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 2209,
+          "w": 1345,
+          "h": 74
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      18
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

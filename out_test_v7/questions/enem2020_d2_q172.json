@@ -1,0 +1,152 @@
+{
+  "question_id": "enem2020_d2_q172",
+  "stem": {
+    "text": "No período de fi m de ano, o síndico de um condomínio\nresolveu colocar, em um poste, uma iluminação natalina\nem formato de cone, lembrando uma árvore de Natal,\nconforme as fi guras 1 e 2.\nPoste\nh = 3 m\nc\nFigura 2\nFigura 1\nA árvore deverá ser feita colocando-se mangueiras\nde iluminação, consideradas segmentos de reta de\nmesmo comprimento, a partir de um ponto situado a 3 m\nde altura no poste até um ponto de uma circunferência de\nfi xação, no chão, de tal forma que esta fi que dividida em\n20 arcos iguais. O poste está fi xado no ponto\n(centro\nC\nda circunferência) perpendicularmente ao plano do chão.\nPara economizar, ele utilizará mangueiras de\niluminação aproveitadas de anos anteriores, que juntas\ntotalizaram pouco mais de 100 m de comprimento, dos\nquais ele decide usar exatamente 100 m e deixar o\nrestante como reserva.\nPara que ele atinja seu objetivo, o raio, em metro, da\ncircunferência deverá ser de\n4,00.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q172\\stem_01.webp",
+        "bbox": {
+          "page": 27,
+          "col": 0,
+          "x": 725,
+          "y": 731,
+          "w": 363,
+          "h": 509
+        },
+        "width": 363,
+        "height": 509
+      },
+      {
+        "path": "assets\\enem2020_d2_q172\\stem_02.webp",
+        "bbox": {
+          "page": 27,
+          "col": 0,
+          "x": 150,
+          "y": 744,
+          "w": 459,
+          "h": 435
+        },
+        "width": 459,
+        "height": 435
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "4,87.",
+      "images": []
+    },
+    "B": {
+      "text": "5,00.",
+      "images": []
+    },
+    "C": {
+      "text": "5,83.",
+      "images": []
+    },
+    "D": {
+      "text": "6,26.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 172,
+    "page_span": [
+      27
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 27,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1928
+      },
+      "options": {
+        "A": {
+          "page": 27,
+          "col": 0,
+          "x": 27,
+          "y": 2284,
+          "w": 1357,
+          "h": 93
+        },
+        "B": {
+          "page": 27,
+          "col": 0,
+          "x": 27,
+          "y": 2377,
+          "w": 1357,
+          "h": 92
+        },
+        "C": {
+          "page": 27,
+          "col": 0,
+          "x": 27,
+          "y": 2469,
+          "w": 1357,
+          "h": 93
+        },
+        "D": {
+          "page": 27,
+          "col": 0,
+          "x": 27,
+          "y": 2562,
+          "w": 1357,
+          "h": 92
+        },
+        "E": {
+          "page": 27,
+          "col": 0,
+          "x": 27,
+          "y": 2654,
+          "w": 1357,
+          "h": 1022
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 725,
+          "y": 731,
+          "w": 363,
+          "h": 509
+        },
+        {
+          "role": "stem",
+          "x": 150,
+          "y": 744,
+          "w": 459,
+          "h": 435
+        }
+      ]
+    },
+    "source_pages": [
+      27
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "question_id": "enem2020_d2_q102",
+  "stem": {
+    "text": "Questão 102\nEtapa\nSubetapa\nSeleção dos grãos\nDescascamento\nPreparação da\nmatéria-prima\nTrituração\nCozimento\nPrensagem\nExtração do\nExtração\nóleo bruto\nDestilação",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q102\\stem_01.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q102\\stem_02.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 142,
+          "y": 459,
+          "w": 1244,
+          "h": 694
+        },
+        "width": 1244,
+        "height": 694
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Trituração.",
+      "images": []
+    },
+    "B": {
+      "text": "Cozimento.",
+      "images": []
+    },
+    "C": {
+      "text": "Prensagem.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q102\\C_01.webp",
+          "bbox": {
+            "page": 6,
+            "col": 0,
+            "x": 146,
+            "y": 1301,
+            "w": 350,
+            "h": 418
+          },
+          "width": 350,
+          "height": 418
+        }
+      ]
+    },
+    "D": {
+      "text": "Extração.",
+      "images": []
+    },
+    "E": {
+      "text": "Destilação.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 102,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1359,
+        "h": 932
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1288,
+          "w": 1359,
+          "h": 87
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1375,
+          "w": 1359,
+          "h": 88
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1463,
+          "w": 1359,
+          "h": 87
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1550,
+          "w": 1359,
+          "h": 88
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1638,
+          "w": 1359,
+          "h": 94
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 142,
+          "y": 459,
+          "w": 1244,
+          "h": 694
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 1301,
+          "w": 350,
+          "h": 418
+        }
+      ]
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

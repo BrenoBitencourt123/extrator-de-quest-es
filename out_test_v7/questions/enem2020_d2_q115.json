@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q115",
+  "stem": {
+    "text": "Instituições acadêmicas e de pesquisa no mundo estão\ninserindo genes em genomas de plantas que possam\ncodificar produtos de interesse farmacológico. No Brasil,\nestá sendo desenvolvida uma variedade de soja com um\nviricida ou microbicida capaz de prevenir a contaminação\npelo vírus causador da aids. Essa leguminosa está sendo\ninduzida a produzir a enzima cianovirina-N, que tem\neficiência comprovada contra o vírus.\nPesquisa Fapesp\nOLIVEIRA, M. Remédio na planta.\n, n. 206, abr. 2013.\nA técnica para gerar essa leguminosa é um exemplo de\nhibridismo.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "transgenia.",
+      "images": []
+    },
+    "B": {
+      "text": "conjugação.",
+      "images": []
+    },
+    "C": {
+      "text": "terapia gênica.",
+      "images": []
+    },
+    "D": {
+      "text": "melhoramento genético.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 115,
+    "page_span": [
+      9
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 1,
+        "x": 1384,
+        "y": 1654,
+        "w": 1345,
+        "h": 791
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2445,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2512,
+          "w": 1345,
+          "h": 67
+        },
+        "C": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2579,
+          "w": 1345,
+          "h": 66
+        },
+        "D": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2645,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2712,
+          "w": 1345,
+          "h": 964
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      9
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1654,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

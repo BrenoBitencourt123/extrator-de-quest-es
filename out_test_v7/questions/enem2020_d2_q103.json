@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q103",
+  "stem": {
+    "text": "ambiente. O gás é facilmente solubilizado em água, capaz de absorver radiação infravermelha da superfície da terra\ne não conduz eletricidade. Ele é utilizado como matéria-prima para a fotossíntese até o limite de saturação. Após a fixação\npelos organismos autotróficos, o gás retorna ao meio ambiente pela respiração aeróbica, fermentação, decomposição\nou por resíduos industriais, queima de combustíveis fósseis e queimadas. Apesar da sua importância ecológica, seu\nexcesso causa perturbações no equilíbrio ambiental.\nConsiderando as propriedades descritas, o aumento atmosférico da substância afetará os organismos aquáticos em\nrazão da\nredução do potencial hidrogeniônico da água.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "restrição da aerobiose pelo excesso de poluentes.",
+      "images": []
+    },
+    "B": {
+      "text": "diminuição da emissão de oxigênio pelos autótrofos.",
+      "images": []
+    },
+    "C": {
+      "text": "limitação de transferência de energia entre os seres vivos.",
+      "images": []
+    },
+    "D": {
+      "text": "retração dos oceanos pelo congelamento do gás nos polos.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 103,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 27,
+        "y": 1732,
+        "w": 1359,
+        "h": 650
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2382,
+          "w": 1359,
+          "h": 78
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2460,
+          "w": 1359,
+          "h": 78
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2538,
+          "w": 1359,
+          "h": 77
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2615,
+          "w": 1359,
+          "h": 78
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2693,
+          "w": 1359,
+          "h": 74
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1732,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

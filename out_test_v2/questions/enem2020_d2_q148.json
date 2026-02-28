@@ -1,0 +1,452 @@
+{
+  "question_id": "enem2020_d2_q148",
+  "stem": {
+    "text": "A Pesquisa Nacional por Amostra de Domicílios\n(Pnad) é uma pesquisa feita anualmente pelo IBGE,\nexceto nos anos em que há Censo. Em um ano, foram\nentrevistados 363 mil jovens para fazer um levantamento\nsobre suas atividades profissionais e/ou acadêmicas. Os\nresultados da pesquisa estão indicados no gráfico.\nJovens em atividade entre 15 e 29 anos (%)\n45,2\n21,6\n19,6\n13,6\nSomente estuda\nTrabalha e estuda\nSomente\nNão trabalha\ntrabalha\nnem estuda\nDisponível em: http://noticias.uol.com.br. Acesso em: 20 ago. 2014.\nDe acordo com as informações dadas, o número de\njovens entrevistados que trabalha é\n114 708.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_01.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1366,
+          "y": 415,
+          "w": 18,
+          "h": 1410
+        },
+        "width": 18,
+        "height": 1410
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_02.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 222,
+          "y": 422,
+          "w": 490,
+          "h": 63
+        },
+        "width": 490,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_03.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 705,
+          "y": 422,
+          "w": 654,
+          "h": 111
+        },
+        "width": 654,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_04.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 145,
+          "y": 478,
+          "w": 157,
+          "h": 64
+        },
+        "width": 157,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_05.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1219,
+          "y": 478,
+          "w": 138,
+          "h": 61
+        },
+        "width": 138,
+        "height": 61
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_06.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 314,
+          "y": 479,
+          "w": 42,
+          "h": 54
+        },
+        "width": 42,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_07.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 490,
+          "y": 479,
+          "w": 204,
+          "h": 63
+        },
+        "width": 204,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_08.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 823,
+          "y": 479,
+          "w": 381,
+          "h": 63
+        },
+        "width": 381,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_09.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 370,
+          "y": 488,
+          "w": 106,
+          "h": 45
+        },
+        "width": 106,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_10.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 770,
+          "y": 535,
+          "w": 163,
+          "h": 55
+        },
+        "width": 163,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_11.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1220,
+          "y": 535,
+          "w": 138,
+          "h": 55
+        },
+        "width": 138,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_12.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 700,
+          "y": 536,
+          "w": 67,
+          "h": 54
+        },
+        "width": 67,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_13.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 940,
+          "y": 536,
+          "w": 84,
+          "h": 53
+        },
+        "width": 84,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_14.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 144,
+          "y": 537,
+          "w": 454,
+          "h": 53
+        },
+        "width": 454,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_15.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1029,
+          "y": 545,
+          "w": 79,
+          "h": 45
+        },
+        "width": 79,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_16.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1283,
+          "y": 649,
+          "w": 76,
+          "h": 55
+        },
+        "width": 76,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_17.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 140,
+          "y": 838,
+          "w": 1222,
+          "h": 987
+        },
+        "width": 1222,
+        "height": 987
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "164 076.",
+      "images": []
+    },
+    "B": {
+      "text": "213 444.",
+      "images": []
+    },
+    "C": {
+      "text": "284 592.",
+      "images": []
+    },
+    "D": {
+      "text": "291 582.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 148,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 0,
+        "x": 27,
+        "y": 415,
+        "w": 1357,
+        "h": 1144
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 1504,
+          "w": 1357,
+          "h": 121
+        },
+        "B": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 1570,
+          "w": 1357,
+          "h": 122
+        },
+        "C": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 1637,
+          "w": 1357,
+          "h": 121
+        },
+        "D": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 1703,
+          "w": 1357,
+          "h": 122
+        },
+        "E": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 1770,
+          "w": 1357,
+          "h": 49
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 415,
+          "w": 18,
+          "h": 1410
+        },
+        {
+          "role": "stem",
+          "x": 222,
+          "y": 422,
+          "w": 490,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 705,
+          "y": 422,
+          "w": 654,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 478,
+          "w": 157,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1219,
+          "y": 478,
+          "w": 138,
+          "h": 61
+        },
+        {
+          "role": "stem",
+          "x": 314,
+          "y": 479,
+          "w": 42,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 490,
+          "y": 479,
+          "w": 204,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 823,
+          "y": 479,
+          "w": 381,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 370,
+          "y": 488,
+          "w": 106,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 770,
+          "y": 535,
+          "w": 163,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1220,
+          "y": 535,
+          "w": 138,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 700,
+          "y": 536,
+          "w": 67,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 940,
+          "y": 536,
+          "w": 84,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 537,
+          "w": 454,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1029,
+          "y": 545,
+          "w": 79,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1283,
+          "y": 649,
+          "w": 76,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 140,
+          "y": 838,
+          "w": 1222,
+          "h": 987
+        }
+      ]
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

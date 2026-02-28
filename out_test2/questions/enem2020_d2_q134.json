@@ -1,0 +1,79 @@
+{
+  "question_id": "enem2020_d2_q134",
+  "stem": {
+    "text": "Questão 134\né próxima de 9 g cm\n−\nde um lote de quatro moedas A, B, C e D fabricadas\nsupostamente de 100% cobre e massas 26 g, 27 g, 10 g\ne 36 g, respectivamente. Com o objetivo de testar a\ndensidade das moedas, foi realizado um procedimento\nem que elas foram sequencialmente inseridas em uma\nproveta contendo 5 mL de água, conforme esquematizado.\n16\n. Disponível em:\nVolume de água (mL)\n14\n12\n10\n8\nD\n6\nC\nC\nB\n4\nB\nB\n2\nA\nA\nA\nA\nProveta Proveta Proveta Proveta Proveta\nCom base nos dados obtidos, o investidor adquiriu as moedas\nA e B.\nA\nA e C.\nB\nB e C.\nC\nB e D.\nD\nC e D.\nE",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 77,
+          "y": 1713,
+          "w": 485,
+          "h": 372
+        },
+        "width": 485,
+        "height": 372
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 134,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 15,
+        "y": 1712,
+        "w": 547,
+        "h": 389
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 1713,
+          "w": 485,
+          "h": 372
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1712,
+      "w": 227,
+      "h": 39
+    },
+    "option_issues_raw": [
+      "visual_markers_abc_not_ordered"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "visual_markers_abc_not_ordered",
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

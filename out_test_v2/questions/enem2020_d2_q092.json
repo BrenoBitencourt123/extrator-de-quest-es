@@ -1,0 +1,314 @@
+{
+  "question_id": "enem2020_d2_q092",
+  "stem": {
+    "text": "A enorme quantidade de resíduos gerados pelo consumo crescente da sociedade traz para a humanidade\numa preocupação socioambiental, em especial pela quantidade de lixo produzido. Além da reciclagem e do\nreúso, pode-se melhorar ainda mais a qualidade de vida, substituindo polímeros convencionais por polímeros\nbiodegradáveis.\nEsses polímeros têm grandes vantagens socioambientais em relação aos convencionais porque\nnão são tóxicos.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "não precisam ser reciclados.",
+      "images": []
+    },
+    "B": {
+      "text": "não causam poluição ambiental quando descartados.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q092\\B_01.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 146,
+            "y": 2467,
+            "w": 62,
+            "h": 367
+          },
+          "width": 62,
+          "height": 367
+        }
+      ]
+    },
+    "C": {
+      "text": "são degradados em um tempo bastante menor que os convencionais.",
+      "images": []
+    },
+    "D": {
+      "text": "apresentam propriedades mecânicas semelhantes aos convencionais.",
+      "images": []
+    },
+    "E": {
+      "text": "DAVIS, J. Disponível em: http://garfield.com. Acesso em: 10 fev. 2015.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q092\\E_01.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 222,
+            "y": 2035,
+            "w": 1078,
+            "h": 63
+          },
+          "width": 1078,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_02.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 1303,
+            "y": 2036,
+            "w": 433,
+            "h": 53
+          },
+          "width": 433,
+          "height": 53
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_03.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 262,
+            "y": 2111,
+            "w": 660,
+            "h": 63
+          },
+          "width": 660,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_04.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 1021,
+            "y": 2111,
+            "w": 715,
+            "h": 63
+          },
+          "width": 715,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_05.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 145,
+            "y": 2120,
+            "w": 109,
+            "h": 45
+          },
+          "width": 109,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_06.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 931,
+            "y": 2120,
+            "w": 82,
+            "h": 45
+          },
+          "width": 82,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_07.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 145,
+            "y": 2187,
+            "w": 348,
+            "h": 63
+          },
+          "width": 348,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_08.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 849,
+            "y": 2187,
+            "w": 873,
+            "h": 63
+          },
+          "width": 873,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q092\\E_09.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 145,
+            "y": 2264,
+            "w": 360,
+            "h": 63
+          },
+          "width": 360,
+          "height": 63
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 92,
+    "page_span": [
+      2
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 2,
+        "col": 0,
+        "x": 27,
+        "y": 2027,
+        "w": 1709,
+        "h": 501
+      },
+      "options": {
+        "A": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2474,
+          "w": 1709,
+          "h": 131
+        },
+        "B": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2550,
+          "w": 1709,
+          "h": 131
+        },
+        "C": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2626,
+          "w": 1709,
+          "h": 131
+        },
+        "D": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2702,
+          "w": 1709,
+          "h": 132
+        },
+        "E": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 1336,
+          "w": 1709,
+          "h": 1491
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 146,
+          "y": 2467,
+          "w": 62,
+          "h": 367
+        },
+        {
+          "role": "E",
+          "x": 222,
+          "y": 2035,
+          "w": 1078,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 1303,
+          "y": 2036,
+          "w": 433,
+          "h": 53
+        },
+        {
+          "role": "E",
+          "x": 262,
+          "y": 2111,
+          "w": 660,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 1021,
+          "y": 2111,
+          "w": 715,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 145,
+          "y": 2120,
+          "w": 109,
+          "h": 45
+        },
+        {
+          "role": "E",
+          "x": 931,
+          "y": 2120,
+          "w": 82,
+          "h": 45
+        },
+        {
+          "role": "E",
+          "x": 145,
+          "y": 2187,
+          "w": 348,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 849,
+          "y": 2187,
+          "w": 873,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 145,
+          "y": 2264,
+          "w": 360,
+          "h": 63
+        }
+      ]
+    },
+    "source_pages": [
+      2
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1921,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

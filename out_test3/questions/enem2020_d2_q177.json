@@ -1,0 +1,136 @@
+{
+  "question_id": "enem2020_d2_q177",
+  "stem": {
+    "text": "Questão 177",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "(a) Casa\n(b) Planta do telhado\nFigura 1\nA\nfazer é\nA\nD",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q177\\A_01.webp",
+          "bbox": {
+            "page": 31,
+            "col": 0,
+            "x": 77,
+            "y": 205,
+            "w": 438,
+            "h": 1105
+          },
+          "width": 438,
+          "height": 1105
+        }
+      ]
+    },
+    "B": {
+      "text": "E",
+      "images": []
+    },
+    "C": {
+      "text": "",
+      "images": []
+    },
+    "D": {
+      "text": "A\nD",
+      "images": []
+    },
+    "E": {
+      "text": "B\nE\nC",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 177,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 500,
+        "h": 14
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 0,
+          "x": 15,
+          "y": 217,
+          "w": 500,
+          "h": 792
+        },
+        "B": {
+          "page": 31,
+          "col": 0,
+          "x": 15,
+          "y": 1009,
+          "w": 500,
+          "h": 181
+        },
+        "C": {
+          "page": 31,
+          "col": 0,
+          "x": 15,
+          "y": 1190,
+          "w": 500,
+          "h": -360
+        },
+        "D": {
+          "page": 31,
+          "col": 0,
+          "x": 15,
+          "y": 830,
+          "w": 500,
+          "h": 179
+        },
+        "E": {
+          "page": 31,
+          "col": 0,
+          "x": 15,
+          "y": 1009,
+          "w": 500,
+          "h": 328
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 77,
+          "y": 205,
+          "w": 438,
+          "h": 1105
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "incomplete_options: ['C']",
+      "option_C_empty",
+      "stem_leaked_into_A"
+    ]
+  }
+}

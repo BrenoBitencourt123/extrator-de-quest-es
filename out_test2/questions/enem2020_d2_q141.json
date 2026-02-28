@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q141",
+  "stem": {
+    "text": "Questão 141\nUm hotel de 3 andares está sendo construído. Cada\nandar terá 100 quartos. Os quartos serão numerados de\n100 a 399 e cada um terá seu número afixado à porta.\nCada número será composto por peças individuais, cada\numa simbolizando um único algarismo.\nQual a quantidade mínima de peças, simbolizando o\nalgarismo 2, necessárias para identificar o número de\ntodos os quartos?\n160",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "157",
+      "images": []
+    },
+    "B": {
+      "text": "130",
+      "images": []
+    },
+    "C": {
+      "text": "120",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q141\\C_01.webp",
+          "bbox": {
+            "page": 17,
+            "col": 1,
+            "x": 480,
+            "y": 1115,
+            "w": 1018,
+            "h": 986
+          },
+          "width": 1018,
+          "height": 986
+        }
+      ]
+    },
+    "D": {
+      "text": "60",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 141,
+    "page_span": [
+      17,
+      18
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 17,
+        "col": 1,
+        "x": 480,
+        "y": 1115,
+        "w": 1080,
+        "h": 384
+      },
+      "options": {
+        "A": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 1499,
+          "w": 1080,
+          "h": 49
+        },
+        "B": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 1548,
+          "w": 1080,
+          "h": 49
+        },
+        "C": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 1597,
+          "w": 1080,
+          "h": 49
+        },
+        "D": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 1646,
+          "w": 1080,
+          "h": 50
+        },
+        "E": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 1696,
+          "w": 1080,
+          "h": -1493
+        }
+      },
+      "images": [
+        {
+          "role": "C",
+          "x": 480,
+          "y": 1115,
+          "w": 1018,
+          "h": 986
+        }
+      ]
+    },
+    "source_pages": [
+      17,
+      18
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 1115,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

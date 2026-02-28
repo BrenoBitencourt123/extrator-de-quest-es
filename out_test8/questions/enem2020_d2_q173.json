@@ -1,0 +1,373 @@
+{
+  "question_id": "enem2020_d2_q173",
+  "stem": {
+    "text": "Questão 173\nPergolado é o nome que se dá a um tipo de cobertura\nprojetada por arquitetos, comumente em praças e jardins,\npara criar um ambiente para pessoas ou plantas, no qual\nhá uma quebra da quantidade de luz, dependendo da\nposição do sol. É feito como um estrado de vigas iguais,\npostas paralelas e perfeitamente em fi la, como ilustra a\nfi gura.\n30 cm\n30 cm\nUm arquiteto projeta um pergolado com vãos de\n30 cm de distância entre suas vigas, de modo que, no\nsolstício de verão, a trajetória do sol durante o dia seja\nrealizada num plano perpendicular à direção das vigas,\ne que o sol da tarde, no momento em que seus raios\nfi zerem 30° com a posição a pino, gere a metade da luz\nque passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo\narquiteto, as vigas do pergolado devem ser construídas\nde maneira que a altura, em centímetro, seja a mais\npróxima possível de",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_01.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1397,
+          "y": 363,
+          "w": 1215,
+          "h": 1380
+        },
+        "width": 1215,
+        "height": 1380
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_02.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1504,
+          "y": 1786,
+          "w": 469,
+          "h": 114
+        },
+        "width": 469,
+        "height": 114
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_03.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 2069,
+          "y": 1786,
+          "w": 231,
+          "h": 64
+        },
+        "width": 231,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_04.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 2418,
+          "y": 1786,
+          "w": 194,
+          "h": 55
+        },
+        "width": 194,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_05.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1981,
+          "y": 1795,
+          "w": 81,
+          "h": 46
+        },
+        "width": 81,
+        "height": 46
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_06.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 2306,
+          "y": 1795,
+          "w": 106,
+          "h": 46
+        },
+        "width": 106,
+        "height": 46
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_07.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1399,
+          "y": 1845,
+          "w": 69,
+          "h": 55
+        },
+        "width": 69,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_08.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1550,
+          "y": 1845,
+          "w": 70,
+          "h": 55
+        },
+        "width": 70,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_09.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1852,
+          "y": 1845,
+          "w": 578,
+          "h": 122
+        },
+        "width": 578,
+        "height": 122
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_10.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1470,
+          "y": 1854,
+          "w": 79,
+          "h": 46
+        },
+        "width": 79,
+        "height": 46
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_11.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 2204,
+          "y": 1854,
+          "w": 408,
+          "h": 113
+        },
+        "width": 408,
+        "height": 113
+      },
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_12.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1397,
+          "y": 1961,
+          "w": 1217,
+          "h": 494
+        },
+        "width": 1217,
+        "height": 494
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "9.",
+      "images": []
+    },
+    "B": {
+      "text": "15.",
+      "images": []
+    },
+    "C": {
+      "text": "26.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q173\\C_01.webp",
+          "bbox": {
+            "page": 27,
+            "col": 1,
+            "x": 1400,
+            "y": 2501,
+            "w": 160,
+            "h": 407
+          },
+          "width": 160,
+          "height": 407
+        }
+      ]
+    },
+    "D": {
+      "text": "52.",
+      "images": []
+    },
+    "E": {
+      "text": "60.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 173,
+    "page_span": [
+      27
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 27,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 2132
+      },
+      "options": {
+        "A": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2488,
+          "w": 1345,
+          "h": 86
+        },
+        "B": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2574,
+          "w": 1345,
+          "h": 86
+        },
+        "C": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2660,
+          "w": 1345,
+          "h": 86
+        },
+        "D": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2746,
+          "w": 1345,
+          "h": 86
+        },
+        "E": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2832,
+          "w": 1345,
+          "h": 844
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 363,
+          "w": 1215,
+          "h": 1380
+        },
+        {
+          "role": "stem",
+          "x": 1504,
+          "y": 1786,
+          "w": 469,
+          "h": 114
+        },
+        {
+          "role": "stem",
+          "x": 2069,
+          "y": 1786,
+          "w": 231,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 2418,
+          "y": 1786,
+          "w": 194,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1981,
+          "y": 1795,
+          "w": 81,
+          "h": 46
+        },
+        {
+          "role": "stem",
+          "x": 2306,
+          "y": 1795,
+          "w": 106,
+          "h": 46
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1845,
+          "w": 69,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1550,
+          "y": 1845,
+          "w": 70,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1852,
+          "y": 1845,
+          "w": 578,
+          "h": 122
+        },
+        {
+          "role": "stem",
+          "x": 1470,
+          "y": 1854,
+          "w": 79,
+          "h": 46
+        },
+        {
+          "role": "stem",
+          "x": 2204,
+          "y": 1854,
+          "w": 408,
+          "h": 113
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 1961,
+          "w": 1217,
+          "h": 494
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 2501,
+          "w": 160,
+          "h": 407
+        }
+      ]
+    },
+    "source_pages": [
+      27
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

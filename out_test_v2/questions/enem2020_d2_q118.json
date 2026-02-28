@@ -1,0 +1,456 @@
+{
+  "question_id": "enem2020_d2_q118",
+  "stem": {
+    "text": "Aranhas, escorpiões, carrapatos e ácaros são\nrepresentantes da classe dos\n. Esses animais\nAracnídeos\nsão terrestres em sua grande maioria e ocupam os mais\nvariados hábitats, tais como montanhas altas, pântanos,\ndesertos e solos arenosos. Podem ter sido os primeiros\nrepresentantes do filo\na habitar a terra seca.\nArthropoda\nA característica que justifica o sucesso adaptativo desse\ngrupo na ocupação do ambiente terrestre é a presença de\nquelíceras e pedipalpos que coordenam o movimento",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_01.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 1476,
+          "y": 2053,
+          "w": 491,
+          "h": 63
+        },
+        "width": 491,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_02.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 2334,
+          "y": 2053,
+          "w": 279,
+          "h": 54
+        },
+        "width": 279,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_03.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 1997,
+          "y": 2054,
+          "w": 240,
+          "h": 62
+        },
+        "width": 240,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_04.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 2294,
+          "y": 2121,
+          "w": 319,
+          "h": 54
+        },
+        "width": 319,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_05.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 1397,
+          "y": 2257,
+          "w": 612,
+          "h": 60
+        },
+        "width": 612,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_06.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 2390,
+          "y": 2257,
+          "w": 220,
+          "h": 63
+        },
+        "width": 220,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_07.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 1398,
+          "y": 2325,
+          "w": 368,
+          "h": 54
+        },
+        "width": 368,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_08.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 1994,
+          "y": 2325,
+          "w": 340,
+          "h": 54
+        },
+        "width": 340,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_09.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 2403,
+          "y": 2325,
+          "w": 210,
+          "h": 63
+        },
+        "width": 210,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_10.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 1767,
+          "y": 2334,
+          "w": 222,
+          "h": 45
+        },
+        "width": 222,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q118\\stem_11.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 2335,
+          "y": 2334,
+          "w": 66,
+          "h": 45
+        },
+        "width": 66,
+        "height": 45
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "corporal.\nexcreção de ácido úrico que confere estabilidade ao",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q118\\A_01.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 1400,
+            "y": 2687,
+            "w": 279,
+            "h": 148
+          },
+          "width": 279,
+          "height": 148
+        }
+      ]
+    },
+    "B": {
+      "text": "pH corporal.\nexoesqueleto constituído de quitina que auxilia no",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q118\\B_01.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 1400,
+            "y": 2861,
+            "w": 352,
+            "h": 148
+          },
+          "width": 352,
+          "height": 148
+        },
+        {
+          "path": "assets\\enem2020_d2_q118\\B_02.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 1400,
+            "y": 3035,
+            "w": 873,
+            "h": 68
+          },
+          "width": 873,
+          "height": 68
+        },
+        {
+          "path": "assets\\enem2020_d2_q118\\B_03.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 2282,
+            "y": 3040,
+            "w": 331,
+            "h": 63
+          },
+          "width": 331,
+          "height": 63
+        }
+      ]
+    },
+    "C": {
+      "text": "controle hídrico corporal.\ncirculação sanguínea aberta que impede a desidratação",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q118\\C_01.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 1400,
+            "y": 3209,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "D": {
+      "text": "dos tecidos corporais.\nsistema nervoso ganglionar que promove a coordenação",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q118\\D_01.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 1400,
+            "y": 3384,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "E": {
+      "text": "central do movimento corporal.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 118,
+    "page_span": [
+      10
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 10,
+        "col": 1,
+        "x": 1384,
+        "y": 2045,
+        "w": 1345,
+        "h": 704
+      },
+      "options": {
+        "A": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 2694,
+          "w": 1345,
+          "h": 229
+        },
+        "B": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 2868,
+          "w": 1345,
+          "h": 229
+        },
+        "C": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 3042,
+          "w": 1345,
+          "h": 229
+        },
+        "D": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 3216,
+          "w": 1345,
+          "h": 230
+        },
+        "E": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 3391,
+          "w": 1345,
+          "h": 135
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1476,
+          "y": 2053,
+          "w": 491,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2334,
+          "y": 2053,
+          "w": 279,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1997,
+          "y": 2054,
+          "w": 240,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 2294,
+          "y": 2121,
+          "w": 319,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 2257,
+          "w": 612,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2390,
+          "y": 2257,
+          "w": 220,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2325,
+          "w": 368,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1994,
+          "y": 2325,
+          "w": 340,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2403,
+          "y": 2325,
+          "w": 210,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1767,
+          "y": 2334,
+          "w": 222,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2335,
+          "y": 2334,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 2687,
+          "w": 279,
+          "h": 148
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 2861,
+          "w": 352,
+          "h": 148
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 3035,
+          "w": 873,
+          "h": 68
+        },
+        {
+          "role": "B",
+          "x": 2282,
+          "y": 3040,
+          "w": 331,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3209,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 1400,
+          "y": 3384,
+          "w": 62,
+          "h": 63
+        }
+      ]
+    },
+    "source_pages": [
+      10
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1975,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

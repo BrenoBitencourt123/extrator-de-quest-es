@@ -1,0 +1,203 @@
+{
+  "question_id": "enem2020_d2_q115",
+  "stem": {
+    "text": "Questão 115\nInstituições acadêmicas e de pesquisa no mundo estão\ninserindo genes em genomas de plantas que possam\ncodificar produtos de interesse farmacológico. No Brasil,\nestá sendo desenvolvida uma variedade de soja com um\nviricida ou microbicida capaz de prevenir a contaminação\npelo vírus causador da aids. Essa leguminosa está sendo\ninduzida a produzir a enzima cianovirina-N, que tem\neficiência comprovada contra o vírus.\nOLIVEIRA, M. Remédio na planta.\nPesquisa Fapesp\n, n. 206, abr. 2013.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_01.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 483,
+          "y": 1063,
+          "w": 83,
+          "h": 108
+        },
+        "width": 83,
+        "height": 108
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_02.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1373,
+          "y": 1218,
+          "w": 61,
+          "h": 40
+        },
+        "width": 61,
+        "height": 40
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "técnica para gerar essa leguminosa é um exemplo de\nhibridismo.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "transgenia.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "conjugação.\nC",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q115\\C_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 1,
+            "x": 842,
+            "y": 1392,
+            "w": 307,
+            "h": 197
+          },
+          "width": 307,
+          "height": 197
+        }
+      ]
+    },
+    "D": {
+      "text": "terapia gênica.\nD",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q115\\D_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 1,
+            "x": 777,
+            "y": 945,
+            "w": 721,
+            "h": 1117
+          },
+          "width": 721,
+          "height": 1117
+        }
+      ]
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 115,
+    "page_span": [
+      9,
+      10
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 1,
+        "x": 483,
+        "y": 945,
+        "w": 1077,
+        "h": 373
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 1,
+          "x": 483,
+          "y": 1318,
+          "w": 1077,
+          "h": 97
+        },
+        "B": {
+          "page": 9,
+          "col": 1,
+          "x": 483,
+          "y": 1415,
+          "w": 1077,
+          "h": 38
+        },
+        "C": {
+          "page": 9,
+          "col": 1,
+          "x": 483,
+          "y": 1453,
+          "w": 1077,
+          "h": 38
+        },
+        "D": {
+          "page": 9,
+          "col": 1,
+          "x": 483,
+          "y": 1491,
+          "w": 1077,
+          "h": 38
+        },
+        "E": {
+          "page": 9,
+          "col": 1,
+          "x": 483,
+          "y": 1529,
+          "w": 1077,
+          "h": -1326
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 483,
+          "y": 1063,
+          "w": 83,
+          "h": 108
+        },
+        {
+          "role": "stem",
+          "x": 1373,
+          "y": 1218,
+          "w": 61,
+          "h": 40
+        },
+        {
+          "role": "C",
+          "x": 842,
+          "y": 1392,
+          "w": 307,
+          "h": 197
+        },
+        {
+          "role": "D",
+          "x": 777,
+          "y": 945,
+          "w": 721,
+          "h": 1117
+        }
+      ]
+    },
+    "source_pages": [
+      9,
+      10
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 945,
+      "w": 225,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 4 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 4 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

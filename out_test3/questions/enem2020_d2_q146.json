@@ -1,0 +1,137 @@
+{
+  "question_id": "enem2020_d2_q146",
+  "stem": {
+    "text": "Nesse caso, o mais amplo intervalo numérico ao qual a\nprofundidade da pisada (\n) deve pertencer, para que as\nb\nregras sejam satisfeitas é",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "30 ≤\nb\nA",
+      "images": []
+    },
+    "B": {
+      "text": "30 ≤\n≤ 31,5\nb\nB",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q146\\B_01.webp",
+          "bbox": {
+            "page": 19,
+            "col": 1,
+            "x": 483,
+            "y": 181,
+            "w": 1015,
+            "h": 367
+          },
+          "width": 1015,
+          "height": 367
+        }
+      ]
+    },
+    "C": {
+      "text": "30 ≤\n≤ 33\nb\nC",
+      "images": []
+    },
+    "D": {
+      "text": "31,5 ≤\n33\nb ≤\nD",
+      "images": []
+    },
+    "E": {
+      "text": "≤ 33\nb\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 146,
+    "page_span": [
+      19
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 19,
+        "col": 0,
+        "x": 15,
+        "y": 1482,
+        "w": 468,
+        "h": -1174
+      },
+      "options": {
+        "A": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 308,
+          "w": 1077,
+          "h": 44
+        },
+        "B": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 352,
+          "w": 1077,
+          "h": 45
+        },
+        "C": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 397,
+          "w": 1077,
+          "h": 44
+        },
+        "D": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 441,
+          "w": 1077,
+          "h": 45
+        },
+        "E": {
+          "page": 19,
+          "col": 1,
+          "x": 483,
+          "y": 486,
+          "w": 1077,
+          "h": 62
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 483,
+          "y": 181,
+          "w": 1015,
+          "h": 367
+        }
+      ]
+    },
+    "source_pages": [
+      19
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1482,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

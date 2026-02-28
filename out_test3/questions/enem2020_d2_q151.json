@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q151",
+  "stem": {
+    "text": "Questão 151\nUma das Sete Maravilhas do Mundo Moderno é o\nTemplo de Kukulkán, localizado na cidade de Chichén\nItzá, no México. Geometricamente, esse templo pode\nser representado por um tronco reto de pirâmide de base\nquadrada.\nAs quantidades de cada tipo de figura plana que formam\nesse tronco de pirâmide são",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_01.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1514,
+          "w": 940,
+          "h": 571
+        },
+        "width": 940,
+        "height": 571
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2 quadrados e 4 retângulos.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "1 retângulo e 4 triângulos isósceles.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "2 quadrados e 4 trapézios isósceles.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "1 quadrado, 3 retângulos e 2 trapézios retângulos.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 151,
+    "page_span": [
+      20,
+      21
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 1,
+        "x": 558,
+        "y": 1514,
+        "w": 1002,
+        "h": 301
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1815,
+          "w": 1002,
+          "h": 48
+        },
+        "B": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1863,
+          "w": 1002,
+          "h": 47
+        },
+        "C": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1910,
+          "w": 1002,
+          "h": 47
+        },
+        "D": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1957,
+          "w": 1002,
+          "h": 47
+        },
+        "E": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 2004,
+          "w": 1002,
+          "h": -1801
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 558,
+          "y": 1514,
+          "w": 940,
+          "h": 571
+        }
+      ]
+    },
+    "source_pages": [
+      20,
+      21
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 1514,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

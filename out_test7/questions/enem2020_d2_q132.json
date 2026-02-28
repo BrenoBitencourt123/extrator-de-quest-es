@@ -1,0 +1,837 @@
+{
+  "question_id": "enem2020_d2_q132",
+  "stem": {
+    "text": "Questão 132\nMegaespetáculos com queima de grande quantidade\nde fogos de artifício em festas de final de ano são muito\ncomuns no Brasil. Após a queima, grande quantidade\nde material particulado permanece suspensa no ar.\nEntre os resíduos, encontram-se compostos de sódio,\npotássio, bário, cálcio, chumbo, antimônio, cromo, além\nde percloratos e gases, como os dióxidos de nitrogênio\ne enxofre.\nBRUNNING, A.\nThe Chemistry of Firework Pollution\n. Disponível em:\nwww.compoundchem.com. Acesso em: 1 dez. 2017 (adaptado).\nEsses espetáculos promovem riscos ambientais, porque",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_02.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 356,
+          "y": 536,
+          "w": 331,
+          "h": 231
+        },
+        "width": 331,
+        "height": 231
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_03.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 744,
+          "y": 536,
+          "w": 615,
+          "h": 63
+        },
+        "width": 615,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_04.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 144,
+          "y": 545,
+          "w": 269,
+          "h": 102
+        },
+        "width": 269,
+        "height": 102
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_05.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 574,
+          "y": 602,
+          "w": 782,
+          "h": 165
+        },
+        "width": 782,
+        "height": 165
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_06.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 146,
+          "y": 650,
+          "w": 127,
+          "h": 54
+        },
+        "width": 127,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_07.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1140,
+          "y": 650,
+          "w": 216,
+          "h": 60
+        },
+        "width": 216,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_08.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 144,
+          "y": 659,
+          "w": 340,
+          "h": 168
+        },
+        "width": 340,
+        "height": 168
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_09.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 641,
+          "y": 707,
+          "w": 195,
+          "h": 60
+        },
+        "width": 195,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_10.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 872,
+          "y": 707,
+          "w": 487,
+          "h": 120
+        },
+        "width": 487,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_11.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 512,
+          "y": 773,
+          "w": 358,
+          "h": 54
+        },
+        "width": 358,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_12.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 144,
+          "y": 819,
+          "w": 224,
+          "h": 55
+        },
+        "width": 224,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_13.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1183,
+          "y": 998,
+          "w": 162,
+          "h": 54
+        },
+        "width": 162,
+        "height": 54
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "as substâncias resultantes da queima de fogos de\nA\nartifício são inflamáveis.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q132\\A_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 1366,
+            "y": 364,
+            "w": 18,
+            "h": 1517
+          },
+          "width": 18,
+          "height": 1517
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\A_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 146,
+            "y": 1070,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\A_03.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 1151,
+            "y": 1074,
+            "w": 133,
+            "h": 64
+          },
+          "width": 133,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\A_04.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 299,
+            "y": 1075,
+            "w": 847,
+            "h": 63
+          },
+          "width": 847,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\A_05.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 1290,
+            "y": 1075,
+            "w": 69,
+            "h": 54
+          },
+          "width": 69,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\A_06.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 226,
+            "y": 1084,
+            "w": 67,
+            "h": 45
+          },
+          "width": 67,
+          "height": 45
+        }
+      ]
+    },
+    "B": {
+      "text": "os resíduos produzidos na queima de fogos de\nB\nartifício ainda são explosivos.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q132\\B_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 146,
+            "y": 1216,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\B_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 1141,
+            "y": 1220,
+            "w": 133,
+            "h": 64
+          },
+          "width": 133,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\B_03.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 310,
+            "y": 1221,
+            "w": 460,
+            "h": 63
+          },
+          "width": 460,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\B_04.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 870,
+            "y": 1221,
+            "w": 256,
+            "h": 63
+          },
+          "width": 256,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\B_05.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 1290,
+            "y": 1221,
+            "w": 69,
+            "h": 54
+          },
+          "width": 69,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\B_06.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 226,
+            "y": 1230,
+            "w": 67,
+            "h": 45
+          },
+          "width": 67,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\B_07.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 787,
+            "y": 1230,
+            "w": 67,
+            "h": 45
+          },
+          "width": 67,
+          "height": 45
+        }
+      ]
+    },
+    "C": {
+      "text": "o sódio e o potássio são os principais responsáveis\nC\npela toxicidade do produto da queima.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q132\\C_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 146,
+            "y": 1362,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\C_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 271,
+            "y": 1367,
+            "w": 129,
+            "h": 54
+          },
+          "width": 129,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\C_03.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 491,
+            "y": 1367,
+            "w": 285,
+            "h": 63
+          },
+          "width": 285,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\C_04.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 778,
+            "y": 1367,
+            "w": 581,
+            "h": 63
+          },
+          "width": 581,
+          "height": 63
+        }
+      ]
+    },
+    "D": {
+      "text": "os produtos da queima contêm metais pesados e\nD\ngases tóxicos que resultam em poluição atmosférica.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q132\\D_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 146,
+            "y": 1508,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\D_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 226,
+            "y": 1513,
+            "w": 1082,
+            "h": 63
+          },
+          "width": 1082,
+          "height": 63
+        }
+      ]
+    },
+    "E": {
+      "text": "o material particulado gerado se deposita na superfície\nE\ndas folhas das plantas impedindo os processos de\nrespiração celular.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q132\\E_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 146,
+            "y": 1654,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\E_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 226,
+            "y": 1731,
+            "w": 751,
+            "h": 64
+          },
+          "width": 751,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\E_03.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 1290,
+            "y": 1732,
+            "w": 69,
+            "h": 54
+          },
+          "width": 69,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q132\\E_04.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 982,
+            "y": 1741,
+            "w": 303,
+            "h": 54
+          },
+          "width": 303,
+          "height": 54
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 132,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 701
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1057,
+          "w": 1357,
+          "h": 146
+        },
+        "B": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1203,
+          "w": 1357,
+          "h": 146
+        },
+        "C": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1349,
+          "w": 1357,
+          "h": 146
+        },
+        "D": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1495,
+          "w": 1357,
+          "h": 146
+        },
+        "E": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1641,
+          "w": 1357,
+          "h": 240
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 356,
+          "y": 536,
+          "w": 331,
+          "h": 231
+        },
+        {
+          "role": "stem",
+          "x": 744,
+          "y": 536,
+          "w": 615,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 545,
+          "w": 269,
+          "h": 102
+        },
+        {
+          "role": "stem",
+          "x": 574,
+          "y": 602,
+          "w": 782,
+          "h": 165
+        },
+        {
+          "role": "stem",
+          "x": 146,
+          "y": 650,
+          "w": 127,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1140,
+          "y": 650,
+          "w": 216,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 659,
+          "w": 340,
+          "h": 168
+        },
+        {
+          "role": "stem",
+          "x": 641,
+          "y": 707,
+          "w": 195,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 872,
+          "y": 707,
+          "w": 487,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 512,
+          "y": 773,
+          "w": 358,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 819,
+          "w": 224,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1183,
+          "y": 998,
+          "w": 162,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 1517
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 1070,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1151,
+          "y": 1074,
+          "w": 133,
+          "h": 64
+        },
+        {
+          "role": "A",
+          "x": 299,
+          "y": 1075,
+          "w": 847,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1290,
+          "y": 1075,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 226,
+          "y": 1084,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 1216,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 1141,
+          "y": 1220,
+          "w": 133,
+          "h": 64
+        },
+        {
+          "role": "B",
+          "x": 310,
+          "y": 1221,
+          "w": 460,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 870,
+          "y": 1221,
+          "w": 256,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 1290,
+          "y": 1221,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "B",
+          "x": 226,
+          "y": 1230,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "B",
+          "x": 787,
+          "y": 1230,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 1362,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 271,
+          "y": 1367,
+          "w": 129,
+          "h": 54
+        },
+        {
+          "role": "C",
+          "x": 491,
+          "y": 1367,
+          "w": 285,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 778,
+          "y": 1367,
+          "w": 581,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 1508,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 226,
+          "y": 1513,
+          "w": 1082,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 146,
+          "y": 1654,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 226,
+          "y": 1731,
+          "w": 751,
+          "h": 64
+        },
+        {
+          "role": "E",
+          "x": 1290,
+          "y": 1732,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "E",
+          "x": 982,
+          "y": 1741,
+          "w": 303,
+          "h": 54
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

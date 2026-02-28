@@ -1,0 +1,198 @@
+{
+  "question_id": "enem2020_d2_q162",
+  "stem": {
+    "text": "Questão 162",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "lei municipal para a edificação de casas em lotes\nde uma cidade determina que sejam obedecidos os\nseguintes critérios:\n•\nafastamento mínimo de 4 m da rua;\n•\nafastamento mínimo de 1 m da divisa com outro lote;\n•\nárea total construída da casa entre 40% e 50% da\nárea total do lote.\nUm construtor submeteu para aprovação na\nprefeitura dessa cidade uma planta com propostas para a\nconstrução de casas em seus 5 lotes. Cada lote tem área\nmedindo 200 m².\nA imagem apresenta um esquema, sem escala,\nno qual estão representados os lotes, as ruas e os\nafastamentos considerados nos projetos entre as\ncasas e as divisas dos lotes. As medidas indicadas no\nesquema estão expressas em metro.\n1\n1\n4\n1\n1\n1\nLote\nCasa 1\nCasa 2\n20\n4\n4\n10\n10\nRua\n10\n10\n2\n4\n4\n2\n2\n1\nLote\nCasa 3\nCasa 4\n20\nRua\n2\n4\n1\n4\n1\nLote\nCasa 5\n20\n1\nLote\nA prefeitura aprovará apenas a planta da casa\n1.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q162\\A_01.webp",
+          "bbox": {
+            "page": 24,
+            "col": 0,
+            "x": 1366,
+            "y": 1160,
+            "w": 18,
+            "h": 2441
+          },
+          "width": 18,
+          "height": 2441
+        },
+        {
+          "path": "assets\\enem2020_d2_q162\\A_02.webp",
+          "bbox": {
+            "page": 24,
+            "col": 0,
+            "x": 144,
+            "y": 1168,
+            "w": 1216,
+            "h": 223
+          },
+          "width": 1216,
+          "height": 223
+        },
+        {
+          "path": "assets\\enem2020_d2_q162\\A_03.webp",
+          "bbox": {
+            "page": 24,
+            "col": 0,
+            "x": 144,
+            "y": 1525,
+            "w": 1215,
+            "h": 1659
+          },
+          "width": 1215,
+          "height": 1659
+        }
+      ]
+    },
+    "B": {
+      "text": "2.",
+      "images": []
+    },
+    "C": {
+      "text": "3.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q162\\C_01.webp",
+          "bbox": {
+            "page": 24,
+            "col": 0,
+            "x": 146,
+            "y": 3266,
+            "w": 134,
+            "h": 329
+          },
+          "width": 134,
+          "height": 329
+        }
+      ]
+    },
+    "D": {
+      "text": "4.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 162,
+    "page_span": [
+      24
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 24,
+        "col": 0,
+        "x": 27,
+        "y": 1160,
+        "w": 1357,
+        "h": 35
+      },
+      "options": {
+        "A": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 1195,
+          "w": 1357,
+          "h": 2124
+        },
+        "B": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3319,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3386,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3453,
+          "w": 1357,
+          "h": 66
+        },
+        "E": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3519,
+          "w": 1357,
+          "h": -3163
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 1366,
+          "y": 1160,
+          "w": 18,
+          "h": 2441
+        },
+        {
+          "role": "A",
+          "x": 144,
+          "y": 1168,
+          "w": 1216,
+          "h": 223
+        },
+        {
+          "role": "A",
+          "x": 144,
+          "y": 1525,
+          "w": 1215,
+          "h": 1659
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 3266,
+          "w": 134,
+          "h": 329
+        }
+      ]
+    },
+    "source_pages": [
+      24
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1160,
+      "w": 397,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "incomplete_options: ['E']",
+      "option_E_empty",
+      "stem_leaked_into_A"
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q101",
+  "stem": {
+    "text": "Uma população (momento A) sofre isolamento\nem duas subpopulações (momento B) por um fator de\nisolamento (I). Passado um tempo, essas subpopulações\napresentam características fenotípicas e genotípicas que\nas distinguem (momento C), representadas na figura\npelas tonalidades de cor. O posterior desaparecimento\ndo fator de isolamento I pode levar, no momento D, às\nsituações D1 e D2.\nD\nC\nB\nA\nD1\nD2\nTempo\nA representação indica que, no momento D, na situação\nD1 ocorre um novo fator de isolamento geográfico.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q101\\stem_01.webp",
+        "bbox": {
+          "page": 5,
+          "col": 1,
+          "x": 1695,
+          "y": 1559,
+          "w": 397,
+          "h": 194
+        },
+        "width": 397,
+        "height": 194
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "D1 existe uma única população distribuída em",
+      "images": []
+    },
+    "B": {
+      "text": "gradiente.\nD1 ocorrem duas populações separadas por",
+      "images": []
+    },
+    "C": {
+      "text": "isolamento reprodutivo.\nD2 coexistem duas populações com características",
+      "images": []
+    },
+    "D": {
+      "text": "fenotípicas distintas.\nD2 foram preservadas as mesmas características",
+      "images": []
+    },
+    "E": {
+      "text": "fenotípicas da população original A.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 101,
+    "page_span": [
+      5
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 5,
+        "col": 1,
+        "x": 1384,
+        "y": 885,
+        "w": 1345,
+        "h": 1413
+      },
+      "options": {
+        "A": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 2298,
+          "w": 1345,
+          "h": 68
+        },
+        "B": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 2366,
+          "w": 1345,
+          "h": 136
+        },
+        "C": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 2502,
+          "w": 1345,
+          "h": 137
+        },
+        "D": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 2639,
+          "w": 1345,
+          "h": 136
+        },
+        "E": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 2775,
+          "w": 1345,
+          "h": 901
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1695,
+          "y": 1559,
+          "w": 397,
+          "h": 194
+        }
+      ]
+    },
+    "source_pages": [
+      5
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 885,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

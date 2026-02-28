@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q112",
+  "stem": {
+    "text": "Para garantir que produtos eletrônicos estejam\narmazenados de forma adequada antes da venda,\nalgumas empresas utilizam cartões indicadores de\numidade nas embalagens desses produtos. Alguns\ndesses cartões contêm um sal de cobalto que\nmuda de cor em presença de água, de acordo com\na equação química:\n∆\n< 0\nH\n(azul)\n(rosa)\nComo você procederia para reutilizar, num curto\nintervalo de tempo, um cartão que já estivesse com a\ncoloração rosa?\nResfriaria no congelador.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q112\\stem_01.webp",
+        "bbox": {
+          "page": 8,
+          "col": 1,
+          "x": 1398,
+          "y": 1938,
+          "w": 1215,
+          "h": 1214
+        },
+        "width": 1215,
+        "height": 1214
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Borrifaria com\nde água.\nspray",
+      "images": []
+    },
+    "B": {
+      "text": "Envolveria com papel alumínio.",
+      "images": []
+    },
+    "C": {
+      "text": "Aqueceria com secador de cabelos.",
+      "images": []
+    },
+    "D": {
+      "text": "Embrulharia em guardanapo de papel.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 112,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 1,
+        "x": 1384,
+        "y": 1930,
+        "w": 1345,
+        "h": 913
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 2843,
+          "w": 1345,
+          "h": 63
+        },
+        "B": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 2906,
+          "w": 1345,
+          "h": 63
+        },
+        "C": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 2969,
+          "w": 1345,
+          "h": 63
+        },
+        "D": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 3032,
+          "w": 1345,
+          "h": 64
+        },
+        "E": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 3096,
+          "w": 1345,
+          "h": 580
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1938,
+          "w": 1215,
+          "h": 1214
+        }
+      ]
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1930,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q116",
+  "stem": {
+    "text": "Um estudante tem uma fonte de tensão com corrente\ncontínua que opera em tensão fixa de 12 V. Como\nprecisa alimentar equipamentos que operam em tensões\nmenores, ele emprega quatro resistores de 100 Ω para\nconstruir um divisor de tensão. Obtém-se este divisor\nassociando os resistores, como exibido na figura. Os\naparelhos podem ser ligados entre os pontos\n,\n,\n,\ne\nA\nB\nC\nD\n, dependendo da tensão especificada.\nE\nFonte CC\n+\n−\n12 V\n100 Ω\n100 Ω\n100 Ω\n100 Ω\nA\nB\nC\nD\nE\nEle tem um equipamento que opera em 9,0 V com\numa resistência interna de 10 kΩ.\nEntre quais pontos do divisor de tensão esse equipamento\ndeve ser ligado para funcionar corretamente e qual será o\nvalor da intensidade da corrente nele estabelecida?\nEntre\ne\n; 30 mA.\nA\nC",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q116\\stem_01.webp",
+        "bbox": {
+          "page": 10,
+          "col": 0,
+          "x": 145,
+          "y": 933,
+          "w": 1194,
+          "h": 636
+        },
+        "width": 1194,
+        "height": 636
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Entre\ne\n; 30 mA.\nB\nE",
+      "images": []
+    },
+    "B": {
+      "text": "Entre\ne\n; 1,2 mA.\nA\nD",
+      "images": []
+    },
+    "C": {
+      "text": "Entre\ne\n; 0,9 mA.\nB\nE",
+      "images": []
+    },
+    "D": {
+      "text": "Entre\ne\n; 0,9 mA.\nA\nE",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 116,
+    "page_span": [
+      10
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 10,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1744
+      },
+      "options": {
+        "A": {
+          "page": 10,
+          "col": 0,
+          "x": 27,
+          "y": 2100,
+          "w": 1357,
+          "h": 66
+        },
+        "B": {
+          "page": 10,
+          "col": 0,
+          "x": 27,
+          "y": 2166,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 10,
+          "col": 0,
+          "x": 27,
+          "y": 2233,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 10,
+          "col": 0,
+          "x": 27,
+          "y": 2299,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 10,
+          "col": 0,
+          "x": 27,
+          "y": 2366,
+          "w": 1357,
+          "h": 1310
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 933,
+          "w": 1194,
+          "h": 636
+        }
+      ]
+    },
+    "source_pages": [
+      10
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

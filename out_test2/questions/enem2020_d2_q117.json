@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q117",
+  "stem": {
+    "text": "Questão 117\nPesquisadores dos Estados Unidos desenvolveram\numa nova técnica, que utiliza raios de luz infravermelha\n(invisíveis a olho nu) para destruir tumores. Primeiramente,\no paciente recebe uma injeção com versões modificadas\nde anticorpos que têm a capacidade de “grudar” apenas\nnas células cancerosas. Sozinhos, eles não fazem nada\ncontra o tumor. Entretanto, esses anticorpos estão ligados\na uma molécula, denominada IR700, que funcionará como\numa “microbomba”, que irá destruir o câncer. Em seguida, o\npaciente recebe raios infravermelhos. Esses raios penetram\nno corpo e chegam até a molécula IR700, que é ativada e\nlibera uma substância que ataca a célula cancerosa.\nDisponível em: http://super.abril.com.br. Acesso em: 13 dez. 2012 (adaptado).\nCom base nas etapas de desenvolvimento, o nome\napropriado para a técnica descrita é:\nRadioterapia.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q117\\stem_01.webp",
+        "bbox": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 204,
+          "w": 710,
+          "h": 924
+        },
+        "width": 710,
+        "height": 924
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Cromoterapia.",
+      "images": []
+    },
+    "B": {
+      "text": "Quimioterapia.",
+      "images": []
+    },
+    "C": {
+      "text": "Fotoimunoterapia.",
+      "images": []
+    },
+    "D": {
+      "text": "Terapia magnética.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 117,
+    "page_span": [
+      10
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 10,
+        "col": 1,
+        "x": 787,
+        "y": 203,
+        "w": 773,
+        "h": 694
+      },
+      "options": {
+        "A": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 897,
+          "w": 773,
+          "h": 47
+        },
+        "B": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 944,
+          "w": 773,
+          "h": 47
+        },
+        "C": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 991,
+          "w": 773,
+          "h": 48
+        },
+        "D": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1039,
+          "w": 773,
+          "h": 47
+        },
+        "E": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1086,
+          "w": 773,
+          "h": 42
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 787,
+          "y": 204,
+          "w": 710,
+          "h": 924
+        }
+      ]
+    },
+    "source_pages": [
+      10
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 225,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

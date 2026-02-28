@@ -1,0 +1,253 @@
+{
+  "question_id": "enem2020_d2_q103",
+  "stem": {
+    "text": "ambiente. O gás é facilmente solubilizado em água, capaz de absorver radiação infravermelha da superfície da terra\ne não conduz eletricidade. Ele é utilizado como matéria-prima para a fotossíntese até o limite de saturação. Após a fixação\npelos organismos autotróficos, o gás retorna ao meio ambiente pela respiração aeróbica, fermentação, decomposição\nou por resíduos industriais, queima de combustíveis fósseis e queimadas. Apesar da sua importância ecológica, seu\nexcesso causa perturbações no equilíbrio ambiental.\nConsiderando as propriedades descritas, o aumento atmosférico da substância afetará os organismos aquáticos em\nrazão da\nredução do potencial hidrogeniônico da água.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_01.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 524,
+          "y": 2021,
+          "w": 262,
+          "h": 61
+        },
+        "width": 262,
+        "height": 61
+      },
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_02.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 145,
+          "y": 2022,
+          "w": 378,
+          "h": 63
+        },
+        "width": 378,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_03.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 833,
+          "y": 2022,
+          "w": 91,
+          "h": 63
+        },
+        "width": 91,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_04.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 1157,
+          "y": 2022,
+          "w": 229,
+          "h": 54
+        },
+        "width": 229,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_05.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 927,
+          "y": 2023,
+          "w": 228,
+          "h": 53
+        },
+        "width": 228,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_06.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 144,
+          "y": 2098,
+          "w": 66,
+          "h": 45
+        },
+        "width": 66,
+        "height": 45
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "restrição da aerobiose pelo excesso de poluentes.",
+      "images": []
+    },
+    "B": {
+      "text": "diminuição da emissão de oxigênio pelos autótrofos.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q103\\B_01.webp",
+          "bbox": {
+            "page": 6,
+            "col": 0,
+            "x": 145,
+            "y": 2302,
+            "w": 199,
+            "h": 446
+          },
+          "width": 199,
+          "height": 446
+        }
+      ]
+    },
+    "C": {
+      "text": "limitação de transferência de energia entre os seres vivos.",
+      "images": []
+    },
+    "D": {
+      "text": "retração dos oceanos pelo congelamento do gás nos polos.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 103,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 27,
+        "y": 1881,
+        "w": 1359,
+        "h": 556
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2382,
+          "w": 1359,
+          "h": 133
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2460,
+          "w": 1359,
+          "h": 132
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2538,
+          "w": 1359,
+          "h": 132
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2615,
+          "w": 1359,
+          "h": 133
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 2693,
+          "w": 1359,
+          "h": 49
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 524,
+          "y": 2021,
+          "w": 262,
+          "h": 61
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2022,
+          "w": 378,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 833,
+          "y": 2022,
+          "w": 91,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1157,
+          "y": 2022,
+          "w": 229,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 927,
+          "y": 2023,
+          "w": 228,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2098,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "B",
+          "x": 145,
+          "y": 2302,
+          "w": 199,
+          "h": 446
+        }
+      ]
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1732,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

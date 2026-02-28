@@ -1,0 +1,716 @@
+{
+  "question_id": "enem2020_d2_q122",
+  "stem": {
+    "text": "O exame parasitológico de fezes é utilizado para\ndetectar ovos de parasitos. Um dos métodos utilizados,\ndenominado\nde\ncentrífugo-flutuação,\nconsidera\na\ndensidade dos ovos em relação a uma solução de\n. Assim, ovos que flutuam na\ndensidade 1,15 g mL\n−1\nsuperfície dessa solução são detectados. Os dados\nde densidade dos ovos de alguns parasitos estão\napresentados na tabela.\nParasito\nDensidade (g mL\n)\n1\n-\n1,06\nAncylostoma\n1,11\nAscaris lumbricoides\n1,13\nAscaris suum\n1,18\nSchistosoma mansoni\n1,30\nTaenia saginata\nIdentificação e análise de viabilidade de ovos de helmintos em um\nZERBINI, A. M.\nsistema de tratamento de esgotos domésticos constituídos de reatores anaeróbios e\nrampas de escoamento superficial\n. Belo Horizonte: Prosab, 2001 (adaptado).\nConsiderando-se a densidade dos ovos e da solução, ovos\nde quais parasitos podem ser detectados por esse método?\nA. lumbricoides, A. suum e S. mansoni.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_02.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 1627
+        },
+        "width": 18,
+        "height": 1627
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_03.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 228,
+          "y": 421,
+          "w": 51,
+          "h": 55
+        },
+        "width": 51,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_04.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 855,
+          "y": 421,
+          "w": 130,
+          "h": 55
+        },
+        "width": 130,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_05.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 451,
+          "y": 422,
+          "w": 395,
+          "h": 120
+        },
+        "width": 395,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_06.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 996,
+          "y": 422,
+          "w": 242,
+          "h": 54
+        },
+        "width": 242,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_07.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 290,
+          "y": 431,
+          "w": 158,
+          "h": 45
+        },
+        "width": 158,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_08.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1133,
+          "y": 431,
+          "w": 225,
+          "h": 108
+        },
+        "width": 225,
+        "height": 108
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_09.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 479,
+          "w": 306,
+          "h": 54
+        },
+        "width": 306,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_10.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 748,
+          "y": 479,
+          "w": 382,
+          "h": 54
+        },
+        "width": 382,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_11.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 536,
+          "w": 385,
+          "h": 54
+        },
+        "width": 385,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_12.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1056,
+          "y": 536,
+          "w": 221,
+          "h": 54
+        },
+        "width": 221,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_13.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 593,
+          "w": 342,
+          "h": 54
+        },
+        "width": 342,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_14.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 730,
+          "y": 593,
+          "w": 170,
+          "h": 63
+        },
+        "width": 170,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_15.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1096,
+          "y": 593,
+          "w": 263,
+          "h": 63
+        },
+        "width": 263,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_16.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 501,
+          "y": 602,
+          "w": 212,
+          "h": 45
+        },
+        "width": 212,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_17.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 974,
+          "y": 602,
+          "w": 302,
+          "h": 102
+        },
+        "width": 302,
+        "height": 102
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_18.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 650,
+          "w": 959,
+          "h": 111
+        },
+        "width": 959,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_19.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1291,
+          "y": 659,
+          "w": 67,
+          "h": 45
+        },
+        "width": 67,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_20.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 706,
+          "w": 221,
+          "h": 64
+        },
+        "width": 221,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_21.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1122,
+          "y": 706,
+          "w": 76,
+          "h": 55
+        },
+        "width": 76,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_22.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 540,
+          "y": 707,
+          "w": 288,
+          "h": 63
+        },
+        "width": 288,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_23.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1213,
+          "y": 707,
+          "w": 146,
+          "h": 54
+        },
+        "width": 146,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_24.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 764,
+          "w": 435,
+          "h": 54
+        },
+        "width": 435,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_25.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 599,
+          "y": 764,
+          "w": 760,
+          "h": 63
+        },
+        "width": 760,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_26.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 142,
+          "y": 893,
+          "w": 1217,
+          "h": 463
+        },
+        "width": 1217,
+        "height": 463
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "S. mansoni, T. saginata e Ancylostoma.",
+      "images": []
+    },
+    "B": {
+      "text": "Ancylostoma, A. lumbricoides e A. suum.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q122\\B_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 146,
+            "y": 1643,
+            "w": 344,
+            "h": 196
+          },
+          "width": 344,
+          "height": 196
+        }
+      ]
+    },
+    "C": {
+      "text": "T. saginata, S. mansoni e A. lumbricoides.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q122\\C_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 956,
+            "y": 1790,
+            "w": 142,
+            "h": 45
+          },
+          "width": 142,
+          "height": 45
+        }
+      ]
+    },
+    "D": {
+      "text": "A. lumbricoides, A. suum e T. saginata.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q122\\D_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 146,
+            "y": 1843,
+            "w": 337,
+            "h": 130
+          },
+          "width": 337,
+          "height": 130
+        }
+      ]
+    },
+    "E": {
+      "text": "E",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q122\\E_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 634,
+            "y": 1915,
+            "w": 424,
+            "h": 63
+          },
+          "width": 424,
+          "height": 63
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 122,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1294
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1650,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1717,
+          "w": 1357,
+          "h": 66
+        },
+        "C": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1783,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1850,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1917,
+          "w": 1357,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 1627
+        },
+        {
+          "role": "stem",
+          "x": 228,
+          "y": 421,
+          "w": 51,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 855,
+          "y": 421,
+          "w": 130,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 451,
+          "y": 422,
+          "w": 395,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 996,
+          "y": 422,
+          "w": 242,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 290,
+          "y": 431,
+          "w": 158,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1133,
+          "y": 431,
+          "w": 225,
+          "h": 108
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 479,
+          "w": 306,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 748,
+          "y": 479,
+          "w": 382,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 536,
+          "w": 385,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1056,
+          "y": 536,
+          "w": 221,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 593,
+          "w": 342,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 730,
+          "y": 593,
+          "w": 170,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1096,
+          "y": 593,
+          "w": 263,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 501,
+          "y": 602,
+          "w": 212,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 974,
+          "y": 602,
+          "w": 302,
+          "h": 102
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 650,
+          "w": 959,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 1291,
+          "y": 659,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 706,
+          "w": 221,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1122,
+          "y": 706,
+          "w": 76,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 540,
+          "y": 707,
+          "w": 288,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1213,
+          "y": 707,
+          "w": 146,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 764,
+          "w": 435,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 599,
+          "y": 764,
+          "w": 760,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 142,
+          "y": 893,
+          "w": 1217,
+          "h": 463
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 1643,
+          "w": 344,
+          "h": 196
+        },
+        {
+          "role": "C",
+          "x": 956,
+          "y": 1790,
+          "w": 142,
+          "h": 45
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 1843,
+          "w": 337,
+          "h": 130
+        },
+        {
+          "role": "E",
+          "x": 634,
+          "y": 1915,
+          "w": 424,
+          "h": 63
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

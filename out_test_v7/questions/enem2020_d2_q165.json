@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q165",
+  "stem": {
+    "text": "O técnico de um time de basquete pretende aumentar\na estatura média de sua equipe de 1,93 m para, no\nmínimo, 1,99 m. Para tanto, dentre os 15 jogadores que\nfazem parte de sua equipe, irá substituir os quatro mais\nbaixos, de estaturas: 1,78 m, 1,82 m, 1,84 m e 1,86 m.\nPara isso, o técnico contratou um novo jogador de 2,02 m.\nOs outros três jogadores que ele ainda precisa contratar\ndevem satisfazer à sua necessidade de aumentar a média\ndas estaturas da equipe. Ele fi xará a média das estaturas\npara os três jogadores que ainda precisa contratar dentro\ndo critério inicialmente estabelecido.\nQual deverá ser a média mínima das estaturas, em metro,\nque ele deverá fi xar para o grupo de três novos jogadores\nque ainda irá contratar?\n1,96",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "1,98",
+      "images": []
+    },
+    "B": {
+      "text": "2,05",
+      "images": []
+    },
+    "C": {
+      "text": "2,06",
+      "images": []
+    },
+    "D": {
+      "text": "2,08",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 165,
+    "page_span": [
+      25
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 25,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1045
+      },
+      "options": {
+        "A": {
+          "page": 25,
+          "col": 0,
+          "x": 27,
+          "y": 1401,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 25,
+          "col": 0,
+          "x": 27,
+          "y": 1468,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 25,
+          "col": 0,
+          "x": 27,
+          "y": 1535,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 25,
+          "col": 0,
+          "x": 27,
+          "y": 1601,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 25,
+          "col": 0,
+          "x": 27,
+          "y": 1668,
+          "w": 1357,
+          "h": 74
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      25
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

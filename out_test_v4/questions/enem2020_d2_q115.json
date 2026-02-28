@@ -1,0 +1,533 @@
+{
+  "question_id": "enem2020_d2_q115",
+  "stem": {
+    "text": "Instituições acadêmicas e de pesquisa no mundo estão\ninserindo genes em genomas de plantas que possam\ncodificar produtos de interesse farmacológico. No Brasil,\nestá sendo desenvolvida uma variedade de soja com um\nviricida ou microbicida capaz de prevenir a contaminação\npelo vírus causador da aids. Essa leguminosa está sendo\ninduzida a produzir a enzima cianovirina-N, que tem\neficiência comprovada contra o vírus.\nPesquisa Fapesp\nOLIVEIRA, M. Remédio na planta.\n, n. 206, abr. 2013.\nA técnica para gerar essa leguminosa é um exemplo de\nhibridismo.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_01.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 1662,
+          "w": 302,
+          "h": 59
+        },
+        "width": 302,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_02.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 1797,
+          "w": 200,
+          "h": 54
+        },
+        "width": 200,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_03.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2075,
+          "y": 1797,
+          "w": 243,
+          "h": 63
+        },
+        "width": 243,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_04.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1611,
+          "y": 1806,
+          "w": 452,
+          "h": 54
+        },
+        "width": 452,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_05.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2330,
+          "y": 1806,
+          "w": 281,
+          "h": 54
+        },
+        "width": 281,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_06.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 1863,
+          "w": 188,
+          "h": 55
+        },
+        "width": 188,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_07.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2070,
+          "y": 1863,
+          "w": 310,
+          "h": 64
+        },
+        "width": 310,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_08.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1591,
+          "y": 1864,
+          "w": 474,
+          "h": 63
+        },
+        "width": 474,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_09.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2391,
+          "y": 1864,
+          "w": 219,
+          "h": 60
+        },
+        "width": 219,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_10.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1398,
+          "y": 1930,
+          "w": 529,
+          "h": 54
+        },
+        "width": 529,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_11.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1930,
+          "y": 1930,
+          "w": 681,
+          "h": 63
+        },
+        "width": 681,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_12.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1397,
+          "y": 1997,
+          "w": 157,
+          "h": 54
+        },
+        "width": 157,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_13.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1628,
+          "y": 1997,
+          "w": 244,
+          "h": 54
+        },
+        "width": 244,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_14.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2015,
+          "y": 1997,
+          "w": 598,
+          "h": 63
+        },
+        "width": 598,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_15.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1557,
+          "y": 2006,
+          "w": 66,
+          "h": 45
+        },
+        "width": 66,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_16.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1875,
+          "y": 2006,
+          "w": 738,
+          "h": 120
+        },
+        "width": 738,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_17.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1399,
+          "y": 2130,
+          "w": 184,
+          "h": 54
+        },
+        "width": 184,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_18.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1662,
+          "y": 2130,
+          "w": 182,
+          "h": 63
+        },
+        "width": 182,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_19.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 1918,
+          "y": 2130,
+          "w": 472,
+          "h": 60
+        },
+        "width": 472,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q115\\stem_20.webp",
+        "bbox": {
+          "page": 9,
+          "col": 1,
+          "x": 2409,
+          "y": 2131,
+          "w": 202,
+          "h": 62
+        },
+        "width": 202,
+        "height": 62
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "transgenia.",
+      "images": []
+    },
+    "B": {
+      "text": "conjugação.",
+      "images": []
+    },
+    "C": {
+      "text": "terapia gênica.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q115\\C_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 1,
+            "x": 1400,
+            "y": 2438,
+            "w": 405,
+            "h": 330
+          },
+          "width": 405,
+          "height": 330
+        }
+      ]
+    },
+    "D": {
+      "text": "melhoramento genético.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 115,
+    "page_span": [
+      9
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 1,
+        "x": 1384,
+        "y": 1654,
+        "w": 1345,
+        "h": 791
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2445,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2512,
+          "w": 1345,
+          "h": 67
+        },
+        "C": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2579,
+          "w": 1345,
+          "h": 66
+        },
+        "D": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2645,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 2712,
+          "w": 1345,
+          "h": 964
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1662,
+          "w": 302,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1797,
+          "w": 200,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2075,
+          "y": 1797,
+          "w": 243,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1611,
+          "y": 1806,
+          "w": 452,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2330,
+          "y": 1806,
+          "w": 281,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1863,
+          "w": 188,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 2070,
+          "y": 1863,
+          "w": 310,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1591,
+          "y": 1864,
+          "w": 474,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2391,
+          "y": 1864,
+          "w": 219,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1930,
+          "w": 529,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1930,
+          "y": 1930,
+          "w": 681,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 1997,
+          "w": 157,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1628,
+          "y": 1997,
+          "w": 244,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2015,
+          "y": 1997,
+          "w": 598,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1557,
+          "y": 2006,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1875,
+          "y": 2006,
+          "w": 738,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 2130,
+          "w": 184,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1662,
+          "y": 2130,
+          "w": 182,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1918,
+          "y": 2130,
+          "w": 472,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2409,
+          "y": 2131,
+          "w": 202,
+          "h": 62
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 2438,
+          "w": 405,
+          "h": 330
+        }
+      ]
+    },
+    "source_pages": [
+      9
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1654,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

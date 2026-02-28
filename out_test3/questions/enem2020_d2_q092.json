@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q092",
+  "stem": {
+    "text": "Questão 92\nbiodegradáveis.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_01.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 77,
+          "y": 1099,
+          "w": 482,
+          "h": 563
+        },
+        "width": 482,
+        "height": 563
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "não são tóxicos.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "não precisam ser reciclados.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 92,
+    "page_span": [
+      2
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 2,
+        "col": 0,
+        "x": 15,
+        "y": 1098,
+        "w": 544,
+        "h": 295
+      },
+      "options": {
+        "A": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 1393,
+          "w": 544,
+          "h": 44
+        },
+        "B": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 1437,
+          "w": 544,
+          "h": 43
+        },
+        "C": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 1480,
+          "w": 544,
+          "h": 44
+        },
+        "D": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 1524,
+          "w": 544,
+          "h": 44
+        },
+        "E": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 1568,
+          "w": 544,
+          "h": 533
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 1099,
+          "w": 482,
+          "h": 563
+        }
+      ]
+    },
+    "source_pages": [
+      2
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1098,
+      "w": 273,
+      "h": 39
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

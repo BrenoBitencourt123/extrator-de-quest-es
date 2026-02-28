@@ -1,0 +1,152 @@
+{
+  "question_id": "enem2020_d2_q180",
+  "stem": {
+    "text": "Com o objetivo de contratar uma empresa responsável\npelo serviço de atendimento ao público, os executivos\nde uma agência bancária realizaram uma pesquisa de\nsatisfação envolvendo cinco empresas especializadas\nnesse segmento. Os procedimentos analisados (com\npesos que medem sua importância para a agência) e\nas respectivas notas que cada empresa recebeu estão\norganizados no quadro.\nNotas da empresa\nProcedimento\nPeso\nX\nY\nZ\nW\nT\nRapidez no\n3\n5\n1\n4\n3\n4\natendimento\nClareza nas\ninformações\n5\n1\n4\n3\n3\n2\npassadas aos\nclientes\nCortesia no\n2\n2\n2\n2\n3\n4\natendimento\nA agência bancária contratará a empresa com a maior\nmédia ponderada das notas obtidas nos procedimentos\nanalisados.\nApós a análise dos resultados da pesquisa de satisfação,\nos executivos da agência bancária contrataram a empresa\nX.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_01.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 2235,
+          "y": 1919,
+          "w": 378,
+          "h": 281
+        },
+        "width": 378,
+        "height": 281
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_02.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1402,
+          "y": 2284,
+          "w": 1214,
+          "h": 737
+        },
+        "width": 1214,
+        "height": 737
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Y.",
+      "images": []
+    },
+    "B": {
+      "text": "Z.",
+      "images": []
+    },
+    "C": {
+      "text": "W.",
+      "images": []
+    },
+    "D": {
+      "text": "T.",
+      "images": []
+    },
+    "E": {
+      "text": "03",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 180,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 1,
+        "x": 1384,
+        "y": 1738,
+        "w": 1345,
+        "h": 1543
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3281,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3348,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3414,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3481,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3548,
+          "w": 1345,
+          "h": 128
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 2235,
+          "y": 1919,
+          "w": 378,
+          "h": 281
+        },
+        {
+          "role": "stem",
+          "x": 1402,
+          "y": 2284,
+          "w": 1214,
+          "h": 737
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1738,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

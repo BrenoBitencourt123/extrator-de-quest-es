@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q144",
+  "stem": {
+    "text": "Uma torneira está gotejando água em um balde\ncom capacidade de 18 litros. No instante atual, o\nbalde se encontra com ocupação de 50% de sua\ncapacidade. A cada segundo caem 5 gotas de água\nda torneira, e uma gota é formada, em média, por\n5 × 10\nmL de água.\n−2\nQuanto tempo, em hora, será necessário para encher\ncompletamente o balde, partindo do instante atual?\n2 × 10\n1",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "1 × 10\n1",
+      "images": []
+    },
+    "B": {
+      "text": "2 × 10\n−2",
+      "images": []
+    },
+    "C": {
+      "text": "1 × 10\n−2",
+      "images": []
+    },
+    "D": {
+      "text": "1 × 10\n−3",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 144,
+    "page_span": [
+      18
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 18,
+        "col": 1,
+        "x": 1384,
+        "y": 2283,
+        "w": 1345,
+        "h": 717
+      },
+      "options": {
+        "A": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 3000,
+          "w": 1345,
+          "h": 131
+        },
+        "B": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 3131,
+          "w": 1345,
+          "h": 131
+        },
+        "C": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 3262,
+          "w": 1345,
+          "h": 132
+        },
+        "D": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 3394,
+          "w": 1345,
+          "h": 131
+        },
+        "E": {
+          "page": 18,
+          "col": 1,
+          "x": 1384,
+          "y": 3525,
+          "w": 1345,
+          "h": 151
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      18
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 2283,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

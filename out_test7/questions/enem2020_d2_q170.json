@@ -1,0 +1,256 @@
+{
+  "question_id": "enem2020_d2_q170",
+  "stem": {
+    "text": "Questão 170\nAntônio, Joaquim e José são sócios de uma\nempresa cujo capital é dividido, entre os três, em\npartes proporcionais a: 4, 6 e 6, respectivamente. Com\na intenção de igualar a participação dos três sócios no\ncapital da empresa, Antônio pretende adquirir uma fração\ndo capital de cada um dos outros dois sócios.\nA fração do capital de cada sócio que Antônio deverá\nadquirir é\n1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q170\\stem_01.webp",
+        "bbox": {
+          "page": 26,
+          "col": 1,
+          "x": 1399,
+          "y": 363,
+          "w": 487,
+          "h": 122
+        },
+        "width": 487,
+        "height": 122
+      },
+      {
+        "path": "assets\\enem2020_d2_q170\\stem_02.webp",
+        "bbox": {
+          "page": 26,
+          "col": 1,
+          "x": 1979,
+          "y": 422,
+          "w": 633,
+          "h": 54
+        },
+        "width": 633,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q170\\stem_03.webp",
+        "bbox": {
+          "page": 26,
+          "col": 1,
+          "x": 1396,
+          "y": 479,
+          "w": 1217,
+          "h": 399
+        },
+        "width": 1217,
+        "height": 399
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2\n1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q170\\A_01.webp",
+          "bbox": {
+            "page": 26,
+            "col": 1,
+            "x": 1400,
+            "y": 930,
+            "w": 130,
+            "h": 88
+          },
+          "width": 130,
+          "height": 88
+        }
+      ]
+    },
+    "B": {
+      "text": "3\n1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q170\\B_01.webp",
+          "bbox": {
+            "page": 26,
+            "col": 1,
+            "x": 1400,
+            "y": 1093,
+            "w": 130,
+            "h": 88
+          },
+          "width": 130,
+          "height": 88
+        }
+      ]
+    },
+    "C": {
+      "text": "9\n2",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q170\\C_01.webp",
+          "bbox": {
+            "page": 26,
+            "col": 1,
+            "x": 1400,
+            "y": 1241,
+            "w": 130,
+            "h": 240
+          },
+          "width": 130,
+          "height": 240
+        }
+      ]
+    },
+    "D": {
+      "text": "3\n4",
+      "images": []
+    },
+    "E": {
+      "text": "3",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q170\\E_01.webp",
+          "bbox": {
+            "page": 26,
+            "col": 1,
+            "x": 1400,
+            "y": 1537,
+            "w": 130,
+            "h": 95
+          },
+          "width": 130,
+          "height": 95
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 170,
+    "page_span": [
+      26
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 26,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 561
+      },
+      "options": {
+        "A": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 917,
+          "w": 1345,
+          "h": 163
+        },
+        "B": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1080,
+          "w": 1345,
+          "h": 148
+        },
+        "C": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1228,
+          "w": 1345,
+          "h": 148
+        },
+        "D": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1376,
+          "w": 1345,
+          "h": 148
+        },
+        "E": {
+          "page": 26,
+          "col": 1,
+          "x": 1384,
+          "y": 1524,
+          "w": 1345,
+          "h": 136
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 363,
+          "w": 487,
+          "h": 122
+        },
+        {
+          "role": "stem",
+          "x": 1979,
+          "y": 422,
+          "w": 633,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 479,
+          "w": 1217,
+          "h": 399
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 930,
+          "w": 130,
+          "h": 88
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 1093,
+          "w": 130,
+          "h": 88
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 1241,
+          "w": 130,
+          "h": 240
+        },
+        {
+          "role": "E",
+          "x": 1400,
+          "y": 1537,
+          "w": 130,
+          "h": 95
+        }
+      ]
+    },
+    "source_pages": [
+      26
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

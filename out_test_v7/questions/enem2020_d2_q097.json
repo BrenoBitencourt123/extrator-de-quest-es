@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q097",
+  "stem": {
+    "text": "Grandes reservatórios de óleo leve de melhor\nqualidade e que produz petróleo mais fino foram\ndescobertos\nno\nlitoral\nbrasileiro\nnuma\ncamada\ndenominada pré-sal, formada há 150 milhões de anos.\nA utilização desse recurso energético acarreta para o\nambiente um desequilíbrio no ciclo do\nnitrogênio,\ndevido\nà\nnitrificação\nambiental",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "transformando amônia em nitrito.\nnitrogênio, devido ao aumento dos compostos",
+      "images": []
+    },
+    "B": {
+      "text": "nitrogenados no ambiente terrestre.\ncarbono, devido ao aumento dos carbonatos",
+      "images": []
+    },
+    "C": {
+      "text": "dissolvidos no ambiente marinho.\ncarbono, devido à liberação das cadeias carbônicas",
+      "images": []
+    },
+    "D": {
+      "text": "aprisionadas abaixo dos sedimentos.\nfósforo, devido à liberação dos fosfatos acumulados",
+      "images": []
+    },
+    "E": {
+      "text": "no ambiente marinho.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 97,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 540
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 896,
+          "w": 1345,
+          "h": 146
+        },
+        "B": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1042,
+          "w": 1345,
+          "h": 146
+        },
+        "C": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1188,
+          "w": 1345,
+          "h": 145
+        },
+        "D": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1333,
+          "w": 1345,
+          "h": 146
+        },
+        "E": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1479,
+          "w": 1345,
+          "h": 147
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

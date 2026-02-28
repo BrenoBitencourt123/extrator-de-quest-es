@@ -1,0 +1,152 @@
+{
+  "question_id": "enem2020_d2_q152",
+  "stem": {
+    "text": "Um processo de aeração, que consiste na introdução\nde ar num líquido, acontece do seguinte modo: uma\nbomba B retira o líquido de um tanque T1 e o faz passar\npelo aerador A1, que aumenta o volume do líquido em\n15%, e em seguida pelo aerador A2, ganhando novo\naumento de volume de 10%. Ao final, ele fica armazenado\nnum tanque T2, de acordo com a figura.\nA2\nA1\nT1\nT2\nB\nOs tanques T1 e T2 são prismas retos de bases\nretangulares, sendo que a base de T1 tem comprimento\ne\nc\nc\ne largura 2L.\nlargura L, e a base de T2 tem comprimento\n2\nPara\nfinalizar\no\nprocesso\nde\naeração\nsem\nderramamento do líquido em T2, o responsável deve\nsaber a relação entre a altura da coluna de líquido que já\nsaiu de T1, denotada por\n, e a altura da coluna de líquido\nX\nque chegou a T2, denotada por\n.\ny\nDisponível em: www.dec.ufcg.edu.br. Acesso em: 21 abr. 2015.\nA equação que relaciona as medidas das alturas\ne\né\ny\nx\ndada por\n1,265\ny\n=\nx",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q152\\stem_01.webp",
+        "bbox": {
+          "page": 21,
+          "col": 0,
+          "x": 150,
+          "y": 929,
+          "w": 1203,
+          "h": 496
+        },
+        "width": 1203,
+        "height": 496
+      },
+      {
+        "path": "assets\\enem2020_d2_q152\\stem_02.webp",
+        "bbox": {
+          "page": 21,
+          "col": 0,
+          "x": 145,
+          "y": 1653,
+          "w": 1188,
+          "h": 115
+        },
+        "width": 1188,
+        "height": 115
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1,250\ny\n=\nx",
+      "images": []
+    },
+    "B": {
+      "text": "1,150\ny\n=\nx",
+      "images": []
+    },
+    "C": {
+      "text": "1,125\ny\n=\nx",
+      "images": []
+    },
+    "D": {
+      "text": "y\n= x",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 152,
+    "page_span": [
+      21
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 21,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1996
+      },
+      "options": {
+        "A": {
+          "page": 21,
+          "col": 0,
+          "x": 27,
+          "y": 2352,
+          "w": 1357,
+          "h": 105
+        },
+        "B": {
+          "page": 21,
+          "col": 0,
+          "x": 27,
+          "y": 2457,
+          "w": 1357,
+          "h": 106
+        },
+        "C": {
+          "page": 21,
+          "col": 0,
+          "x": 27,
+          "y": 2563,
+          "w": 1357,
+          "h": 105
+        },
+        "D": {
+          "page": 21,
+          "col": 0,
+          "x": 27,
+          "y": 2668,
+          "w": 1357,
+          "h": 106
+        },
+        "E": {
+          "page": 21,
+          "col": 0,
+          "x": 27,
+          "y": 2774,
+          "w": 1357,
+          "h": 94
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 150,
+          "y": 929,
+          "w": 1203,
+          "h": 496
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1653,
+          "w": 1188,
+          "h": 115
+        }
+      ]
+    },
+    "source_pages": [
+      21
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q130",
+  "stem": {
+    "text": "Herschel, em 1880, começou a escrever sobre a condensação da luz solar no foco de uma lente e queria verificar\nde que maneira os raios coloridos contribuem para o aquecimento. Para isso, ele projetou sobre um anteparo o espectro\nsolar obtido com um prisma, colocou termômetros nas diversas faixas de cores e verificou nos dados obtidos que um\ndos termômetros iluminados indicou um aumento de temperatura maior para uma determinada faixa de frequências.\nSAYURI, M.; GASPAR, M. B. Infravermelho na sala de aula. Disponível em: www.cienciamao.usp.br. Acesso em: 15 ago. 2016 (adaptado).\nPara verificar a hipótese de Herschel, um estudante montou o dispositivo apresentado na figura. Nesse aparato,\ncinco recipientes contendo água, à mesma temperatura inicial, e separados por um material isolante térmico e refletor são\nposicionados lado a lado (A, B, C, D e E) no interior de uma caixa de material isolante térmico e opaco. A luz solar, ao entrar\nna caixa, atravessa o prisma e incide sobre os recipientes. O estudante aguarda até que ocorra o aumento da temperatura\ne a afere em cada recipiente.\nIncidência de luz\nsolar\nPRISMA\nCaixa isolada e\nopaca\nLuz\nsolar\ndecomposta\nVioleta\nVermelho\nEspectro\nvisível\nA\nB\nC\nD\nE\nRecipientes\nEm qual dos recipientes a água terá maior temperatura ao final do experimento?\nA",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_01.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 887,
+          "y": 1023,
+          "w": 983,
+          "h": 1261
+        },
+        "width": 983,
+        "height": 1261
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "B",
+      "images": []
+    },
+    "B": {
+      "text": "C",
+      "images": []
+    },
+    "C": {
+      "text": "D",
+      "images": []
+    },
+    "D": {
+      "text": "E",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 130,
+    "page_span": [
+      14
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 14,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 2039,
+        "h": 2082
+      },
+      "options": {
+        "A": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2438,
+          "w": 2039,
+          "h": 66
+        },
+        "B": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2504,
+          "w": 2039,
+          "h": 65
+        },
+        "C": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2569,
+          "w": 2039,
+          "h": 66
+        },
+        "D": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2635,
+          "w": 2039,
+          "h": 66
+        },
+        "E": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2701,
+          "w": 2039,
+          "h": 46
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 887,
+          "y": 1023,
+          "w": 983,
+          "h": 1261
+        }
+      ]
+    },
+    "source_pages": [
+      14
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

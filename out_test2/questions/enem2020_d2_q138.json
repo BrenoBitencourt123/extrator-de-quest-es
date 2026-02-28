@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q138",
+  "stem": {
+    "text": "Questão 138\nDado: 1 dm³ = 1 L.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "escala usada pelo arquiteto foi\n1 : 10\nA\n1 : 100",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q138\\A_01.webp",
+          "bbox": {
+            "page": 17,
+            "col": 0,
+            "x": 77,
+            "y": 205,
+            "w": 403,
+            "h": 502
+          },
+          "width": 403,
+          "height": 502
+        }
+      ]
+    },
+    "B": {
+      "text": "1 : 1 000",
+      "images": []
+    },
+    "C": {
+      "text": "1 : 10 000",
+      "images": []
+    },
+    "D": {
+      "text": "1 : 100 000",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 138,
+    "page_span": [
+      17
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 17,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 465,
+        "h": 228
+      },
+      "options": {
+        "A": {
+          "page": 17,
+          "col": 0,
+          "x": 15,
+          "y": 431,
+          "w": 465,
+          "h": 100
+        },
+        "B": {
+          "page": 17,
+          "col": 0,
+          "x": 15,
+          "y": 531,
+          "w": 465,
+          "h": 47
+        },
+        "C": {
+          "page": 17,
+          "col": 0,
+          "x": 15,
+          "y": 578,
+          "w": 465,
+          "h": 47
+        },
+        "D": {
+          "page": 17,
+          "col": 0,
+          "x": 15,
+          "y": 625,
+          "w": 465,
+          "h": 47
+        },
+        "E": {
+          "page": 17,
+          "col": 0,
+          "x": 15,
+          "y": 672,
+          "w": 465,
+          "h": 43
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 77,
+          "y": 205,
+          "w": 403,
+          "h": 502
+        }
+      ]
+    },
+    "source_pages": [
+      17
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "question_id": "enem2020_d2_q158",
+  "stem": {
+    "text": "Questão 158\nrespectivamente.\nC\nA\nsegundo o esquema da figura.\npropostas é\n4.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q158\\stem_01.webp",
+        "bbox": {
+          "page": 23,
+          "col": 0,
+          "x": 77,
+          "y": 1078,
+          "w": 405,
+          "h": 1007
+        },
+        "width": 405,
+        "height": 1007
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "14.",
+      "images": []
+    },
+    "B": {
+      "text": "17.",
+      "images": []
+    },
+    "C": {
+      "text": "35.",
+      "images": []
+    },
+    "D": {
+      "text": "48.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 158,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 0,
+        "x": 15,
+        "y": 1076,
+        "w": 467,
+        "h": 804
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 1880,
+          "w": 467,
+          "h": 36
+        },
+        "B": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 1916,
+          "w": 467,
+          "h": 36
+        },
+        "C": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 1952,
+          "w": 467,
+          "h": 36
+        },
+        "D": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 1988,
+          "w": 467,
+          "h": 36
+        },
+        "E": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 2024,
+          "w": 467,
+          "h": -1821
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 1078,
+          "w": 405,
+          "h": 1007
+        }
+      ]
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1076,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

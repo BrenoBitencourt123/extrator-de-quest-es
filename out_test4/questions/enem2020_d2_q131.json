@@ -1,0 +1,174 @@
+{
+  "question_id": "enem2020_d2_q131",
+  "stem": {
+    "text": "Questão 131",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q131\\stem_01.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 145,
+          "y": 2755,
+          "w": 298,
+          "h": 59
+        },
+        "width": 298,
+        "height": 59
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "+ B + C → D    (a reação ocorre a altas pressões).",
+      "images": []
+    },
+    "B": {
+      "text": "A + B → C + D    (a reação é fortemente endotérmica).",
+      "images": []
+    },
+    "C": {
+      "text": "A + 3B → C    (a reação ocorre com uso de solvente orgânico).",
+      "images": []
+    },
+    "D": {
+      "text": "3A + 2B → 2C → 3D + 2E    (a reação ocorrre sob pressão atmosférica).\nD\n1−",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q131\\D_01.webp",
+          "bbox": {
+            "page": 14,
+            "col": 0,
+            "x": 146,
+            "y": 3194,
+            "w": 644,
+            "h": 390
+          },
+          "width": 644,
+          "height": 390
+        }
+      ]
+    },
+    "E": {
+      "text": "A +\nE\n2",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q131\\E_01.webp",
+          "bbox": {
+            "page": 14,
+            "col": 0,
+            "x": 1934,
+            "y": 3499,
+            "w": 132,
+            "h": 54
+          },
+          "width": 132,
+          "height": 54
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 131,
+    "page_span": [
+      14
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 14,
+        "col": 0,
+        "x": 27,
+        "y": 2747,
+        "w": 2039,
+        "h": 425
+      },
+      "options": {
+        "A": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3172,
+          "w": 2039,
+          "h": 77
+        },
+        "B": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3249,
+          "w": 2039,
+          "h": 68
+        },
+        "C": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3317,
+          "w": 2039,
+          "h": 69
+        },
+        "D": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3386,
+          "w": 2039,
+          "h": 95
+        },
+        "E": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3481,
+          "w": 2039,
+          "h": 195
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2755,
+          "w": 298,
+          "h": 59
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 3194,
+          "w": 644,
+          "h": 390
+        },
+        {
+          "role": "E",
+          "x": 1934,
+          "y": 3499,
+          "w": 132,
+          "h": 54
+        }
+      ]
+    },
+    "source_pages": [
+      14
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2747,
+      "w": 505,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

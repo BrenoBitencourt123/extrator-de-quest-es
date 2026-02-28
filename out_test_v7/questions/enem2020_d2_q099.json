@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q099",
+  "stem": {
+    "text": "Você foi contratado para sincronizar os quatro\nsemáforos de uma avenida, indicados pelas letras O, A,\nB e C, conforme a figura.\nC\nB\nA\nO\nOs semáforos estão separados por uma distância\nde 500 m. Segundo os dados estatísticos da companhia\ncontroladora de trânsito, um veículo, que está\ninicialmente parado no semáforo O, tipicamente parte\naté atingir a\ncom aceleração constante de 1 m s\n−2\nvelocidade de 72 km h\ne, a partir daí, prossegue com\n−1\nvelocidade constante. Você deve ajustar os semáforos\nA, B e C de modo que eles mudem para a cor verde\nquando o veículo estiver a 100 m de cruzá-los, para\nque ele não tenha que reduzir a velocidade em nenhum\nmomento.\nConsiderando\nessas\ncondições,\naproximadamente\nquanto tempo depois da abertura do semáforo O os\nsemáforos A, B e C devem abrir, respectivamente?\n20 s, 45 s e 70 s.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q099\\stem_01.webp",
+        "bbox": {
+          "page": 5,
+          "col": 0,
+          "x": 152,
+          "y": 612,
+          "w": 1187,
+          "h": 167
+        },
+        "width": 1187,
+        "height": 167
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "25 s, 50 s e 75 s.",
+      "images": []
+    },
+    "B": {
+      "text": "28 s, 42 s e 53 s.",
+      "images": []
+    },
+    "C": {
+      "text": "30 s, 55 s e 80 s.",
+      "images": []
+    },
+    "D": {
+      "text": "35 s, 60 s e 85 s.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 99,
+    "page_span": [
+      5
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 5,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1278
+      },
+      "options": {
+        "A": {
+          "page": 5,
+          "col": 0,
+          "x": 27,
+          "y": 1634,
+          "w": 1357,
+          "h": 66
+        },
+        "B": {
+          "page": 5,
+          "col": 0,
+          "x": 27,
+          "y": 1700,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 5,
+          "col": 0,
+          "x": 27,
+          "y": 1767,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 5,
+          "col": 0,
+          "x": 27,
+          "y": 1833,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 5,
+          "col": 0,
+          "x": 27,
+          "y": 1900,
+          "w": 1357,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 152,
+          "y": 612,
+          "w": 1187,
+          "h": 167
+        }
+      ]
+    },
+    "source_pages": [
+      5
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

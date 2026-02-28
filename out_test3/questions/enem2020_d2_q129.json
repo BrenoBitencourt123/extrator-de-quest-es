@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q129",
+  "stem": {
+    "text": "Questão 129\nEm uma pesquisa estão sendo testados\ncinco quimioterápicos quanto à sua capacidade\nantitumoral. No entanto, para o tratamento de\npacientes, sabe-se que é necessário verificar também\no quanto cada composto agride células normais. Para o\nexperimento, partiu-se de cultivos de células tumorais\n(colunas escuras na figura) e células normais (colunas\nclaras) com o mesmo número de células iniciais.\nDois grupos-controle não receberam quimioterápicos:\ncontrole de células tumorais (CT) e de células normais\n(CN). As colunas I, II, III, IV e V correspondem aos\ngrupos tratados com os cinco compostos. O número de\ncélulas viáveis após os tratamentos está representado\npelas colunas.\n60\nNúmero de células (milhão)\n50\n40\n30\n– versão\n20\n10\n0\nCT\nI\nII\nIII\nIV\nV\nCN\nI\nII\nIII\nIV\nV\nQual quimioterápico deve ser escolhido para tratamento\ndesse tipo de tumor?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q129\\stem_01.webp",
+        "bbox": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 518,
+          "w": 1014,
+          "h": 1583
+        },
+        "width": 1014,
+        "height": 1583
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "I\nA",
+      "images": []
+    },
+    "B": {
+      "text": "II\nB",
+      "images": []
+    },
+    "C": {
+      "text": "III\nC",
+      "images": []
+    },
+    "D": {
+      "text": "IV\nD",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 129,
+    "page_span": [
+      13,
+      14
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 1,
+        "x": 484,
+        "y": 518,
+        "w": 1076,
+        "h": 1047
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 1565,
+          "w": 1076,
+          "h": 39
+        },
+        "B": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 1604,
+          "w": 1076,
+          "h": 38
+        },
+        "C": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 1642,
+          "w": 1076,
+          "h": 38
+        },
+        "D": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 1680,
+          "w": 1076,
+          "h": 38
+        },
+        "E": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 1718,
+          "w": 1076,
+          "h": -1515
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 484,
+          "y": 518,
+          "w": 1014,
+          "h": 1583
+        }
+      ]
+    },
+    "source_pages": [
+      13,
+      14
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 518,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

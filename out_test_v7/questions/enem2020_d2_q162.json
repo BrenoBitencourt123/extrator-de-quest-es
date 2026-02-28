@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q162",
+  "stem": {
+    "text": "A lei municipal para a edificação de casas em lotes\nde uma cidade determina que sejam obedecidos os\nseguintes critérios:\n•\nafastamento mínimo de 4 m da rua;\n•\nafastamento mínimo de 1 m da divisa com outro lote;\n•\nárea total construída da casa entre 40% e 50% da\nárea total do lote.\nUm construtor submeteu para aprovação na\nprefeitura dessa cidade uma planta com propostas para a\nconstrução de casas em seus 5 lotes. Cada lote tem área\nmedindo 200 m².\nA imagem apresenta um esquema, sem escala,\nno qual estão representados os lotes, as ruas e os\nafastamentos considerados nos projetos entre as\ncasas e as divisas dos lotes. As medidas indicadas no\nesquema estão expressas em metro.\n1\n1\n4\n1\n1\n1\nLote\nCasa 1\nCasa 2\n20\n4\n4\n10\n10\nRua\n10\n10\n2\n4\n4\n2\n2\n1\nLote\nCasa 3\nCasa 4\n20\nRua\n2\n4\n1\n4\n1\nLote\nCasa 5\n20\n1\nLote\nA prefeitura aprovará apenas a planta da casa\n1.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q162\\stem_01.webp",
+        "bbox": {
+          "page": 24,
+          "col": 0,
+          "x": 144,
+          "y": 1870,
+          "w": 1145,
+          "h": 1314
+        },
+        "width": 1145,
+        "height": 1314
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2.",
+      "images": []
+    },
+    "B": {
+      "text": "3.",
+      "images": []
+    },
+    "C": {
+      "text": "4.",
+      "images": []
+    },
+    "D": {
+      "text": "5.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 162,
+    "page_span": [
+      24
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 24,
+        "col": 0,
+        "x": 27,
+        "y": 1160,
+        "w": 1357,
+        "h": 2113
+      },
+      "options": {
+        "A": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3273,
+          "w": 1357,
+          "h": 66
+        },
+        "B": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3339,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3406,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3473,
+          "w": 1357,
+          "h": 66
+        },
+        "E": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 3539,
+          "w": 1357,
+          "h": 137
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1870,
+          "w": 1145,
+          "h": 1314
+        }
+      ]
+    },
+    "source_pages": [
+      24
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1160,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

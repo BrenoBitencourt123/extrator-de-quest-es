@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q157",
+  "stem": {
+    "text": "Amigo secreto é uma brincadeira tradicional nas festas\nde fim de ano. Um grupo de amigos se reúne e cada um\ndeles sorteia o nome da pessoa que irá presentear. No dia\nda troca de presentes, uma primeira pessoa presenteia\nseu amigo secreto. Em seguida, o presenteado revela seu\namigo secreto e o presenteia. A brincadeira continua até que\ntodos sejam presenteados, mesmo no caso em que o ciclo\nse fecha. Dez funcionários de uma empresa, entre eles um\ncasal, participarão de um amigo secreto. A primeira pessoa\na revelar será definida por sorteio.\nQual é a probabilidade de que a primeira pessoa a revelar\no seu amigo secreto e a última presenteada sejam as duas\npessoas do casal?\n1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q157\\stem_01.webp",
+        "bbox": {
+          "page": 23,
+          "col": 0,
+          "x": 143,
+          "y": 479,
+          "w": 1216,
+          "h": 693
+        },
+        "width": 1216,
+        "height": 693
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "5\n1",
+      "images": []
+    },
+    "B": {
+      "text": "45\n1",
+      "images": []
+    },
+    "C": {
+      "text": "50\n1",
+      "images": []
+    },
+    "D": {
+      "text": "90\n1",
+      "images": []
+    },
+    "E": {
+      "text": "100",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 157,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 887
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 1243,
+          "w": 1357,
+          "h": 131
+        },
+        "B": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 1374,
+          "w": 1357,
+          "h": 132
+        },
+        "C": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 1506,
+          "w": 1357,
+          "h": 131
+        },
+        "D": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 1637,
+          "w": 1357,
+          "h": 145
+        },
+        "E": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 1782,
+          "w": 1357,
+          "h": 101
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 479,
+          "w": 1216,
+          "h": 693
+        }
+      ]
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

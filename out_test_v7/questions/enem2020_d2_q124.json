@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q124",
+  "stem": {
+    "text": "Em 2011, uma falha no processo de perfuração\nrealizado por uma empresa petrolífera ocasionou\nderramamento de petróleo na bacia hidrográfica de\nCampos, no Rio de Janeiro.\nOs impactos decorrentes desse derramamento ocorrem\nporque os componentes do petróleo\nreagem com a água do mar e sofrem degradação,",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "gerando compostos com elevada toxicidade.\nacidificam o meio, promovendo o desgaste das",
+      "images": []
+    },
+    "B": {
+      "text": "conchas calcárias de moluscos e a morte de corais.\ndissolvem-se na água, causando a mortandade dos",
+      "images": []
+    },
+    "C": {
+      "text": "seres marinhos por ingestão da água contaminada.\ntêm caráter hidrofóbico e baixa densidade, impedindo",
+      "images": []
+    },
+    "D": {
+      "text": "as trocas gasosas entre o meio aquático e a atmosfera.\ntêm\ncadeia\npequena\ne\nelevada\nvolatilidade,",
+      "images": []
+    },
+    "E": {
+      "text": "contaminando a atmosfera local e regional em função\ndos ventos nas orlas marítimas.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 124,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 461
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 817,
+          "w": 1345,
+          "h": 133
+        },
+        "B": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 950,
+          "w": 1345,
+          "h": 133
+        },
+        "C": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 1083,
+          "w": 1345,
+          "h": 133
+        },
+        "D": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 1216,
+          "w": 1345,
+          "h": 133
+        },
+        "E": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 1349,
+          "w": 1345,
+          "h": 180
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

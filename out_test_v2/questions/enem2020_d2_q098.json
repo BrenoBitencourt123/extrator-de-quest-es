@@ -1,0 +1,536 @@
+{
+  "question_id": "enem2020_d2_q098",
+  "stem": {
+    "text": "Em uma usina geradora de energia elétrica, seja\natravés de uma queda-d’água ou através de vapor\nsob pressão, as pás do gerador são postas a girar.\nO movimento relativo de um ímã em relação a um\nconjunto de bobinas produz um fluxo magnético variável\natravés delas, gerando uma diferença de potencial em\nseus terminais. Durante o funcionamento de um dos\ngeradores, o operador da usina percebeu que houve um\naumento inesperado da diferença de potencial elétrico\nnos terminais das bobinas.\nNessa situação, o aumento do módulo da diferença de\npotencial obtida nos terminais das bobinas resulta do\naumento do(a)\nintervalo de tempo em que as bobinas ficam imersas no",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_01.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1482,
+          "y": 1716,
+          "w": 85,
+          "h": 53
+        },
+        "width": 85,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_02.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1398,
+          "y": 1716,
+          "w": 1217,
+          "h": 596
+        },
+        "width": 1217,
+        "height": 596
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_03.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 2329,
+          "y": 2409,
+          "w": 211,
+          "h": 64
+        },
+        "width": 211,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_04.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1400,
+          "y": 2410,
+          "w": 355,
+          "h": 63
+        },
+        "width": 355,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_05.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 2010,
+          "y": 2410,
+          "w": 316,
+          "h": 54
+        },
+        "width": 316,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_06.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 2544,
+          "y": 2410,
+          "w": 69,
+          "h": 54
+        },
+        "width": 69,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_07.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1806,
+          "y": 2411,
+          "w": 201,
+          "h": 53
+        },
+        "width": 201,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_08.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1399,
+          "y": 2476,
+          "w": 358,
+          "h": 63
+        },
+        "width": 358,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_09.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1398,
+          "y": 2476,
+          "w": 1215,
+          "h": 130
+        },
+        "width": 1215,
+        "height": 130
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "campo magnético externo, por meio de uma diminuição\nde velocidade no eixo de rotação do gerador.\nfluxo magnético através das bobinas, por meio de",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q098\\A_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 2648,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\A_02.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 2852,
+            "w": 917,
+            "h": 68
+          },
+          "width": 917,
+          "height": 68
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\A_03.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 2328,
+            "y": 2857,
+            "w": 285,
+            "h": 63
+          },
+          "width": 285,
+          "height": 63
+        }
+      ]
+    },
+    "B": {
+      "text": "um aumento em sua área interna exposta ao campo\nmagnético aplicado.\nintensidade do campo magnético no qual as bobinas",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q098\\B_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1482,
+            "y": 2925,
+            "w": 563,
+            "h": 54
+          },
+          "width": 563,
+          "height": 54
+        }
+      ]
+    },
+    "C": {
+      "text": "estão imersas, por meio de aplicação de campos\nmagnéticos mais intensos.\nrapidez com que o fluxo magnético varia através das",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q098\\C_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 3056,
+            "w": 415,
+            "h": 133
+          },
+          "width": 415,
+          "height": 133
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\C_02.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1828,
+            "y": 3129,
+            "w": 785,
+            "h": 63
+          },
+          "width": 785,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\C_03.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 3260,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\C_04.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1892,
+            "y": 3264,
+            "w": 115,
+            "h": 55
+          },
+          "width": 115,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\C_05.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1482,
+            "y": 3265,
+            "w": 165,
+            "h": 63
+          },
+          "width": 165,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\C_06.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 2010,
+            "y": 3265,
+            "w": 603,
+            "h": 63
+          },
+          "width": 603,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q098\\C_07.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1649,
+            "y": 3274,
+            "w": 198,
+            "h": 54
+          },
+          "width": 198,
+          "height": 54
+        }
+      ]
+    },
+    "D": {
+      "text": "bobinas, por meio de um aumento em sua velocidade\nangular.\nresistência interna do condutor que constitui as bobinas,",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q098\\D_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 3401,
+            "w": 263,
+            "h": 126
+          },
+          "width": 263,
+          "height": 126
+        }
+      ]
+    },
+    "E": {
+      "text": "por meio de um aumento na espessura dos terminais.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 98,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 1,
+        "x": 1384,
+        "y": 1709,
+        "w": 1345,
+        "h": 1000
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 2655,
+          "w": 1345,
+          "h": 259
+        },
+        "B": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 2859,
+          "w": 1345,
+          "h": 259
+        },
+        "C": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 3063,
+          "w": 1345,
+          "h": 259
+        },
+        "D": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 3267,
+          "w": 1345,
+          "h": 259
+        },
+        "E": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 3471,
+          "w": 1345,
+          "h": 123
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1482,
+          "y": 1716,
+          "w": 85,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1716,
+          "w": 1217,
+          "h": 596
+        },
+        {
+          "role": "stem",
+          "x": 2329,
+          "y": 2409,
+          "w": 211,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1400,
+          "y": 2410,
+          "w": 355,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2010,
+          "y": 2410,
+          "w": 316,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2544,
+          "y": 2410,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1806,
+          "y": 2411,
+          "w": 201,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 2476,
+          "w": 358,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2476,
+          "w": 1215,
+          "h": 130
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 2648,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 2852,
+          "w": 917,
+          "h": 68
+        },
+        {
+          "role": "A",
+          "x": 2328,
+          "y": 2857,
+          "w": 285,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 1482,
+          "y": 2925,
+          "w": 563,
+          "h": 54
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3056,
+          "w": 415,
+          "h": 133
+        },
+        {
+          "role": "C",
+          "x": 1828,
+          "y": 3129,
+          "w": 785,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3260,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1892,
+          "y": 3264,
+          "w": 115,
+          "h": 55
+        },
+        {
+          "role": "C",
+          "x": 1482,
+          "y": 3265,
+          "w": 165,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 2010,
+          "y": 3265,
+          "w": 603,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1649,
+          "y": 3274,
+          "w": 198,
+          "h": 54
+        },
+        {
+          "role": "D",
+          "x": 1400,
+          "y": 3401,
+          "w": 263,
+          "h": 126
+        }
+      ]
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1626,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

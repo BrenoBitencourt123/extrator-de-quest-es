@@ -1,0 +1,154 @@
+{
+  "question_id": "enem2020_d2_q176",
+  "stem": {
+    "text": "Questão 176",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q176\\stem_01.webp",
+        "bbox": {
+          "page": 30,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 407,
+          "h": 175
+        },
+        "width": 407,
+        "height": 175
+      },
+      {
+        "path": "assets\\enem2020_d2_q176\\stem_02.webp",
+        "bbox": {
+          "page": 30,
+          "col": 0,
+          "x": 77,
+          "y": 717,
+          "w": 407,
+          "h": 167
+        },
+        "width": 407,
+        "height": 167
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q176\\B_01.webp",
+          "bbox": {
+            "page": 30,
+            "col": 0,
+            "x": 159,
+            "y": 911,
+            "w": 354,
+            "h": 1115
+          },
+          "width": 354,
+          "height": 1115
+        }
+      ]
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 176,
+    "page_span": [
+      30
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 30,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 469,
+        "h": 875
+      },
+      "options": {
+        "A": {
+          "page": 30,
+          "col": 0,
+          "x": 15,
+          "y": 1078,
+          "w": 469,
+          "h": 378
+        },
+        "B": {
+          "page": 30,
+          "col": 0,
+          "x": 15,
+          "y": 1456,
+          "w": 469,
+          "h": 377
+        },
+        "C": {
+          "page": 30,
+          "col": 0,
+          "x": 15,
+          "y": 1833,
+          "w": 469,
+          "h": 268
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 407,
+          "h": 175
+        },
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 717,
+          "w": 407,
+          "h": 167
+        },
+        {
+          "role": "B",
+          "x": 159,
+          "y": 911,
+          "w": 354,
+          "h": 1115
+        }
+      ]
+    },
+    "source_pages": [
+      30
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 289,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "missing_options: ['D', 'E']"
+    ],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "missing_options: ['D', 'E']",
+      "incomplete_options: ['D', 'E']"
+    ]
+  }
+}

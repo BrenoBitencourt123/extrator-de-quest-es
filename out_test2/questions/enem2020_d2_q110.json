@@ -1,0 +1,139 @@
+{
+  "question_id": "enem2020_d2_q110",
+  "stem": {
+    "text": "Questão 110\ncondições de\nalta pressão.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q110\\stem_01.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 78,
+          "y": 1450,
+          "w": 405,
+          "h": 612
+        },
+        "width": 405,
+        "height": 612
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "alta temperatura.",
+      "images": []
+    },
+    "B": {
+      "text": "excesso de reagentes.",
+      "images": []
+    },
+    "C": {
+      "text": "maior superfície de contato.",
+      "images": []
+    },
+    "D": {
+      "text": "elevada energia de ativação.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 110,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 15,
+        "y": 1448,
+        "w": 468,
+        "h": 422
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 1870,
+          "w": 468,
+          "h": 38
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 1908,
+          "w": 468,
+          "h": 38
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 1946,
+          "w": 468,
+          "h": 38
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 1984,
+          "w": 468,
+          "h": 38
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 2022,
+          "w": 468,
+          "h": -1819
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 1450,
+          "w": 405,
+          "h": 612
+        }
+      ]
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1448,
+      "w": 226,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

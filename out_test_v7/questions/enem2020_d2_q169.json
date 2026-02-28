@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q169",
+  "stem": {
+    "text": "Um grupo sanguíneo, ou tipo sanguíneo, baseia-se na\npresença ou ausência de dois antígenos, A e B, na superfície\ndas células vermelhas do sangue. Como dois antígenos\nestão envolvidos, os quatro tipos sanguíneos distintos são:\n•\nTipo A: apenas o antígeno A está presente;\n•\nTipo B: apenas o antígeno B está presente;\n•\nTipo AB: ambos os antígenos estão presentes;\n•\nTipo O: nenhum dos antígenos está presente.\nDisponível em: http://saude.hsw.uol.com.br. Acesso em: 15 abr. 2012 (adaptado).\nForam coletadas amostras de sangue de 200 pessoas\ne, após análise laboratorial, foi identificado que em 100\namostras está presente o antígeno A, em 110 amostras\nhá presença do antígeno B e em 20 amostras nenhum\ndos antígenos está presente.\nDessas pessoas que foram submetidas à coleta de\nsangue, o número das que possuem o tipo sanguíneo A\né igual a\n30.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "60.",
+      "images": []
+    },
+    "B": {
+      "text": "70.",
+      "images": []
+    },
+    "C": {
+      "text": "90.",
+      "images": []
+    },
+    "D": {
+      "text": "100.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 169,
+    "page_span": [
+      26
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 26,
+        "col": 0,
+        "x": 27,
+        "y": 2154,
+        "w": 1357,
+        "h": 1122
+      },
+      "options": {
+        "A": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 3276,
+          "w": 1357,
+          "h": 68
+        },
+        "B": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 3344,
+          "w": 1357,
+          "h": 68
+        },
+        "C": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 3412,
+          "w": 1357,
+          "h": 68
+        },
+        "D": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 3480,
+          "w": 1357,
+          "h": 68
+        },
+        "E": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 3548,
+          "w": 1357,
+          "h": 128
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      26
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2154,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "question_id": "enem2020_d2_q108",
+  "stem": {
+    "text": "Na indústria farmacêutica, é muito comum o emprego\nde substâncias de revestimento em medicamentos de uso\noral, pois trazem uma série de benefícios como alteração de\nsabor em medicamentos que tenham gosto ruim, melhoria\nda assimilação do composto, entre outras ações. Alguns\ncompostos poliméricos à base do polissacarídeo celulose\nsão utilizados para garantir que o fármaco somente seja\nliberado quando em contato com soluções aquosas cujo pH\nse encontre próximo da faixa da neutralidade.\nBORTOLINI, K.\n. Análise de perfil de dissolução de cápsulas gastrorresistentes\net al\nutilizando polímeros industriais com aplicação em farmácias magistrais.\nRevista da Unifebe\n, n. 12, 2013 (adaptado).\nQual é a finalidade do uso desse revestimento à base de\ncelulose?\nDiminuir a absorção do princípio ativo no intestino.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_01.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 1366,
+          "y": 415,
+          "w": 18,
+          "h": 1326
+        },
+        "width": 18,
+        "height": 1326
+      },
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_02.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 229,
+          "y": 422,
+          "w": 73,
+          "h": 54
+        },
+        "width": 73,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_03.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 780,
+          "y": 422,
+          "w": 579,
+          "h": 111
+        },
+        "width": 579,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_04.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 144,
+          "y": 593,
+          "w": 398,
+          "h": 120
+        },
+        "width": 398,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_05.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 865,
+          "y": 650,
+          "w": 494,
+          "h": 168
+        },
+        "width": 494,
+        "height": 168
+      },
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_06.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 144,
+          "y": 651,
+          "w": 1215,
+          "h": 404
+        },
+        "width": 1215,
+        "height": 404
+      },
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_07.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 144,
+          "y": 1123,
+          "w": 216,
+          "h": 55
+        },
+        "width": 216,
+        "height": 55
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Impedir que o fármaco seja solubilizado no intestino.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q108\\A_01.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 146,
+            "y": 1213,
+            "w": 270,
+            "h": 196
+          },
+          "width": 270,
+          "height": 196
+        }
+      ]
+    },
+    "B": {
+      "text": "Garantir que o fármaco não seja afetado pelas",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q108\\B_01.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 601,
+            "y": 1350,
+            "w": 188,
+            "h": 55
+          },
+          "width": 188,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\B_02.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 1038,
+            "y": 1350,
+            "w": 174,
+            "h": 55
+          },
+          "width": 174,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\B_03.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 808,
+            "y": 1351,
+            "w": 213,
+            "h": 63
+          },
+          "width": 213,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\B_04.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 1231,
+            "y": 1351,
+            "w": 128,
+            "h": 63
+          },
+          "width": 128,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\B_05.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 431,
+            "y": 1360,
+            "w": 95,
+            "h": 54
+          },
+          "width": 95,
+          "height": 54
+        }
+      ]
+    },
+    "C": {
+      "text": "secreções gástricas.\nPermitir a liberação do princípio ativo pela ação das",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q108\\C_01.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 146,
+            "y": 1479,
+            "w": 1213,
+            "h": 68
+          },
+          "width": 1213,
+          "height": 68
+        }
+      ]
+    },
+    "D": {
+      "text": "amilases salivares.\nFacilitar a liberação do fármaco pela ação dos sais",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q108\\D_01.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 146,
+            "y": 1612,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\D_02.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 740,
+            "y": 1616,
+            "w": 188,
+            "h": 55
+          },
+          "width": 188,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\D_03.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 229,
+            "y": 1617,
+            "w": 509,
+            "h": 63
+          },
+          "width": 509,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q108\\D_04.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 933,
+            "y": 1617,
+            "w": 426,
+            "h": 63
+          },
+          "width": 426,
+          "height": 63
+        }
+      ]
+    },
+    "E": {
+      "text": "biliares sobre o revestimento.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 108,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 27,
+        "y": 415,
+        "w": 1357,
+        "h": 860
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1220,
+          "w": 1357,
+          "h": 121
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1286,
+          "w": 1357,
+          "h": 122
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1353,
+          "w": 1357,
+          "h": 188
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1486,
+          "w": 1357,
+          "h": 188
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 1619,
+          "w": 1357,
+          "h": 122
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 415,
+          "w": 18,
+          "h": 1326
+        },
+        {
+          "role": "stem",
+          "x": 229,
+          "y": 422,
+          "w": 73,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 780,
+          "y": 422,
+          "w": 579,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 593,
+          "w": 398,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 865,
+          "y": 650,
+          "w": 494,
+          "h": 168
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 651,
+          "w": 1215,
+          "h": 404
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1123,
+          "w": 216,
+          "h": 55
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 1213,
+          "w": 270,
+          "h": 196
+        },
+        {
+          "role": "B",
+          "x": 601,
+          "y": 1350,
+          "w": 188,
+          "h": 55
+        },
+        {
+          "role": "B",
+          "x": 1038,
+          "y": 1350,
+          "w": 174,
+          "h": 55
+        },
+        {
+          "role": "B",
+          "x": 808,
+          "y": 1351,
+          "w": 213,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 1231,
+          "y": 1351,
+          "w": 128,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 431,
+          "y": 1360,
+          "w": 95,
+          "h": 54
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 1479,
+          "w": 1213,
+          "h": 68
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 1612,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 740,
+          "y": 1616,
+          "w": 188,
+          "h": 55
+        },
+        {
+          "role": "D",
+          "x": 229,
+          "y": 1617,
+          "w": 509,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 933,
+          "y": 1617,
+          "w": 426,
+          "h": 63
+        }
+      ]
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

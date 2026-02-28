@@ -1,0 +1,153 @@
+{
+  "question_id": "enem2020_d2_q091",
+  "stem": {
+    "text": "Questão 91",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q091\\stem_01.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 78,
+          "y": 287,
+          "w": 481,
+          "h": 476
+        },
+        "width": 481,
+        "height": 476
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q091\\C_01.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 79,
+            "y": 816,
+            "w": 480,
+            "h": 279
+          },
+          "width": 480,
+          "height": 279
+        }
+      ]
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 91,
+    "page_span": [
+      2
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 2,
+        "col": 0,
+        "x": 15,
+        "y": 285,
+        "w": 544,
+        "h": 576
+      },
+      "options": {
+        "A": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 861,
+          "w": 544,
+          "h": 43
+        },
+        "B": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 904,
+          "w": 544,
+          "h": 44
+        },
+        "C": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 948,
+          "w": 544,
+          "h": 44
+        },
+        "D": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 992,
+          "w": 544,
+          "h": 43
+        },
+        "E": {
+          "page": 2,
+          "col": 0,
+          "x": 15,
+          "y": 1035,
+          "w": 544,
+          "h": 63
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 287,
+          "w": 481,
+          "h": 476
+        },
+        {
+          "role": "C",
+          "x": 79,
+          "y": 816,
+          "w": 480,
+          "h": 279
+        }
+      ]
+    },
+    "source_pages": [
+      2
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 285,
+      "w": 273,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

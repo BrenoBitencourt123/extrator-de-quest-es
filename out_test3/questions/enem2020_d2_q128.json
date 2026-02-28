@@ -1,0 +1,137 @@
+{
+  "question_id": "enem2020_d2_q128",
+  "stem": {
+    "text": "Se o sistema de aquecimento for desligado por 1 h, qual\no valor mais próximo para a redução da temperatura da\nágua do aquário?",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "4,0 °C\nA",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q128\\A_01.webp",
+          "bbox": {
+            "page": 13,
+            "col": 1,
+            "x": 484,
+            "y": 181,
+            "w": 1014,
+            "h": 337
+          },
+          "width": 1014,
+          "height": 337
+        }
+      ]
+    },
+    "B": {
+      "text": "3,6 °C\nB",
+      "images": []
+    },
+    "C": {
+      "text": "0,9 °C\nC",
+      "images": []
+    },
+    "D": {
+      "text": "0,6 °C\nD",
+      "images": []
+    },
+    "E": {
+      "text": "0,3 °C\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 128,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 15,
+        "y": 1611,
+        "w": 469,
+        "h": -1292
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 319,
+          "w": 1076,
+          "h": 38
+        },
+        "B": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 357,
+          "w": 1076,
+          "h": 38
+        },
+        "C": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 395,
+          "w": 1076,
+          "h": 38
+        },
+        "D": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 433,
+          "w": 1076,
+          "h": 38
+        },
+        "E": {
+          "page": 13,
+          "col": 1,
+          "x": 484,
+          "y": 471,
+          "w": 1076,
+          "h": 47
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 484,
+          "y": 181,
+          "w": 1014,
+          "h": 337
+        }
+      ]
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1611,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

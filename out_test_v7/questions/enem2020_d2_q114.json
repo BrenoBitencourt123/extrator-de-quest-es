@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q114",
+  "stem": {
+    "text": "Dois engenheiros estão verificando se uma cavidade\nperfurada no solo está de acordo com o planejamento\nde uma obra, cuja profundidade requerida é de 30 m.\nO teste é feito por um dispositivo denominado oscilador\nde áudio de frequência variável, que permite relacionar\na profundidade com os valores da frequência de duas\nressonâncias consecutivas, assim como em um tubo\nsonoro fechado. A menor frequência de ressonância que\no aparelho mediu foi 135 Hz. Considere que a velocidade\ndo som dentro da cavidade perfurada é de 360 m s\n.\n-\n1\nSe a profundidade estiver de acordo com o projeto, qual\nserá o valor da próxima frequência de ressonância que\nserá medida?\n137 Hz.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "138 Hz.",
+      "images": []
+    },
+    "B": {
+      "text": "141 Hz.",
+      "images": []
+    },
+    "C": {
+      "text": "144 Hz.",
+      "images": []
+    },
+    "D": {
+      "text": "159 Hz.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 114,
+    "page_span": [
+      9
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 985
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1341,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1408,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1474,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1541,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 9,
+          "col": 1,
+          "x": 1384,
+          "y": 1608,
+          "w": 1345,
+          "h": 46
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      9
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

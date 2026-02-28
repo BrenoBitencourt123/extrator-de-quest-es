@@ -1,0 +1,152 @@
+{
+  "question_id": "enem2020_d2_q161",
+  "stem": {
+    "text": "Questão 161\nUma loja de materiais de construção vende dois tipos de\ncaixas-d’água: tipo A e tipo B. Ambas têm formato cilíndrico e\npossuem o mesmo volume, e a altura da caixa-d’água do\ntipo B é igual a 25% da altura da caixa-d’água do tipo A.\nSe\ndenota o raio da caixa-d’água do tipo A, então o raio\nR\nda caixa-d’água do tipo B é\nR",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q161\\stem_01.webp",
+        "bbox": {
+          "page": 24,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 298,
+          "h": 59
+        },
+        "width": 298,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q161\\stem_02.webp",
+        "bbox": {
+          "page": 24,
+          "col": 0,
+          "x": 143,
+          "y": 364,
+          "w": 1241,
+          "h": 796
+        },
+        "width": 1241,
+        "height": 796
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2",
+      "images": []
+    },
+    "B": {
+      "text": "2\nR",
+      "images": []
+    },
+    "C": {
+      "text": "4\nR",
+      "images": []
+    },
+    "D": {
+      "text": "5\nR",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 161,
+    "page_span": [
+      24
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 24,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 444
+      },
+      "options": {
+        "A": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 800,
+          "w": 1357,
+          "h": 94
+        },
+        "B": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 894,
+          "w": 1357,
+          "h": 66
+        },
+        "C": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 960,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 1027,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 24,
+          "col": 0,
+          "x": 27,
+          "y": 1094,
+          "w": 1357,
+          "h": 66
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 298,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 364,
+          "w": 1241,
+          "h": 796
+        }
+      ]
+    },
+    "source_pages": [
+      24
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

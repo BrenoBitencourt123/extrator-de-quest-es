@@ -1,0 +1,139 @@
+{
+  "question_id": "enem2020_d2_q123",
+  "stem": {
+    "text": "Questão 123\na seguinte informação: “\n”.\netila e água\n•\nBaixa solubilidade em água;\n•\n•\n•\no técnico deve",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 77,
+          "y": 1139,
+          "w": 420,
+          "h": 962
+        },
+        "width": 420,
+        "height": 962
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "água.",
+      "images": []
+    },
+    "B": {
+      "text": "de filtro.",
+      "images": []
+    },
+    "C": {
+      "text": "acetato de etila.",
+      "images": []
+    },
+    "D": {
+      "text": "o acetato de etila.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 123,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 0,
+        "x": 15,
+        "y": 1137,
+        "w": 482,
+        "h": 518
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1655,
+          "w": 482,
+          "h": 78
+        },
+        "B": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1733,
+          "w": 482,
+          "h": 78
+        },
+        "C": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1811,
+          "w": 482,
+          "h": 77
+        },
+        "D": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1888,
+          "w": 482,
+          "h": 78
+        },
+        "E": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1966,
+          "w": 482,
+          "h": -1763
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 1139,
+          "w": 420,
+          "h": 962
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1137,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

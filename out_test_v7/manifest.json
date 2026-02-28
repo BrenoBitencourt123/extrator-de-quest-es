@@ -1,0 +1,567 @@
+{
+  "pdf": "C:\\Users\\breno\\Downloads\\Enem 2020\\Enem 2020 dia 2.pdf",
+  "year": 2020,
+  "exam_day": 2,
+  "total_questions": 90,
+  "status": {
+    "ok": 86,
+    "needs_review": 4,
+    "broken": 0
+  },
+  "top_issues": [
+    [
+      "orphan_image",
+      4
+    ]
+  ],
+  "questions": [
+    {
+      "id": "enem2020_d2_q091",
+      "number": 91,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q092",
+      "number": 92,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q093",
+      "number": 93,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q094",
+      "number": 94,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q095",
+      "number": 95,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q096",
+      "number": 96,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q097",
+      "number": 97,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q098",
+      "number": 98,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q099",
+      "number": 99,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q100",
+      "number": 100,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q101",
+      "number": 101,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q102",
+      "number": 102,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q103",
+      "number": 103,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q104",
+      "number": 104,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q105",
+      "number": 105,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q106",
+      "number": 106,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q107",
+      "number": 107,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q108",
+      "number": 108,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q109",
+      "number": 109,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q110",
+      "number": 110,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q111",
+      "number": 111,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q112",
+      "number": 112,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q113",
+      "number": 113,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q114",
+      "number": 114,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q115",
+      "number": 115,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q116",
+      "number": 116,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q117",
+      "number": 117,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q118",
+      "number": 118,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q119",
+      "number": 119,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q120",
+      "number": 120,
+      "status": "needs_review",
+      "issues": [
+        "orphan_image: 2 imagem(ns) não atribuída(s)"
+      ]
+    },
+    {
+      "id": "enem2020_d2_q121",
+      "number": 121,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q122",
+      "number": 122,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q123",
+      "number": 123,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q124",
+      "number": 124,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q125",
+      "number": 125,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q126",
+      "number": 126,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q127",
+      "number": 127,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q128",
+      "number": 128,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q129",
+      "number": 129,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q130",
+      "number": 130,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q131",
+      "number": 131,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q132",
+      "number": 132,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q133",
+      "number": 133,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q134",
+      "number": 134,
+      "status": "needs_review",
+      "issues": [
+        "orphan_image: 1 imagem(ns) não atribuída(s)"
+      ]
+    },
+    {
+      "id": "enem2020_d2_q135",
+      "number": 135,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q136",
+      "number": 136,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q137",
+      "number": 137,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q138",
+      "number": 138,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q139",
+      "number": 139,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q140",
+      "number": 140,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q141",
+      "number": 141,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q142",
+      "number": 142,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q143",
+      "number": 143,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q144",
+      "number": 144,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q145",
+      "number": 145,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q146",
+      "number": 146,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q147",
+      "number": 147,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q148",
+      "number": 148,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q149",
+      "number": 149,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q150",
+      "number": 150,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q151",
+      "number": 151,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q152",
+      "number": 152,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q153",
+      "number": 153,
+      "status": "needs_review",
+      "issues": [
+        "orphan_image: 1 imagem(ns) não atribuída(s)"
+      ]
+    },
+    {
+      "id": "enem2020_d2_q154",
+      "number": 154,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q155",
+      "number": 155,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q156",
+      "number": 156,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q157",
+      "number": 157,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q158",
+      "number": 158,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q159",
+      "number": 159,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q160",
+      "number": 160,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q161",
+      "number": 161,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q162",
+      "number": 162,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q163",
+      "number": 163,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q164",
+      "number": 164,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q165",
+      "number": 165,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q166",
+      "number": 166,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q167",
+      "number": 167,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q168",
+      "number": 168,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q169",
+      "number": 169,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q170",
+      "number": 170,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q171",
+      "number": 171,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q172",
+      "number": 172,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q173",
+      "number": 173,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q174",
+      "number": 174,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q175",
+      "number": 175,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q176",
+      "number": 176,
+      "status": "needs_review",
+      "issues": [
+        "orphan_image: 1 imagem(ns) não atribuída(s)"
+      ]
+    },
+    {
+      "id": "enem2020_d2_q177",
+      "number": 177,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q178",
+      "number": 178,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q179",
+      "number": 179,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "id": "enem2020_d2_q180",
+      "number": 180,
+      "status": "ok",
+      "issues": []
+    }
+  ]
+}

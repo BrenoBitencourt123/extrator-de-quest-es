@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q105",
+  "stem": {
+    "text": "Questão 105\nOs\nmanuais\nde\nde energia.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "considerável redução.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q105\\A_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 78,
+            "y": 205,
+            "w": 419,
+            "h": 728
+          },
+          "width": 419,
+          "height": 728
+        }
+      ]
+    },
+    "B": {
+      "text": "a\ntemperatura\nda\nB",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "a\nliquefação\nda\nD",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 105,
+    "page_span": [
+      7
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 482,
+        "h": 341
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 0,
+          "x": 15,
+          "y": 544,
+          "w": 482,
+          "h": 76
+        },
+        "B": {
+          "page": 7,
+          "col": 0,
+          "x": 15,
+          "y": 620,
+          "w": 482,
+          "h": 76
+        },
+        "C": {
+          "page": 7,
+          "col": 0,
+          "x": 15,
+          "y": 696,
+          "w": 482,
+          "h": 76
+        },
+        "D": {
+          "page": 7,
+          "col": 0,
+          "x": 15,
+          "y": 772,
+          "w": 482,
+          "h": 76
+        },
+        "E": {
+          "page": 7,
+          "col": 0,
+          "x": 15,
+          "y": 848,
+          "w": 482,
+          "h": 85
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 78,
+          "y": 205,
+          "w": 419,
+          "h": 728
+        }
+      ]
+    },
+    "source_pages": [
+      7
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

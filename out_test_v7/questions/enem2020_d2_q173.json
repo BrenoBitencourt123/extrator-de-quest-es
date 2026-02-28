@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q173",
+  "stem": {
+    "text": "Pergolado é o nome que se dá a um tipo de cobertura\nprojetada por arquitetos, comumente em praças e jardins,\npara criar um ambiente para pessoas ou plantas, no qual\nhá uma quebra da quantidade de luz, dependendo da\nposição do sol. É feito como um estrado de vigas iguais,\npostas paralelas e perfeitamente em fi la, como ilustra a\nfi gura.\n30 cm\n30 cm\nUm arquiteto projeta um pergolado com vãos de\n30 cm de distância entre suas vigas, de modo que, no\nsolstício de verão, a trajetória do sol durante o dia seja\nrealizada num plano perpendicular à direção das vigas,\ne que o sol da tarde, no momento em que seus raios\nfi zerem 30° com a posição a pino, gere a metade da luz\nque passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo\narquiteto, as vigas do pergolado devem ser construídas\nde maneira que a altura, em centímetro, seja a mais\npróxima possível de\n9.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_01.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 1397,
+          "y": 422,
+          "w": 1215,
+          "h": 1321
+        },
+        "width": 1215,
+        "height": 1321
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "15.",
+      "images": []
+    },
+    "B": {
+      "text": "26.",
+      "images": []
+    },
+    "C": {
+      "text": "52.",
+      "images": []
+    },
+    "D": {
+      "text": "60.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 173,
+    "page_span": [
+      27
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 27,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 2152
+      },
+      "options": {
+        "A": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2508,
+          "w": 1345,
+          "h": 86
+        },
+        "B": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2594,
+          "w": 1345,
+          "h": 86
+        },
+        "C": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2680,
+          "w": 1345,
+          "h": 86
+        },
+        "D": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2766,
+          "w": 1345,
+          "h": 86
+        },
+        "E": {
+          "page": 27,
+          "col": 1,
+          "x": 1384,
+          "y": 2852,
+          "w": 1345,
+          "h": 824
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 422,
+          "w": 1215,
+          "h": 1321
+        }
+      ]
+    },
+    "source_pages": [
+      27
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

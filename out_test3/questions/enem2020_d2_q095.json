@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q095",
+  "stem": {
+    "text": "Questão 95",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q095\\stem_01.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 401,
+          "h": 667
+        },
+        "width": 401,
+        "height": 667
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "formação de micro-hábitats.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 95,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 463,
+        "h": 450
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 0,
+          "x": 15,
+          "y": 653,
+          "w": 463,
+          "h": 41
+        },
+        "B": {
+          "page": 4,
+          "col": 0,
+          "x": 15,
+          "y": 694,
+          "w": 463,
+          "h": 41
+        },
+        "C": {
+          "page": 4,
+          "col": 0,
+          "x": 15,
+          "y": 735,
+          "w": 463,
+          "h": 42
+        },
+        "D": {
+          "page": 4,
+          "col": 0,
+          "x": 15,
+          "y": 777,
+          "w": 463,
+          "h": 41
+        },
+        "E": {
+          "page": 4,
+          "col": 0,
+          "x": 15,
+          "y": 818,
+          "w": 463,
+          "h": 54
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 401,
+          "h": 667
+        }
+      ]
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 212,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

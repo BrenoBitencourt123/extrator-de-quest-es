@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q119",
+  "stem": {
+    "text": "Pesquisadores coletaram amostras de água de um\nrio em pontos diferentes, distantes alguns quilômetros\num do outro. Ao longo do rio, há locais de águas limpas,\ncomo também locais que recebem descarga de esgoto\nde área urbana, e locais onde há decomposição ativa\ncom ausência de peixes. Os pesquisadores analisaram\ndois parâmetros: oxigênio dissolvido (OD) e demanda\nbioquímica de oxigênio (DBO) em cada ponto de coleta\nde água, obtendo o gráfico:\n14\n+\n12\n10\n)\n1\nLegenda:\n−\nOD e DBO (mg L\n∗\nOD\n8\n+\n+\nDBO\n∗\n6\n+\n∗\n4\n+\n∗\n∗\n2\n+\n∗\n1\n2\n3\n4\n5\nPontos de amostragem\nValores limites permitidos para águas doces destinadas ao abastecimento\npara o consumo humano após tratamento convencional, segundo Resolução\nConama n. 357/2005:\nOD\n5 mg L\ne  DBO\n5 mg L\n.\n≥\n≤\n1\n1\n−\n−\nO OD é proveniente da atmosfera e da fotossíntese\nque ocorre no curso-d’água e sua concentração é\nfunção das variáveis físicas, químicas e bioquímicas\nlocais. A DBO é a quantidade de oxigênio consumido\npor microrganismos em condições aeróbicas para\ndegradar uma determinada quantidade de matéria\norgânica, durante um período de tempo, numa\ntemperatura de incubação específica.\nDisponível em: www.programaaguaazul.rn.gov.br. Acesso em: 16 ago. 2014 (adaptado).\nQual ponto de amostragem da água do rio está mais\npróximo ao local em que o rio recebe despejo de esgoto?\n1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q119\\stem_01.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 285,
+          "y": 1040,
+          "w": 734,
+          "h": 781
+        },
+        "width": 734,
+        "height": 781
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2",
+      "images": []
+    },
+    "B": {
+      "text": "3",
+      "images": []
+    },
+    "C": {
+      "text": "4",
+      "images": []
+    },
+    "D": {
+      "text": "5",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 119,
+    "page_span": [
+      11
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 11,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 2390
+      },
+      "options": {
+        "A": {
+          "page": 11,
+          "col": 0,
+          "x": 27,
+          "y": 2746,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 11,
+          "col": 0,
+          "x": 27,
+          "y": 2813,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 11,
+          "col": 0,
+          "x": 27,
+          "y": 2880,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 11,
+          "col": 0,
+          "x": 27,
+          "y": 2946,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 11,
+          "col": 0,
+          "x": 27,
+          "y": 3013,
+          "w": 1357,
+          "h": 60
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 285,
+          "y": 1040,
+          "w": 734,
+          "h": 781
+        }
+      ]
+    },
+    "source_pages": [
+      11
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

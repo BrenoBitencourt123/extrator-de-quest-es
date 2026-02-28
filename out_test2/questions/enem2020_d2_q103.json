@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q103",
+  "stem": {
+    "text": "Questão 103\nrazão da",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q103\\stem_01.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 78,
+          "y": 991,
+          "w": 428,
+          "h": 588
+        },
+        "width": 428,
+        "height": 588
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 103,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 15,
+        "y": 990,
+        "w": 491,
+        "h": 371
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1361,
+          "w": 491,
+          "h": 44
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1405,
+          "w": 491,
+          "h": 45
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1450,
+          "w": 491,
+          "h": 44
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1494,
+          "w": 491,
+          "h": 45
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1539,
+          "w": 491,
+          "h": 42
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 991,
+          "w": 428,
+          "h": 588
+        }
+      ]
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 990,
+      "w": 289,
+      "h": 39
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

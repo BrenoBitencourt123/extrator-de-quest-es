@@ -1,0 +1,353 @@
+{
+  "question_id": "enem2020_d2_q167",
+  "stem": {
+    "text": "Questão 167\nO quadro representa os gastos mensais, em real,\nde uma família com internet, mensalidade escolar e\nmesada do fi lho.\nInternet\nMensalidade escolar\nMesada do fi lho\n120\n700\n400\nNo início do ano, a internet e a mensalidade escolar\ntiveram acréscimos, respectivamente, de 20% e 10%.\nNecessitando manter o valor da despesa mensal total\ncom os itens citados, a família reduzirá a mesada do fi lho.\nQual será a porcentagem da redução da mesada?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_01.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1399,
+          "y": 2564,
+          "w": 306,
+          "h": 122
+        },
+        "width": 306,
+        "height": 122
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_02.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 2200,
+          "y": 2623,
+          "w": 208,
+          "h": 60
+        },
+        "width": 208,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_03.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 2502,
+          "y": 2623,
+          "w": 108,
+          "h": 60
+        },
+        "width": 108,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_04.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1710,
+          "y": 2624,
+          "w": 485,
+          "h": 116
+        },
+        "width": 485,
+        "height": 116
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_05.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 2415,
+          "y": 2632,
+          "w": 81,
+          "h": 45
+        },
+        "width": 81,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_06.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1594,
+          "y": 2679,
+          "w": 162,
+          "h": 55
+        },
+        "width": 162,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_07.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1398,
+          "y": 2680,
+          "w": 70,
+          "h": 54
+        },
+        "width": 70,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_08.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 2086,
+          "y": 2680,
+          "w": 478,
+          "h": 54
+        },
+        "width": 478,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_09.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1478,
+          "y": 2689,
+          "w": 108,
+          "h": 45
+        },
+        "width": 108,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_10.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1765,
+          "y": 2689,
+          "w": 106,
+          "h": 45
+        },
+        "width": 106,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q167\\stem_11.webp",
+        "bbox": {
+          "page": 25,
+          "col": 1,
+          "x": 1396,
+          "y": 2804,
+          "w": 1219,
+          "h": 337
+        },
+        "width": 1219,
+        "height": 337
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "15,0",
+      "images": []
+    },
+    "B": {
+      "text": "23,5",
+      "images": []
+    },
+    "C": {
+      "text": "30,0",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q167\\C_01.webp",
+          "bbox": {
+            "page": 25,
+            "col": 1,
+            "x": 1400,
+            "y": 3286,
+            "w": 189,
+            "h": 318
+          },
+          "width": 189,
+          "height": 318
+        }
+      ]
+    },
+    "D": {
+      "text": "70,0",
+      "images": []
+    },
+    "E": {
+      "text": "76,5",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 167,
+    "page_span": [
+      25
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 25,
+        "col": 1,
+        "x": 1384,
+        "y": 2556,
+        "w": 1345,
+        "h": 717
+      },
+      "options": {
+        "A": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3273,
+          "w": 1345,
+          "h": 63
+        },
+        "B": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3336,
+          "w": 1345,
+          "h": 63
+        },
+        "C": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3399,
+          "w": 1345,
+          "h": 64
+        },
+        "D": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3463,
+          "w": 1345,
+          "h": 63
+        },
+        "E": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3526,
+          "w": 1345,
+          "h": 150
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 2564,
+          "w": 306,
+          "h": 122
+        },
+        {
+          "role": "stem",
+          "x": 2200,
+          "y": 2623,
+          "w": 208,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2502,
+          "y": 2623,
+          "w": 108,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 1710,
+          "y": 2624,
+          "w": 485,
+          "h": 116
+        },
+        {
+          "role": "stem",
+          "x": 2415,
+          "y": 2632,
+          "w": 81,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1594,
+          "y": 2679,
+          "w": 162,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2680,
+          "w": 70,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2086,
+          "y": 2680,
+          "w": 478,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1478,
+          "y": 2689,
+          "w": 108,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1765,
+          "y": 2689,
+          "w": 106,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 2804,
+          "w": 1219,
+          "h": 337
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3286,
+          "w": 189,
+          "h": 318
+        }
+      ]
+    },
+    "source_pages": [
+      25
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 2556,
+      "w": 397,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

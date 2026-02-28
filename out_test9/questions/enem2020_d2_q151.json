@@ -1,0 +1,333 @@
+{
+  "question_id": "enem2020_d2_q151",
+  "stem": {
+    "text": "Questão 151\nUma das Sete Maravilhas do Mundo Moderno é o\nTemplo de Kukulkán, localizado na cidade de Chichén\nItzá, no México. Geometricamente, esse templo pode\nser representado por um tronco reto de pirâmide de base\nquadrada.\nAs quantidades de cada tipo de figura plana que formam\nesse tronco de pirâmide são",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_01.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1399,
+          "y": 2658,
+          "w": 298,
+          "h": 59
+        },
+        "width": 298,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_02.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1701,
+          "y": 2744,
+          "w": 113,
+          "h": 55
+        },
+        "width": 113,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_03.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1482,
+          "y": 2745,
+          "w": 213,
+          "h": 54
+        },
+        "width": 213,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_04.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1822,
+          "y": 2745,
+          "w": 789,
+          "h": 111
+        },
+        "width": 789,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_05.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1397,
+          "y": 2802,
+          "w": 708,
+          "h": 63
+        },
+        "width": 708,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_06.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 2113,
+          "y": 2802,
+          "w": 304,
+          "h": 54
+        },
+        "width": 304,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_07.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1401,
+          "y": 2859,
+          "w": 100,
+          "h": 60
+        },
+        "width": 100,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_08.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1515,
+          "y": 2859,
+          "w": 254,
+          "h": 54
+        },
+        "width": 254,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_09.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 2197,
+          "y": 2868,
+          "w": 116,
+          "h": 45
+        },
+        "width": 116,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q151\\stem_10.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 1396,
+          "y": 2972,
+          "w": 1216,
+          "h": 191
+        },
+        "width": 1216,
+        "height": 191
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2 quadrados e 4 retângulos.",
+      "images": []
+    },
+    "B": {
+      "text": "1 retângulo e 4 triângulos isósceles.",
+      "images": []
+    },
+    "C": {
+      "text": "2 quadrados e 4 trapézios isósceles.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q151\\C_01.webp",
+          "bbox": {
+            "page": 20,
+            "col": 1,
+            "x": 1400,
+            "y": 3205,
+            "w": 62,
+            "h": 394
+          },
+          "width": 62,
+          "height": 394
+        }
+      ]
+    },
+    "D": {
+      "text": "1 quadrado, 3 retângulos e 2 trapézios retângulos.",
+      "images": []
+    },
+    "E": {
+      "text": "2 retângulos, 2 quadrados e 2 trapézios retângulos.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 151,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 1,
+        "x": 1384,
+        "y": 2651,
+        "w": 1345,
+        "h": 541
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3192,
+          "w": 1345,
+          "h": 83
+        },
+        "B": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3275,
+          "w": 1345,
+          "h": 82
+        },
+        "C": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3357,
+          "w": 1345,
+          "h": 83
+        },
+        "D": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3440,
+          "w": 1345,
+          "h": 83
+        },
+        "E": {
+          "page": 20,
+          "col": 1,
+          "x": 1384,
+          "y": 3523,
+          "w": 1345,
+          "h": 153
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 2658,
+          "w": 298,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1701,
+          "y": 2744,
+          "w": 113,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1482,
+          "y": 2745,
+          "w": 213,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1822,
+          "y": 2745,
+          "w": 789,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 2802,
+          "w": 708,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2113,
+          "y": 2802,
+          "w": 304,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1401,
+          "y": 2859,
+          "w": 100,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 1515,
+          "y": 2859,
+          "w": 254,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2197,
+          "y": 2868,
+          "w": 116,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 2972,
+          "w": 1216,
+          "h": 191
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3205,
+          "w": 62,
+          "h": 394
+        }
+      ]
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 2651,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

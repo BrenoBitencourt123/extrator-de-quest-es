@@ -1,0 +1,313 @@
+{
+  "question_id": "enem2020_d2_q180",
+  "stem": {
+    "text": "Com o objetivo de contratar uma empresa responsável\npelo serviço de atendimento ao público, os executivos\nde uma agência bancária realizaram uma pesquisa de\nsatisfação envolvendo cinco empresas especializadas\nnesse segmento. Os procedimentos analisados (com\npesos que medem sua importância para a agência) e\nas respectivas notas que cada empresa recebeu estão\norganizados no quadro.\nNotas da empresa\nProcedimento\nPeso\nX\nY\nZ\nW\nT\nRapidez no\n3\n5\n1\n4\n3\n4\natendimento\nClareza nas\ninformações\n5\n1\n4\n3\n3\n2\npassadas aos\nclientes\nCortesia no\n2\n2\n2\n2\n3\n4\natendimento\nA agência bancária contratará a empresa com a maior\nmédia ponderada das notas obtidas nos procedimentos\nanalisados.\nApós a análise dos resultados da pesquisa de satisfação,\nos executivos da agência bancária contrataram a empresa\nX.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_01.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1399,
+          "y": 1746,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_02.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1398,
+          "y": 1862,
+          "w": 636,
+          "h": 120
+        },
+        "width": 636,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_03.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 2373,
+          "y": 1862,
+          "w": 240,
+          "h": 54
+        },
+        "width": 240,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_04.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 2040,
+          "y": 1871,
+          "w": 69,
+          "h": 45
+        },
+        "width": 69,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_05.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 2300,
+          "y": 1871,
+          "w": 67,
+          "h": 45
+        },
+        "width": 67,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_06.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1775,
+          "y": 1919,
+          "w": 838,
+          "h": 167
+        },
+        "width": 838,
+        "height": 167
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_07.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1473,
+          "y": 1928,
+          "w": 107,
+          "h": 45
+        },
+        "width": 107,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_08.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 2221,
+          "y": 1928,
+          "w": 106,
+          "h": 45
+        },
+        "width": 106,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_09.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 1398,
+          "y": 1975,
+          "w": 1218,
+          "h": 1150
+        },
+        "width": 1218,
+        "height": 1150
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Y.",
+      "images": []
+    },
+    "B": {
+      "text": "Z.",
+      "images": []
+    },
+    "C": {
+      "text": "W.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q180\\C_01.webp",
+          "bbox": {
+            "page": 31,
+            "col": 1,
+            "x": 1400,
+            "y": 3274,
+            "w": 150,
+            "h": 330
+          },
+          "width": 150,
+          "height": 330
+        }
+      ]
+    },
+    "D": {
+      "text": "T.",
+      "images": []
+    },
+    "E": {
+      "text": "03",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 180,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 1,
+        "x": 1384,
+        "y": 1738,
+        "w": 1345,
+        "h": 1543
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3281,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3348,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3414,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3481,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 31,
+          "col": 1,
+          "x": 1384,
+          "y": 3548,
+          "w": 1345,
+          "h": 128
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1746,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1862,
+          "w": 636,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 2373,
+          "y": 1862,
+          "w": 240,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2040,
+          "y": 1871,
+          "w": 69,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2300,
+          "y": 1871,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1775,
+          "y": 1919,
+          "w": 838,
+          "h": 167
+        },
+        {
+          "role": "stem",
+          "x": 1473,
+          "y": 1928,
+          "w": 107,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2221,
+          "y": 1928,
+          "w": 106,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1975,
+          "w": 1218,
+          "h": 1150
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3274,
+          "w": 150,
+          "h": 330
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1738,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

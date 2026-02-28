@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q133",
+  "stem": {
+    "text": "Questão 133\nque este não seja conversível.\nOLIVEIRA, A.\nautomóveis, conforme citado no texto?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 78,
+          "y": 1076,
+          "w": 484,
+          "h": 633
+        },
+        "width": 484,
+        "height": 633
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Isolamento elétrico dos pneus.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "Efeito de para-raios da antena.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "Blindagem pela carcaça metálica.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "Escoamento da água pela lataria.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 133,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 15,
+        "y": 1074,
+        "w": 547,
+        "h": 409
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 1483,
+          "w": 547,
+          "h": 41
+        },
+        "B": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 1524,
+          "w": 547,
+          "h": 42
+        },
+        "C": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 1566,
+          "w": 547,
+          "h": 42
+        },
+        "D": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 1608,
+          "w": 547,
+          "h": 41
+        },
+        "E": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 1649,
+          "w": 547,
+          "h": 63
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 1076,
+          "w": 484,
+          "h": 633
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1074,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

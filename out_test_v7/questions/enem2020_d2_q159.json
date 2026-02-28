@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q159",
+  "stem": {
+    "text": "Uma pessoa precisa comprar 15 sacos de cimento\npara uma reforma em sua casa. Faz pesquisa de preço em\ncinco depósitos que vendem o cimento de sua preferência\ne cobram frete para entrega do material, conforme a\ndistância do depósito à sua casa. As informações sobre\npreço do cimento, valor do frete e distância do depósito\naté a casa dessa pessoa estão apresentadas no quadro.\nDistância entre\nValor do\nValor do saco\na casa e o\nfrete para cada\nde cimento\nDepósito\ndepósito\nquilômetro\n(R$)\n(R$)\n(km)\nA\n23,00\n1,00\n10\nB\n21,50\n3,00\n12\nC\n22,00\n1,50\n14\nD\n21,00\n3,50\n18\nE\n24,00\n2,50\n2\nA pessoa escolherá um desses depósitos para\nrealizar sua compra, considerando os preços do cimento\ne do frete oferecidos em cada opção.\nSe a pessoa decidir pela opção mais econômica, o depósito\nescolhido para a realização dessa compra será o\nA.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_01.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1396,
+          "y": 858,
+          "w": 1219,
+          "h": 689
+        },
+        "width": 1219,
+        "height": 689
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "B.",
+      "images": []
+    },
+    "B": {
+      "text": "C.",
+      "images": []
+    },
+    "C": {
+      "text": "D.",
+      "images": []
+    },
+    "D": {
+      "text": "E.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 159,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 1448
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1804,
+          "w": 1345,
+          "h": 64
+        },
+        "B": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1868,
+          "w": 1345,
+          "h": 63
+        },
+        "C": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1931,
+          "w": 1345,
+          "h": 63
+        },
+        "D": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1994,
+          "w": 1345,
+          "h": 63
+        },
+        "E": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 2057,
+          "w": 1345,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 858,
+          "w": 1219,
+          "h": 689
+        }
+      ]
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

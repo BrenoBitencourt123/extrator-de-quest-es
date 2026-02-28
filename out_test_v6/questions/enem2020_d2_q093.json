@@ -1,0 +1,298 @@
+{
+  "question_id": "enem2020_d2_q093",
+  "stem": {
+    "text": "veículo desligados, ele associa um amperímetro digital ao circuito do veículo.\nQual dos esquemas indica a maneira com que o amperímetro deve ser ligado e a leitura por ele realizada?\nCircuito do veículo\nAmperímetro\n0,5 A\nCHO\nCHO\nCHO\nCHO",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q093\\stem_01.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 143,
+          "y": 363,
+          "w": 1237,
+          "h": 283
+        },
+        "width": 1237,
+        "height": 283
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Bateria\nCircuito do veículo\nAmperímetro\n0,5 A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\A_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 165,
+            "y": 729,
+            "w": 584,
+            "h": 565
+          },
+          "width": 584,
+          "height": 565
+        }
+      ]
+    },
+    "B": {
+      "text": "Bateria\nCircuito do veículo",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\B_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 165,
+            "y": 1354,
+            "w": 677,
+            "h": 538
+          },
+          "width": 677,
+          "height": 538
+        }
+      ]
+    },
+    "C": {
+      "text": "Bateria\nAmperímetro\n2,5 A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\C_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 165,
+            "y": 1946,
+            "w": 631,
+            "h": 566
+          },
+          "width": 631,
+          "height": 566
+        }
+      ]
+    },
+    "D": {
+      "text": "Bateria\n12 A\nAmperímetro\nCircuito do veículo",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\D_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 1,
+            "x": 1394,
+            "y": 997,
+            "w": 62,
+            "h": 56
+          },
+          "width": 62,
+          "height": 56
+        },
+        {
+          "path": "assets\\enem2020_d2_q093\\D_02.webp",
+          "bbox": {
+            "page": 3,
+            "col": 1,
+            "x": 1631,
+            "y": 997,
+            "w": 321,
+            "h": 300
+          },
+          "width": 321,
+          "height": 300
+        }
+      ]
+    },
+    "E": {
+      "text": "Bateria\nCHO\nCHO\nOH\nOH",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\E_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 1,
+            "x": 1394,
+            "y": 1354,
+            "w": 706,
+            "h": 540
+          },
+          "width": 706,
+          "height": 540
+        },
+        {
+          "path": "assets\\enem2020_d2_q093\\E_02.webp",
+          "bbox": {
+            "page": 3,
+            "col": 1,
+            "x": 2360,
+            "y": 2611,
+            "w": 252,
+            "h": 108
+          },
+          "width": 252,
+          "height": 108
+        },
+        {
+          "path": "assets\\enem2020_d2_q093\\E_03.webp",
+          "bbox": {
+            "page": 3,
+            "col": 1,
+            "x": 1380,
+            "y": 2612,
+            "w": 1076,
+            "h": 601
+          },
+          "width": 1076,
+          "height": 601
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 93,
+    "page_span": [
+      3
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 3,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1353,
+        "h": 641
+      },
+      "options": {
+        "A": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 997,
+          "w": 1353,
+          "h": 606
+        },
+        "B": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 1603,
+          "w": 1353,
+          "h": 607
+        },
+        "C": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 2210,
+          "w": 1353,
+          "h": 338
+        },
+        "D": {
+          "page": 3,
+          "col": 1,
+          "x": 1380,
+          "y": 997,
+          "w": 1349,
+          "h": 606
+        },
+        "E": {
+          "page": 3,
+          "col": 1,
+          "x": 1380,
+          "y": 1603,
+          "w": 1349,
+          "h": 2073
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 363,
+          "w": 1237,
+          "h": 283
+        },
+        {
+          "role": "A",
+          "x": 165,
+          "y": 729,
+          "w": 584,
+          "h": 565
+        },
+        {
+          "role": "B",
+          "x": 165,
+          "y": 1354,
+          "w": 677,
+          "h": 538
+        },
+        {
+          "role": "C",
+          "x": 165,
+          "y": 1946,
+          "w": 631,
+          "h": 566
+        },
+        {
+          "role": "D",
+          "x": 1394,
+          "y": 997,
+          "w": 62,
+          "h": 56
+        },
+        {
+          "role": "D",
+          "x": 1631,
+          "y": 997,
+          "w": 321,
+          "h": 300
+        },
+        {
+          "role": "E",
+          "x": 1394,
+          "y": 1354,
+          "w": 706,
+          "h": 540
+        },
+        {
+          "role": "E",
+          "x": 2360,
+          "y": 2611,
+          "w": 252,
+          "h": 108
+        },
+        {
+          "role": "E",
+          "x": 1380,
+          "y": 2612,
+          "w": 1076,
+          "h": 601
+        }
+      ]
+    },
+    "source_pages": [
+      3
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q163",
+  "stem": {
+    "text": "Questão 163\nNos livros\n, um anagrama do nome do\nHarry Potter\npersonagem “TOM MARVOLO RIDDLE” gerou a frase\n“I AM LORD VOLDEMORT”.\nSuponha que Harry quisesse formar todos os\nanagramas da frase “I AM POTTER”, de tal forma\nque as vogais e consoantes aparecessem sempre\nintercaladas, e sem considerar o espaçamento entre\nas letras.\nNessas condições, o número de anagramas formados\né dado por\n9\n!",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q163\\stem_01.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 204,
+          "w": 975,
+          "h": 809
+        },
+        "width": 975,
+        "height": 809
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "4\n!\n5\n!",
+      "images": []
+    },
+    "B": {
+      "text": "2\n4\n!\n5\n!\n×",
+      "images": []
+    },
+    "C": {
+      "text": "9\n!",
+      "images": []
+    },
+    "D": {
+      "text": "2\n4\n!\n5\n!",
+      "images": []
+    },
+    "E": {
+      "text": "2",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 163,
+    "page_span": [
+      24
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 24,
+        "col": 1,
+        "x": 523,
+        "y": 203,
+        "w": 1037,
+        "h": 421
+      },
+      "options": {
+        "A": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 624,
+          "w": 1037,
+          "h": 73
+        },
+        "B": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 697,
+          "w": 1037,
+          "h": 73
+        },
+        "C": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 770,
+          "w": 1037,
+          "h": 79
+        },
+        "D": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 849,
+          "w": 1037,
+          "h": 98
+        },
+        "E": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 947,
+          "w": 1037,
+          "h": 66
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 523,
+          "y": 204,
+          "w": 975,
+          "h": 809
+        }
+      ]
+    },
+    "source_pages": [
+      24
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

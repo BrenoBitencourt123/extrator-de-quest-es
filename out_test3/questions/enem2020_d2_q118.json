@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q118",
+  "stem": {
+    "text": "Questão 118\nAranhas, escorpiões, carrapatos e ácaros são\nrepresentantes da classe dos\n. Esses animais\nAracnídeos\nsão terrestres em sua grande maioria e ocupam os mais\nvariados hábitats, tais como montanhas altas, pântanos,\ndesertos e solos arenosos. Podem ter sido os primeiros\nrepresentantes do filo\na habitar a terra seca.\nArthropoda",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "característica que justifica o sucesso adaptativo desse\ngrupo na ocupação do ambiente terrestre é a presença de\nquelíceras e pedipalpos que coordenam o movimento\nA\ncorporal.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q118\\A_01.webp",
+          "bbox": {
+            "page": 10,
+            "col": 1,
+            "x": 787,
+            "y": 1128,
+            "w": 711,
+            "h": 957
+          },
+          "width": 711,
+          "height": 957
+        }
+      ]
+    },
+    "B": {
+      "text": "excreção de ácido úrico que confere estabilidade ao\nB\npH corporal.",
+      "images": []
+    },
+    "C": {
+      "text": "exoesqueleto constituído de quitina que auxilia no\nC\ncontrole hídrico corporal.",
+      "images": []
+    },
+    "D": {
+      "text": "circulação sanguínea aberta que impede a desidratação\nD\ndos tecidos corporais.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 118,
+    "page_span": [
+      10,
+      11
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 10,
+        "col": 1,
+        "x": 787,
+        "y": 1128,
+        "w": 773,
+        "h": 277
+      },
+      "options": {
+        "A": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1405,
+          "w": 773,
+          "h": 214
+        },
+        "B": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1619,
+          "w": 773,
+          "h": 99
+        },
+        "C": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1718,
+          "w": 773,
+          "h": 100
+        },
+        "D": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1818,
+          "w": 773,
+          "h": 99
+        },
+        "E": {
+          "page": 10,
+          "col": 1,
+          "x": 787,
+          "y": 1917,
+          "w": 773,
+          "h": -1714
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 787,
+          "y": 1128,
+          "w": 711,
+          "h": 957
+        }
+      ]
+    },
+    "source_pages": [
+      10,
+      11
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 1128,
+      "w": 225,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

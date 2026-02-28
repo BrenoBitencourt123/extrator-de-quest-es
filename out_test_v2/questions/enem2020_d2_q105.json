@@ -1,0 +1,916 @@
+{
+  "question_id": "enem2020_d2_q105",
+  "stem": {
+    "text": "Os\nmanuais\nde\nrefrigerador\napresentam\na\nrecomendação de que o equipamento não deve ser\ninstalado próximo a fontes de calor, como fogão e\naquecedores, ou em local onde incida diretamente a\nluz do sol. A instalação em local inadequado prejudica\no funcionamento do refrigerador e aumenta o consumo\nde energia.\nO não atendimento dessa recomendação resulta em\naumento do consumo de energia porque\no fl uxo de calor por condução no condensador sofre",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_01.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 228,
+          "y": 421,
+          "w": 76,
+          "h": 55
+        },
+        "width": 76,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_02.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 693,
+          "y": 421,
+          "w": 336,
+          "h": 169
+        },
+        "width": 336,
+        "height": 169
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_03.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 345,
+          "y": 422,
+          "w": 308,
+          "h": 54
+        },
+        "width": 308,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_04.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 1002,
+          "y": 423,
+          "w": 274,
+          "h": 62
+        },
+        "width": 274,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_05.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 145,
+          "y": 479,
+          "w": 418,
+          "h": 120
+        },
+        "width": 418,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_06.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 1039,
+          "y": 479,
+          "w": 227,
+          "h": 54
+        },
+        "width": 227,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_07.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 572,
+          "y": 488,
+          "w": 97,
+          "h": 54
+        },
+        "width": 97,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_08.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 1275,
+          "y": 488,
+          "w": 86,
+          "h": 45
+        },
+        "width": 86,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_09.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 626,
+          "y": 535,
+          "w": 151,
+          "h": 55
+        },
+        "width": 151,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_10.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 1164,
+          "y": 535,
+          "w": 140,
+          "h": 64
+        },
+        "width": 140,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_11.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 145,
+          "y": 536,
+          "w": 212,
+          "h": 54
+        },
+        "width": 212,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_12.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 872,
+          "y": 536,
+          "w": 281,
+          "h": 111
+        },
+        "width": 281,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_13.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 144,
+          "y": 593,
+          "w": 733,
+          "h": 120
+        },
+        "width": 733,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_14.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 1034,
+          "y": 593,
+          "w": 276,
+          "h": 54
+        },
+        "width": 276,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_15.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 464,
+          "y": 602,
+          "w": 158,
+          "h": 45
+        },
+        "width": 158,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_16.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 669,
+          "y": 650,
+          "w": 689,
+          "h": 63
+        },
+        "width": 689,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q105\\stem_17.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 144,
+          "y": 764,
+          "w": 1214,
+          "h": 133
+        },
+        "width": 1214,
+        "height": 133
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "considerável redução.\na\ntemperatura\nda\nsubstância\nrefrigerante\nno",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q105\\A_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 1366,
+            "y": 415,
+            "w": 18,
+            "h": 1227
+          },
+          "width": 18,
+          "height": 1227
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\A_02.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 146,
+            "y": 980,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\A_03.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 880,
+            "y": 994,
+            "w": 67,
+            "h": 45
+          },
+          "width": 67,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\A_04.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 146,
+            "y": 1113,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\A_05.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 997,
+            "y": 1117,
+            "w": 257,
+            "h": 64
+          },
+          "width": 257,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\A_06.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 304,
+            "y": 1118,
+            "w": 655,
+            "h": 63
+          },
+          "width": 655,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\A_07.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 1291,
+            "y": 1127,
+            "w": 68,
+            "h": 45
+          },
+          "width": 68,
+          "height": 45
+        }
+      ]
+    },
+    "B": {
+      "text": "condensador diminui mais rapidamente.\no fl uxo de calor promove signifi cativa elevação da",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q105\\B_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 146,
+            "y": 1247,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\B_02.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 275,
+            "y": 1251,
+            "w": 117,
+            "h": 55
+          },
+          "width": 117,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\B_03.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 809,
+            "y": 1251,
+            "w": 260,
+            "h": 64
+          },
+          "width": 260,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\B_04.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 399,
+            "y": 1252,
+            "w": 198,
+            "h": 54
+          },
+          "width": 198,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\B_05.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 1078,
+            "y": 1252,
+            "w": 280,
+            "h": 63
+          },
+          "width": 280,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\B_06.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 603,
+            "y": 1261,
+            "w": 199,
+            "h": 54
+          },
+          "width": 199,
+          "height": 54
+        }
+      ]
+    },
+    "C": {
+      "text": "temperatura no interior do refrigerador.\na\nliquefação\nda\nsubstância\nrefrigerante\nno",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q105\\C_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 146,
+            "y": 1380,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\C_02.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 314,
+            "y": 1384,
+            "w": 231,
+            "h": 64
+          },
+          "width": 231,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\C_03.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 989,
+            "y": 1384,
+            "w": 257,
+            "h": 64
+          },
+          "width": 257,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\C_04.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 589,
+            "y": 1385,
+            "w": 354,
+            "h": 54
+          },
+          "width": 354,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\C_05.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 1291,
+            "y": 1394,
+            "w": 68,
+            "h": 45
+          },
+          "width": 68,
+          "height": 45
+        }
+      ]
+    },
+    "D": {
+      "text": "condensador exige mais trabalho do compressor.\nas correntes de convecção nas proximidades do",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q105\\D_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 146,
+            "y": 1513,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\D_02.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 534,
+            "y": 1518,
+            "w": 325,
+            "h": 63
+          },
+          "width": 325,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\D_03.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 980,
+            "y": 1518,
+            "w": 379,
+            "h": 63
+          },
+          "width": 379,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\D_04.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 226,
+            "y": 1519,
+            "w": 294,
+            "h": 53
+          },
+          "width": 294,
+          "height": 53
+        },
+        {
+          "path": "assets\\enem2020_d2_q105\\D_05.webp",
+          "bbox": {
+            "page": 7,
+            "col": 0,
+            "x": 874,
+            "y": 1527,
+            "w": 91,
+            "h": 45
+          },
+          "width": 91,
+          "height": 45
+        }
+      ]
+    },
+    "E": {
+      "text": "condensador ocorrem com maior difi culdade.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 105,
+    "page_span": [
+      7
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 0,
+        "x": 27,
+        "y": 415,
+        "w": 1357,
+        "h": 627
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 0,
+          "x": 27,
+          "y": 987,
+          "w": 1357,
+          "h": 188
+        },
+        "B": {
+          "page": 7,
+          "col": 0,
+          "x": 27,
+          "y": 1120,
+          "w": 1357,
+          "h": 189
+        },
+        "C": {
+          "page": 7,
+          "col": 0,
+          "x": 27,
+          "y": 1254,
+          "w": 1357,
+          "h": 188
+        },
+        "D": {
+          "page": 7,
+          "col": 0,
+          "x": 27,
+          "y": 1387,
+          "w": 1357,
+          "h": 188
+        },
+        "E": {
+          "page": 7,
+          "col": 0,
+          "x": 27,
+          "y": 1520,
+          "w": 1357,
+          "h": 122
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 228,
+          "y": 421,
+          "w": 76,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 693,
+          "y": 421,
+          "w": 336,
+          "h": 169
+        },
+        {
+          "role": "stem",
+          "x": 345,
+          "y": 422,
+          "w": 308,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1002,
+          "y": 423,
+          "w": 274,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 479,
+          "w": 418,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 1039,
+          "y": 479,
+          "w": 227,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 572,
+          "y": 488,
+          "w": 97,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1275,
+          "y": 488,
+          "w": 86,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 626,
+          "y": 535,
+          "w": 151,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1164,
+          "y": 535,
+          "w": 140,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 536,
+          "w": 212,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 872,
+          "y": 536,
+          "w": 281,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 593,
+          "w": 733,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 1034,
+          "y": 593,
+          "w": 276,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 464,
+          "y": 602,
+          "w": 158,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 669,
+          "y": 650,
+          "w": 689,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 764,
+          "w": 1214,
+          "h": 133
+        },
+        {
+          "role": "A",
+          "x": 1366,
+          "y": 415,
+          "w": 18,
+          "h": 1227
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 980,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 880,
+          "y": 994,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 1113,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 997,
+          "y": 1117,
+          "w": 257,
+          "h": 64
+        },
+        {
+          "role": "A",
+          "x": 304,
+          "y": 1118,
+          "w": 655,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1291,
+          "y": 1127,
+          "w": 68,
+          "h": 45
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 1247,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 275,
+          "y": 1251,
+          "w": 117,
+          "h": 55
+        },
+        {
+          "role": "B",
+          "x": 809,
+          "y": 1251,
+          "w": 260,
+          "h": 64
+        },
+        {
+          "role": "B",
+          "x": 399,
+          "y": 1252,
+          "w": 198,
+          "h": 54
+        },
+        {
+          "role": "B",
+          "x": 1078,
+          "y": 1252,
+          "w": 280,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 603,
+          "y": 1261,
+          "w": 199,
+          "h": 54
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 1380,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 314,
+          "y": 1384,
+          "w": 231,
+          "h": 64
+        },
+        {
+          "role": "C",
+          "x": 989,
+          "y": 1384,
+          "w": 257,
+          "h": 64
+        },
+        {
+          "role": "C",
+          "x": 589,
+          "y": 1385,
+          "w": 354,
+          "h": 54
+        },
+        {
+          "role": "C",
+          "x": 1291,
+          "y": 1394,
+          "w": 68,
+          "h": 45
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 1513,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 534,
+          "y": 1518,
+          "w": 325,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 980,
+          "y": 1518,
+          "w": 379,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 226,
+          "y": 1519,
+          "w": 294,
+          "h": 53
+        },
+        {
+          "role": "D",
+          "x": 874,
+          "y": 1527,
+          "w": 91,
+          "h": 45
+        }
+      ]
+    },
+    "source_pages": [
+      7
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

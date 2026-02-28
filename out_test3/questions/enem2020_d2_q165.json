@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q165",
+  "stem": {
+    "text": "Questão 165\ndo critério inicialmente estabelecido.\nque ainda irá contratar?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q165\\stem_01.webp",
+        "bbox": {
+          "page": 25,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 478,
+          "h": 786
+        },
+        "width": 478,
+        "height": 786
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1,96\nA",
+      "images": []
+    },
+    "B": {
+      "text": "1,98\nB",
+      "images": []
+    },
+    "C": {
+      "text": "2,05\nC",
+      "images": []
+    },
+    "D": {
+      "text": "2,06\nD",
+      "images": []
+    },
+    "E": {
+      "text": "2,08\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 165,
+    "page_span": [
+      25
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 25,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 540,
+        "h": 578
+      },
+      "options": {
+        "A": {
+          "page": 25,
+          "col": 0,
+          "x": 15,
+          "y": 781,
+          "w": 540,
+          "h": 38
+        },
+        "B": {
+          "page": 25,
+          "col": 0,
+          "x": 15,
+          "y": 819,
+          "w": 540,
+          "h": 38
+        },
+        "C": {
+          "page": 25,
+          "col": 0,
+          "x": 15,
+          "y": 857,
+          "w": 540,
+          "h": 38
+        },
+        "D": {
+          "page": 25,
+          "col": 0,
+          "x": 15,
+          "y": 895,
+          "w": 540,
+          "h": 38
+        },
+        "E": {
+          "page": 25,
+          "col": 0,
+          "x": 15,
+          "y": 933,
+          "w": 540,
+          "h": 62
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 478,
+          "h": 786
+        }
+      ]
+    },
+    "source_pages": [
+      25
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

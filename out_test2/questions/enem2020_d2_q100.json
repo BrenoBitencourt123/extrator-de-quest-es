@@ -1,0 +1,137 @@
+{
+  "question_id": "enem2020_d2_q100",
+  "stem": {
+    "text": "Qual foi o gás liberado majoritariamente na decomposição\ntérmica desse tipo de plástico?\nH",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "2\nCl",
+      "images": []
+    },
+    "B": {
+      "text": "2\nCO",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q100\\B_01.webp",
+          "bbox": {
+            "page": 5,
+            "col": 1,
+            "x": 483,
+            "y": 181,
+            "w": 1015,
+            "h": 325
+          },
+          "width": 1015,
+          "height": 325
+        }
+      ]
+    },
+    "C": {
+      "text": "CO",
+      "images": []
+    },
+    "D": {
+      "text": "C\n2\nHCl",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 100,
+    "page_span": [
+      5
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 5,
+        "col": 0,
+        "x": 15,
+        "y": 1128,
+        "w": 468,
+        "h": -836
+      },
+      "options": {
+        "A": {
+          "page": 5,
+          "col": 1,
+          "x": 483,
+          "y": 292,
+          "w": 1077,
+          "h": 39
+        },
+        "B": {
+          "page": 5,
+          "col": 1,
+          "x": 483,
+          "y": 331,
+          "w": 1077,
+          "h": 39
+        },
+        "C": {
+          "page": 5,
+          "col": 1,
+          "x": 483,
+          "y": 370,
+          "w": 1077,
+          "h": 39
+        },
+        "D": {
+          "page": 5,
+          "col": 1,
+          "x": 483,
+          "y": 409,
+          "w": 1077,
+          "h": 39
+        },
+        "E": {
+          "page": 5,
+          "col": 1,
+          "x": 483,
+          "y": 448,
+          "w": 1077,
+          "h": 58
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 483,
+          "y": 181,
+          "w": 1015,
+          "h": 325
+        }
+      ]
+    },
+    "source_pages": [
+      5
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1128,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

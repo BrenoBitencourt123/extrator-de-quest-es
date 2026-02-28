@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q118",
+  "stem": {
+    "text": "Aranhas, escorpiões, carrapatos e ácaros são\nrepresentantes da classe dos\n. Esses animais\nAracnídeos\nsão terrestres em sua grande maioria e ocupam os mais\nvariados hábitats, tais como montanhas altas, pântanos,\ndesertos e solos arenosos. Podem ter sido os primeiros\nrepresentantes do filo\na habitar a terra seca.\nArthropoda\nA característica que justifica o sucesso adaptativo desse\ngrupo na ocupação do ambiente terrestre é a presença de\nquelíceras e pedipalpos que coordenam o movimento",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "corporal.\nexcreção de ácido úrico que confere estabilidade ao",
+      "images": []
+    },
+    "B": {
+      "text": "pH corporal.\nexoesqueleto constituído de quitina que auxilia no",
+      "images": []
+    },
+    "C": {
+      "text": "controle hídrico corporal.\ncirculação sanguínea aberta que impede a desidratação",
+      "images": []
+    },
+    "D": {
+      "text": "dos tecidos corporais.\nsistema nervoso ganglionar que promove a coordenação",
+      "images": []
+    },
+    "E": {
+      "text": "central do movimento corporal.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 118,
+    "page_span": [
+      10
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 10,
+        "col": 1,
+        "x": 1384,
+        "y": 1975,
+        "w": 1345,
+        "h": 719
+      },
+      "options": {
+        "A": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 2694,
+          "w": 1345,
+          "h": 174
+        },
+        "B": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 2868,
+          "w": 1345,
+          "h": 174
+        },
+        "C": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 3042,
+          "w": 1345,
+          "h": 174
+        },
+        "D": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 3216,
+          "w": 1345,
+          "h": 175
+        },
+        "E": {
+          "page": 10,
+          "col": 1,
+          "x": 1384,
+          "y": 3391,
+          "w": 1345,
+          "h": 285
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      10
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1975,
+      "w": 394,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

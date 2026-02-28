@@ -1,0 +1,196 @@
+{
+  "question_id": "enem2020_d2_q093",
+  "stem": {
+    "text": "veículo desligados, ele associa um amperímetro digital ao circuito do veículo.\nQual dos esquemas indica a maneira com que o amperímetro deve ser ligado e a leitura por ele realizada?\nCircuito do veículo\nAmperímetro\n0,5 A\nCHO\nCHO\nCHO\nCHO",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Bateria\nCircuito do veículo\nAmperímetro\n0,5 A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\A_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 259,
+            "y": 729,
+            "w": 490,
+            "h": 565
+          },
+          "width": 490,
+          "height": 565
+        }
+      ]
+    },
+    "B": {
+      "text": "Bateria\nCircuito do veículo",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\B_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 259,
+            "y": 1354,
+            "w": 583,
+            "h": 538
+          },
+          "width": 583,
+          "height": 538
+        }
+      ]
+    },
+    "C": {
+      "text": "Bateria\nAmperímetro\n2,5 A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\C_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 259,
+            "y": 1946,
+            "w": 537,
+            "h": 566
+          },
+          "width": 537,
+          "height": 566
+        }
+      ]
+    },
+    "D": {
+      "text": "Bateria\n12 A\nAmperímetro\nCircuito do veículo",
+      "images": []
+    },
+    "E": {
+      "text": "Bateria\nCHO\nCHO\nOH\nOH",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\E_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 1,
+            "x": 1488,
+            "y": 1354,
+            "w": 612,
+            "h": 540
+          },
+          "width": 612,
+          "height": 540
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 93,
+    "page_span": [
+      3
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 3,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1353,
+        "h": 641
+      },
+      "options": {
+        "A": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 997,
+          "w": 1353,
+          "h": 606
+        },
+        "B": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 1603,
+          "w": 1353,
+          "h": 607
+        },
+        "C": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 2210,
+          "w": 1353,
+          "h": 338
+        },
+        "D": {
+          "page": 3,
+          "col": 1,
+          "x": 1380,
+          "y": 997,
+          "w": 1349,
+          "h": 606
+        },
+        "E": {
+          "page": 3,
+          "col": 1,
+          "x": 1380,
+          "y": 1603,
+          "w": 1349,
+          "h": 2073
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 259,
+          "y": 729,
+          "w": 490,
+          "h": 565
+        },
+        {
+          "role": "B",
+          "x": 259,
+          "y": 1354,
+          "w": 583,
+          "h": 538
+        },
+        {
+          "role": "C",
+          "x": 259,
+          "y": 1946,
+          "w": 537,
+          "h": 566
+        },
+        {
+          "role": "E",
+          "x": 1488,
+          "y": 1354,
+          "w": 612,
+          "h": 540
+        }
+      ]
+    },
+    "source_pages": [
+      3
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

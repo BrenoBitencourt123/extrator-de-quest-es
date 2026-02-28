@@ -1,0 +1,153 @@
+{
+  "question_id": "enem2020_d2_q132",
+  "stem": {
+    "text": "Questão 132\ne enxofre.\nBRUNNING, A.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 484,
+          "h": 450
+        },
+        "width": 484,
+        "height": 450
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "artifício são inflamáveis.",
+      "images": []
+    },
+    "B": {
+      "text": "artifício ainda são explosivos.",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q132\\D_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 126,
+            "y": 694,
+            "w": 436,
+            "h": 378
+          },
+          "width": 436,
+          "height": 378
+        }
+      ]
+    },
+    "E": {
+      "text": "respiração celular.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 132,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 547,
+        "h": 392
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 595,
+          "w": 547,
+          "h": 84
+        },
+        "B": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 679,
+          "w": 547,
+          "h": 83
+        },
+        "C": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 762,
+          "w": 547,
+          "h": 83
+        },
+        "D": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 845,
+          "w": 547,
+          "h": 84
+        },
+        "E": {
+          "page": 15,
+          "col": 0,
+          "x": 15,
+          "y": 929,
+          "w": 547,
+          "h": 145
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 484,
+          "h": 450
+        },
+        {
+          "role": "D",
+          "x": 126,
+          "y": 694,
+          "w": 436,
+          "h": 378
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "question_id": "enem2020_d2_q099",
+  "stem": {
+    "text": "Questão 99\nB e C, conforme a figura.\nB\nA\nO\nvelocidade de 72 km h\n−1\nmomento.\nConsiderando\nessas\n20 s, 45 s e 70 s.\nA\n25 s, 50 s e 75 s.\nB\n28 s, 42 s e 53 s.\nC\n30 s, 55 s e 80 s.\nD\n35 s, 60 s e 85 s.\nE",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q099\\stem_01.webp",
+        "bbox": {
+          "page": 5,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 406,
+          "h": 919
+        },
+        "width": 406,
+        "height": 919
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 99,
+    "page_span": [
+      5
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 5,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 468,
+        "h": 925
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 406,
+          "h": 919
+        }
+      ]
+    },
+    "source_pages": [
+      5
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 212,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "markers_not_in_vertical_order"
+    ],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "markers_not_in_vertical_order",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

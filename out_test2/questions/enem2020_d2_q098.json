@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q098",
+  "stem": {
+    "text": "Questão 98\nEm uma usina geradora de energia elétrica, seja\natravés de uma queda-d’água ou através de vapor\nH\nO\n),\n12\n22\n11\nsob pressão, as pás do gerador são postas a girar.\nO movimento relativo de um ímã em relação a um\nconjunto de bobinas produz um fluxo magnético variável\natravés delas, gerando uma diferença de potencial em\nseus terminais. Durante o funcionamento de um dos\ngeradores, o operador da usina percebeu que houve um\naumento inesperado da diferença de potencial elétrico\nnos terminais das bobinas.\nNessa situação, o aumento do módulo da diferença de\npotencial obtida nos terminais das bobinas resulta do\naumento do(a)\nintervalo de tempo em que as bobinas ficam imersas no",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q098\\stem_01.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 929,
+          "w": 1020,
+          "h": 1172
+        },
+        "width": 1020,
+        "height": 1172
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "campo magnético externo, por meio de uma diminuição\nde velocidade no eixo de rotação do gerador.\nfluxo magnético através das bobinas, por meio de",
+      "images": []
+    },
+    "B": {
+      "text": "um aumento em sua área interna exposta ao campo\nmagnético aplicado.\nintensidade do campo magnético no qual as bobinas",
+      "images": []
+    },
+    "C": {
+      "text": "estão imersas, por meio de aplicação de campos\nmagnéticos mais intensos.\nrapidez com que o fluxo magnético varia através das",
+      "images": []
+    },
+    "D": {
+      "text": "bobinas, por meio de um aumento em sua velocidade\nangular.\nresistência interna do condutor que constitui as bobinas,",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 98,
+    "page_span": [
+      4,
+      5
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 1,
+        "x": 478,
+        "y": 929,
+        "w": 1082,
+        "h": 588
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 1517,
+          "w": 1082,
+          "h": 116
+        },
+        "B": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 1633,
+          "w": 1082,
+          "h": 117
+        },
+        "C": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 1750,
+          "w": 1082,
+          "h": 117
+        },
+        "D": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 1867,
+          "w": 1082,
+          "h": 116
+        },
+        "E": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 1983,
+          "w": 1082,
+          "h": -1780
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 478,
+          "y": 929,
+          "w": 1020,
+          "h": 1172
+        }
+      ]
+    },
+    "source_pages": [
+      4,
+      5
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 929,
+      "w": 211,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

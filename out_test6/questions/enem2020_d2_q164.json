@@ -1,0 +1,300 @@
+{
+  "question_id": "enem2020_d2_q164",
+  "stem": {
+    "text": "Questão 164\nA exposição a barulhos excessivos, como os que\npercebemos em geral em trânsitos intensos, casas\nnoturnas e espetáculos musicais, podem provocar\ninsônia, estresse, infarto, perda de audição, entre outras\nenfermidades. De acordo com a Organização Mundial\nda Saúde, todo e qualquer som que ultrapasse os 55\ndecibéis (unidade de intensidade do som) já pode ser\nconsiderado nocivo para a saúde. O gráfico foi elaborado\na partir da medição do ruído produzido, durante um dia,\nem um canteiro de obras.\nDecibel\n55\n0\nHora\n0  1  2  3  4  5  6  7  8  9 10 11 12  13  14  15  16 17  18 19 20  21  22  23 24\nDisponível em: www.revistaencontro.com.br. Acesso em: 12 ago. 2020 (adaptado).\nNesse dia, durante quantas horas o ruído esteve acima\nde 55 decibéis?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_01.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 1398,
+          "y": 1781,
+          "w": 1217,
+          "h": 604
+        },
+        "width": 1217,
+        "height": 604
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_02.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 1407,
+          "y": 2464,
+          "w": 1199,
+          "h": 499
+        },
+        "width": 1199,
+        "height": 499
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_03.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 1529,
+          "y": 3024,
+          "w": 1083,
+          "h": 46
+        },
+        "width": 1083,
+        "height": 46
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_04.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 1398,
+          "y": 3096,
+          "w": 422,
+          "h": 111
+        },
+        "width": 422,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_05.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 2009,
+          "y": 3096,
+          "w": 303,
+          "h": 54
+        },
+        "width": 303,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_06.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 2470,
+          "y": 3096,
+          "w": 142,
+          "h": 54
+        },
+        "width": 142,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_07.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 1822,
+          "y": 3097,
+          "w": 185,
+          "h": 62
+        },
+        "width": 185,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q164\\stem_08.webp",
+        "bbox": {
+          "page": 24,
+          "col": 1,
+          "x": 2314,
+          "y": 3097,
+          "w": 155,
+          "h": 53
+        },
+        "width": 155,
+        "height": 53
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "5",
+      "images": []
+    },
+    "B": {
+      "text": "8",
+      "images": []
+    },
+    "C": {
+      "text": "10",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q164\\C_01.webp",
+          "bbox": {
+            "page": 24,
+            "col": 1,
+            "x": 1400,
+            "y": 3224,
+            "w": 149,
+            "h": 368
+          },
+          "width": 149,
+          "height": 368
+        }
+      ]
+    },
+    "D": {
+      "text": "11",
+      "images": []
+    },
+    "E": {
+      "text": "13",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 164,
+    "page_span": [
+      24,
+      25
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 24,
+        "col": 1,
+        "x": 1384,
+        "y": 1773,
+        "w": 1345,
+        "h": 1438
+      },
+      "options": {
+        "A": {
+          "page": 24,
+          "col": 1,
+          "x": 1384,
+          "y": 3211,
+          "w": 1345,
+          "h": 76
+        },
+        "B": {
+          "page": 24,
+          "col": 1,
+          "x": 1384,
+          "y": 3287,
+          "w": 1345,
+          "h": 76
+        },
+        "C": {
+          "page": 24,
+          "col": 1,
+          "x": 1384,
+          "y": 3363,
+          "w": 1345,
+          "h": 77
+        },
+        "D": {
+          "page": 24,
+          "col": 1,
+          "x": 1384,
+          "y": 3440,
+          "w": 1345,
+          "h": 76
+        },
+        "E": {
+          "page": 24,
+          "col": 1,
+          "x": 1384,
+          "y": 3516,
+          "w": 1345,
+          "h": 160
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1781,
+          "w": 1217,
+          "h": 604
+        },
+        {
+          "role": "stem",
+          "x": 1407,
+          "y": 2464,
+          "w": 1199,
+          "h": 499
+        },
+        {
+          "role": "stem",
+          "x": 1529,
+          "y": 3024,
+          "w": 1083,
+          "h": 46
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 3096,
+          "w": 422,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 2009,
+          "y": 3096,
+          "w": 303,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2470,
+          "y": 3096,
+          "w": 142,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1822,
+          "y": 3097,
+          "w": 185,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 2314,
+          "y": 3097,
+          "w": 155,
+          "h": 53
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3224,
+          "w": 149,
+          "h": 368
+        }
+      ]
+    },
+    "source_pages": [
+      24,
+      25
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1773,
+      "w": 397,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

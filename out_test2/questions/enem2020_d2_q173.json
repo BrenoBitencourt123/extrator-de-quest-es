@@ -1,0 +1,81 @@
+{
+  "question_id": "enem2020_d2_q173",
+  "stem": {
+    "text": "Questão 173\nPergolado é o nome que se dá a um tipo de cobertura\nprojetada por arquitetos, comumente em praças e jardins,\npara criar um ambiente para pessoas ou plantas, no qual\nhá uma quebra da quantidade de luz, dependendo da\nposição do sol. É feito como um estrado de vigas iguais,\npostas paralelas e perfeitamente em fi la, como ilustra a\nfi gura.\nh = 3 m\n30 cm\n(centro\nC\n30 cm\nUm arquiteto projeta um pergolado com vãos de\n30 cm de distância entre suas vigas, de modo que, no\nsolstício de verão, a trajetória do sol durante o dia seja\nrealizada num plano perpendicular à direção das vigas,\ne que o sol da tarde, no momento em que seus raios\nfi zerem 30° com a posição a pino, gere a metade da luz\nque passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo\narquiteto, as vigas do pergolado devem ser construídas\nde maneira que a altura, em centímetro, seja a mais\npróxima possível de\n9.\nA\n15.\nB\n26.\nC\n52.\nD\n60.\nE",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q173\\stem_01.webp",
+        "bbox": {
+          "page": 27,
+          "col": 1,
+          "x": 603,
+          "y": 204,
+          "w": 895,
+          "h": 1897
+        },
+        "width": 895,
+        "height": 1897
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 173,
+    "page_span": [
+      27,
+      28
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 27,
+        "col": 1,
+        "x": 603,
+        "y": 203,
+        "w": 957,
+        "h": 1898
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 603,
+          "y": 204,
+          "w": 895,
+          "h": 1897
+        }
+      ]
+    },
+    "source_pages": [
+      27,
+      28
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "markers_not_in_vertical_order"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "markers_not_in_vertical_order",
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "question_id": "enem2020_d2_q106",
+  "stem": {
+    "text": "Considere que a aceleração da gravidade seja\nigual a 10 m s\ne que a densidade da água seja de\napresentam\na\n−2\nρ = 1 000 kg m\n.\n−3\nEm minutos, qual é o tempo de descompressão a que o\nmergulhador deverá ser submetido?\n100",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "80",
+      "images": []
+    },
+    "B": {
+      "text": "60",
+      "images": []
+    },
+    "C": {
+      "text": "40",
+      "images": []
+    },
+    "D": {
+      "text": "20",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 106,
+    "page_span": [
+      7
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 0,
+        "x": 15,
+        "y": 933,
+        "w": 482,
+        "h": -532
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 401,
+          "w": 1063,
+          "h": 38
+        },
+        "B": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 439,
+          "w": 1063,
+          "h": 38
+        },
+        "C": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 477,
+          "w": 1063,
+          "h": 38
+        },
+        "D": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 515,
+          "w": 1063,
+          "h": 38
+        },
+        "E": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 553,
+          "w": 1063,
+          "h": 27
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      7
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 933,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 3 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 3 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "question_id": "enem2020_d2_q120",
+  "stem": {
+    "text": "O crescimento da frota de veículos em circulação\nno mundo tem levado à busca e desenvolvimento\nde tecnologias que permitam minimizar emissões de\npoluentes atmosféricos. O uso de veículos elétricos é\numa das propostas mais propagandeadas por serem de\nemissão zero. Podemos comparar a emissão de carbono\nna forma de CO\n(massa molar igual a 44 g mol\n) para os\n−1\n2\ndois tipos de carros (a combustão e elétrico). Considere\nque os veículos tradicionais a combustão, movidos a\netanol (massa molar igual a 46 g mol\n), emitem uma\n−1\npor quilômetro rodado, e os\nmédia de 2,6 mol de CO\n2\npor\nelétricos emitem o equivalente a 0,45 mol de CO\n2\nquilômetro rodado (considerando as emissões na geração\ne transmissão da eletricidade). A reação de combustão\ndo etanol pode ser representada pela equação química:\nC\nH\nOH (l) + 3 O\n(g) → 2 CO\n(g) + 3 H\nO (g)\n2\n5\n2\n2\n2\nForam analisadas as emissões de CO\nenvolvidas\n2\nem dois veículos, um movido a etanol e outro elétrico,\nem um mesmo trajeto de 1 000 km.\nEstudo da viabilidade da implantação de frotas de veículos elétricos\nCHIARADIA, C. A.\ne híbridos elétricos no atual cenário econômico, político, energético e ambiental brasileiro.\nGuaratinguetá: Unesp, 2015 (adaptado).\nA quantidade equivalente de etanol economizada, em\nquilograma, com o uso do veículo elétrico nesse trajeto,\né mais próxima de\n50.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_01.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 1366,
+          "y": 3073,
+          "w": 18,
+          "h": 528
+        },
+        "width": 18,
+        "height": 528
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_02.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 145,
+          "y": 3081,
+          "w": 304,
+          "h": 113
+        },
+        "width": 304,
+        "height": 113
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_03.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 644,
+          "y": 3139,
+          "w": 111,
+          "h": 55
+        },
+        "width": 111,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_04.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 288,
+          "y": 3140,
+          "w": 348,
+          "h": 54
+        },
+        "width": 348,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_05.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 764,
+          "y": 3140,
+          "w": 267,
+          "h": 54
+        },
+        "width": 267,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_06.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 1040,
+          "y": 3140,
+          "w": 319,
+          "h": 63
+        },
+        "width": 319,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_07.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 233,
+          "y": 3197,
+          "w": 160,
+          "h": 54
+        },
+        "width": 160,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_08.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 412,
+          "y": 3197,
+          "w": 493,
+          "h": 54
+        },
+        "width": 493,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_09.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 144,
+          "y": 3206,
+          "w": 1215,
+          "h": 395
+        },
+        "width": 1215,
+        "height": 395
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "60.",
+      "images": []
+    },
+    "B": {
+      "text": "95.",
+      "images": []
+    },
+    "C": {
+      "text": "99.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q120\\C_01.webp",
+          "bbox": {
+            "page": 11,
+            "col": 1,
+            "x": 1399,
+            "y": 1456,
+            "w": 298,
+            "h": 414
+          },
+          "width": 298,
+          "height": 414
+        }
+      ]
+    },
+    "D": {
+      "text": "120.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 120,
+    "page_span": [
+      11
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 11,
+        "col": 0,
+        "x": 27,
+        "y": 3073,
+        "w": 1357,
+        "h": 603
+      },
+      "options": {
+        "A": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 1463,
+          "w": 1345,
+          "h": 73
+        },
+        "B": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 1536,
+          "w": 1345,
+          "h": 73
+        },
+        "C": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 1609,
+          "w": 1345,
+          "h": 73
+        },
+        "D": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 1682,
+          "w": 1345,
+          "h": 73
+        },
+        "E": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 1755,
+          "w": 1345,
+          "h": 60
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 3073,
+          "w": 18,
+          "h": 528
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 3081,
+          "w": 304,
+          "h": 113
+        },
+        {
+          "role": "stem",
+          "x": 644,
+          "y": 3139,
+          "w": 111,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 288,
+          "y": 3140,
+          "w": 348,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 764,
+          "y": 3140,
+          "w": 267,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1040,
+          "y": 3140,
+          "w": 319,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 233,
+          "y": 3197,
+          "w": 160,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 412,
+          "y": 3197,
+          "w": 493,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 3206,
+          "w": 1215,
+          "h": 395
+        },
+        {
+          "role": "C",
+          "x": 1399,
+          "y": 1456,
+          "w": 298,
+          "h": 414
+        }
+      ]
+    },
+    "source_pages": [
+      11
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 3073,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 19 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 19 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

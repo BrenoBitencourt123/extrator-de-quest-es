@@ -1,0 +1,139 @@
+{
+  "question_id": "enem2020_d2_q172",
+  "stem": {
+    "text": "Questão 172\nconforme as fi guras 1 e 2.\nPoste\nc\nFigura 2\nFigura 1\nrestante como reserva.\ncircunferência deverá ser de\n4,00.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q172\\stem_01.webp",
+        "bbox": {
+          "page": 27,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 526,
+          "h": 1386
+        },
+        "width": 526,
+        "height": 1386
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "4,87.",
+      "images": []
+    },
+    "B": {
+      "text": "5,00.",
+      "images": []
+    },
+    "C": {
+      "text": "5,83.",
+      "images": []
+    },
+    "D": {
+      "text": "6,26.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 172,
+    "page_span": [
+      27
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 27,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 588,
+        "h": 1102
+      },
+      "options": {
+        "A": {
+          "page": 27,
+          "col": 0,
+          "x": 15,
+          "y": 1305,
+          "w": 588,
+          "h": 53
+        },
+        "B": {
+          "page": 27,
+          "col": 0,
+          "x": 15,
+          "y": 1358,
+          "w": 588,
+          "h": 53
+        },
+        "C": {
+          "page": 27,
+          "col": 0,
+          "x": 15,
+          "y": 1411,
+          "w": 588,
+          "h": 53
+        },
+        "D": {
+          "page": 27,
+          "col": 0,
+          "x": 15,
+          "y": 1464,
+          "w": 588,
+          "h": 52
+        },
+        "E": {
+          "page": 27,
+          "col": 0,
+          "x": 15,
+          "y": 1516,
+          "w": 588,
+          "h": -1313
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 526,
+          "h": 1386
+        }
+      ]
+    },
+    "source_pages": [
+      27
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

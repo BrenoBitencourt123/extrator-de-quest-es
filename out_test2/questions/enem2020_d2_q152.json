@@ -1,0 +1,95 @@
+{
+  "question_id": "enem2020_d2_q152",
+  "stem": {
+    "text": "Questão 152\nnum tanque T2, de acordo com a figura.\nA2\nA1\nT1\nB\nPara\nfinalizar\no\nprocesso\nde\nsaiu de T1, denotada por\nX\nque chegou a T2, denotada por\n.\ny\ndada por\n1,265\ny\n=\nx\nA\n1,250\ny\n=\nx\nB\n1,150\ny\n=\nx\nC\n1,125\ny\n=\nx\nD\ny\n= x\nE",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q152\\stem_01.webp",
+        "bbox": {
+          "page": 21,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 498,
+          "h": 614
+        },
+        "width": 498,
+        "height": 614
+      },
+      {
+        "path": "assets\\enem2020_d2_q152\\stem_02.webp",
+        "bbox": {
+          "page": 21,
+          "col": 0,
+          "x": 77,
+          "y": 860,
+          "w": 499,
+          "h": 765
+        },
+        "width": 499,
+        "height": 765
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 152,
+    "page_span": [
+      21
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 21,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 561,
+        "h": 1436
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 498,
+          "h": 614
+        },
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 860,
+          "w": 499,
+          "h": 765
+        }
+      ]
+    },
+    "source_pages": [
+      21
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "markers_not_in_vertical_order"
+    ],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "markers_not_in_vertical_order",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

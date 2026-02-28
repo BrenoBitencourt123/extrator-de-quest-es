@@ -1,0 +1,158 @@
+{
+  "question_id": "enem2020_d2_q093",
+  "stem": {
+    "text": "veículo desligados, ele associa um amperímetro digital ao circuito do veículo.\nQual dos esquemas indica a maneira com que o amperímetro deve ser ligado e a leitura por ele realizada?\nCircuito do veículo\nAmperímetro\n0,5 A\nCHO\nCHO\nCHO\nCHO",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q093\\stem_01.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 143,
+          "y": 575,
+          "w": 779,
+          "h": 71
+        },
+        "width": 779,
+        "height": 71
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Bateria\nCircuito do veículo\nAmperímetro\n0,5 A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\A_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 165,
+            "y": 729,
+            "w": 584,
+            "h": 565
+          },
+          "width": 584,
+          "height": 565
+        }
+      ]
+    },
+    "B": {
+      "text": "Bateria\nCircuito do veículo",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\B_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 165,
+            "y": 1354,
+            "w": 677,
+            "h": 538
+          },
+          "width": 677,
+          "height": 538
+        }
+      ]
+    },
+    "C": {
+      "text": "Bateria\nAmperímetro\n2,5 A",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 93,
+    "page_span": [
+      3
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 3,
+        "col": 0,
+        "x": 27,
+        "y": 575,
+        "w": 1353,
+        "h": 444
+      },
+      "options": {
+        "A": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 997,
+          "w": 1353,
+          "h": 535
+        },
+        "B": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 1603,
+          "w": 1353,
+          "h": 397
+        },
+        "C": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 2210,
+          "w": 1353,
+          "h": 204
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 575,
+          "w": 779,
+          "h": 71
+        },
+        {
+          "role": "A",
+          "x": 165,
+          "y": 729,
+          "w": 584,
+          "h": 565
+        },
+        {
+          "role": "B",
+          "x": 165,
+          "y": 1354,
+          "w": 677,
+          "h": 538
+        }
+      ]
+    },
+    "source_pages": [
+      3
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [
+      "missing_options: ['D', 'E']"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "missing_options: ['D', 'E']",
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['D', 'E']"
+    ]
+  }
+}

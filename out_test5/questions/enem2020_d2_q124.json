@@ -1,0 +1,717 @@
+{
+  "question_id": "enem2020_d2_q124",
+  "stem": {
+    "text": "Questão 124\nEm 2011, uma falha no processo de perfuração\nrealizado por uma empresa petrolífera ocasionou\nderramamento de petróleo na bacia hidrográfica de\nCampos, no Rio de Janeiro.\nOs impactos decorrentes desse derramamento ocorrem\nporque os componentes do petróleo",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1399,
+          "y": 363,
+          "w": 305,
+          "h": 59
+        },
+        "width": 305,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_02.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1848,
+          "y": 421,
+          "w": 119,
+          "h": 55
+        },
+        "width": 119,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_03.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 2371,
+          "y": 421,
+          "w": 242,
+          "h": 64
+        },
+        "width": 242,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_04.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1482,
+          "y": 422,
+          "w": 229,
+          "h": 60
+        },
+        "width": 229,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_05.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 2287,
+          "y": 422,
+          "w": 69,
+          "h": 54
+        },
+        "width": 69,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_06.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1728,
+          "y": 431,
+          "w": 107,
+          "h": 45
+        },
+        "width": 107,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_07.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1983,
+          "y": 431,
+          "w": 367,
+          "h": 159
+        },
+        "width": 367,
+        "height": 159
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_08.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1399,
+          "y": 479,
+          "w": 207,
+          "h": 54
+        },
+        "width": 207,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_09.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 2380,
+          "y": 479,
+          "w": 231,
+          "h": 54
+        },
+        "width": 231,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_10.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1602,
+          "y": 488,
+          "w": 488,
+          "h": 159
+        },
+        "width": 488,
+        "height": 159
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_11.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 2264,
+          "y": 535,
+          "w": 262,
+          "h": 64
+        },
+        "width": 262,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_12.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1398,
+          "y": 536,
+          "w": 410,
+          "h": 54
+        },
+        "width": 410,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_13.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 2544,
+          "y": 536,
+          "w": 69,
+          "h": 54
+        },
+        "width": 69,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_14.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 2032,
+          "y": 545,
+          "w": 66,
+          "h": 45
+        },
+        "width": 66,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q124\\stem_15.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1399,
+          "y": 592,
+          "w": 1213,
+          "h": 135
+        },
+        "width": 1213,
+        "height": 135
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "reagem com a água do mar e sofrem degradação,\nA\ngerando compostos com elevada toxicidade.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q124\\A_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1400,
+            "y": 810,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\A_02.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 2168,
+            "y": 814,
+            "w": 159,
+            "h": 55
+          },
+          "width": 159,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\A_03.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1819,
+            "y": 815,
+            "w": 195,
+            "h": 63
+          },
+          "width": 195,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\A_04.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 2333,
+            "y": 815,
+            "w": 277,
+            "h": 63
+          },
+          "width": 277,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\A_05.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1482,
+            "y": 824,
+            "w": 284,
+            "h": 54
+          },
+          "width": 284,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\A_06.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 2020,
+            "y": 824,
+            "w": 99,
+            "h": 45
+          },
+          "width": 99,
+          "height": 45
+        }
+      ]
+    },
+    "B": {
+      "text": "acidificam o meio, promovendo o desgaste das\nB\nconchas calcárias de moluscos e a morte de corais.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q124\\B_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1400,
+            "y": 943,
+            "w": 306,
+            "h": 63
+          },
+          "width": 306,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\B_02.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1787,
+            "y": 948,
+            "w": 428,
+            "h": 63
+          },
+          "width": 428,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\B_03.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 2294,
+            "y": 948,
+            "w": 319,
+            "h": 63
+          },
+          "width": 319,
+          "height": 63
+        }
+      ]
+    },
+    "C": {
+      "text": "dissolvem-se na água, causando a mortandade dos\nC\nseres marinhos por ingestão da água contaminada.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q124\\C_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1400,
+            "y": 1076,
+            "w": 373,
+            "h": 63
+          },
+          "width": 373,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\C_02.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1776,
+            "y": 1081,
+            "w": 837,
+            "h": 63
+          },
+          "width": 837,
+          "height": 63
+        }
+      ]
+    },
+    "D": {
+      "text": "têm caráter hidrofóbico e baixa densidade, impedindo\nD\nas trocas gasosas entre o meio aquático e a atmosfera.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q124\\D_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1400,
+            "y": 1209,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "E": {
+      "text": "têm\ncadeia\npequena\ne\nelevada\nvolatilidade,\nE\ncontaminando a atmosfera local e regional em função",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q124\\E_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1400,
+            "y": 1342,
+            "w": 369,
+            "h": 63
+          },
+          "width": 369,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\E_02.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 2127,
+            "y": 1347,
+            "w": 483,
+            "h": 60
+          },
+          "width": 483,
+          "height": 60
+        },
+        {
+          "path": "assets\\enem2020_d2_q124\\E_03.webp",
+          "bbox": {
+            "page": 12,
+            "col": 1,
+            "x": 1809,
+            "y": 1356,
+            "w": 198,
+            "h": 54
+          },
+          "width": 198,
+          "height": 54
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 124,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 441
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 797,
+          "w": 1345,
+          "h": 133
+        },
+        "B": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 930,
+          "w": 1345,
+          "h": 133
+        },
+        "C": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 1063,
+          "w": 1345,
+          "h": 133
+        },
+        "D": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 1196,
+          "w": 1345,
+          "h": 133
+        },
+        "E": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 1329,
+          "w": 1345,
+          "h": 200
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 363,
+          "w": 305,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1848,
+          "y": 421,
+          "w": 119,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 2371,
+          "y": 421,
+          "w": 242,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1482,
+          "y": 422,
+          "w": 229,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2287,
+          "y": 422,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1728,
+          "y": 431,
+          "w": 107,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1983,
+          "y": 431,
+          "w": 367,
+          "h": 159
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 479,
+          "w": 207,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2380,
+          "y": 479,
+          "w": 231,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1602,
+          "y": 488,
+          "w": 488,
+          "h": 159
+        },
+        {
+          "role": "stem",
+          "x": 2264,
+          "y": 535,
+          "w": 262,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 536,
+          "w": 410,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2544,
+          "y": 536,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2032,
+          "y": 545,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 592,
+          "w": 1213,
+          "h": 135
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 810,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 2168,
+          "y": 814,
+          "w": 159,
+          "h": 55
+        },
+        {
+          "role": "A",
+          "x": 1819,
+          "y": 815,
+          "w": 195,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 2333,
+          "y": 815,
+          "w": 277,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1482,
+          "y": 824,
+          "w": 284,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 2020,
+          "y": 824,
+          "w": 99,
+          "h": 45
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 943,
+          "w": 306,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 1787,
+          "y": 948,
+          "w": 428,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 2294,
+          "y": 948,
+          "w": 319,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 1076,
+          "w": 373,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1776,
+          "y": 1081,
+          "w": 837,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 1400,
+          "y": 1209,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 1400,
+          "y": 1342,
+          "w": 369,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 2127,
+          "y": 1347,
+          "w": 483,
+          "h": 60
+        },
+        {
+          "role": "E",
+          "x": 1809,
+          "y": 1356,
+          "w": 198,
+          "h": 54
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

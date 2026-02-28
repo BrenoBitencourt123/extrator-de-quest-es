@@ -1,0 +1,555 @@
+{
+  "question_id": "enem2020_d2_q123",
+  "stem": {
+    "text": "Em seu laboratório, um técnico em química foi\nincumbido de tratar um resíduo, evitando seu descarte\ndireto no meio ambiente. Ao encontrar o frasco, observou\na seguinte informação: “\nResíduo: mistura de acetato de\n”.\netila e água\nConsidere os dados do acetato de etila:\n•\nBaixa solubilidade em água;\n•\nMassa específica = 0,9 g cm\n;\n−3\n•\nTemperatura de fusão = −83 °C;\n•\nPressão de vapor maior que a da água.\nA fim de tratar o resíduo, recuperando o acetato de etila,\no técnico deve\nevaporar o acetato de etila sem alterar o conteúdo de",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1366,
+          "y": 1991,
+          "w": 18,
+          "h": 1610
+        },
+        "width": 18,
+        "height": 1610
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_02.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 145,
+          "y": 1999,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_03.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1292,
+          "y": 2066,
+          "w": 66,
+          "h": 55
+        },
+        "width": 66,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_04.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 229,
+          "y": 2067,
+          "w": 84,
+          "h": 53
+        },
+        "width": 84,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_05.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 442,
+          "y": 2067,
+          "w": 250,
+          "h": 60
+        },
+        "width": 250,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_06.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 810,
+          "y": 2067,
+          "w": 167,
+          "h": 54
+        },
+        "width": 167,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_07.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1093,
+          "y": 2067,
+          "w": 182,
+          "h": 63
+        },
+        "width": 182,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_08.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 331,
+          "y": 2076,
+          "w": 91,
+          "h": 45
+        },
+        "width": 91,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_09.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 713,
+          "y": 2076,
+          "w": 79,
+          "h": 45
+        },
+        "width": 79,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_10.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 995,
+          "y": 2076,
+          "w": 80,
+          "h": 45
+        },
+        "width": 80,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_11.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 145,
+          "y": 2134,
+          "w": 304,
+          "h": 54
+        },
+        "width": 304,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_12.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 673,
+          "y": 2134,
+          "w": 386,
+          "h": 60
+        },
+        "width": 386,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_13.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1161,
+          "y": 2134,
+          "w": 198,
+          "h": 54
+        },
+        "width": 198,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_14.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 454,
+          "y": 2135,
+          "w": 212,
+          "h": 53
+        },
+        "width": 212,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_15.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1064,
+          "y": 2143,
+          "w": 91,
+          "h": 45
+        },
+        "width": 91,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_16.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 188,
+          "y": 2266,
+          "w": 928,
+          "h": 64
+        },
+        "width": 928,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_17.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 1117,
+          "y": 2267,
+          "w": 242,
+          "h": 54
+        },
+        "width": 242,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_18.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 145,
+          "y": 2332,
+          "w": 287,
+          "h": 64
+        },
+        "width": 287,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q123\\stem_19.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 144,
+          "y": 2834,
+          "w": 322,
+          "h": 54
+        },
+        "width": 322,
+        "height": 54
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "água.\nfiltrar a mistura utilizando um funil comum e um papel",
+      "images": []
+    },
+    "B": {
+      "text": "de filtro.\nrealizar uma destilação simples para separar a água do",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q123\\B_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 146,
+            "y": 2925,
+            "w": 263,
+            "h": 335
+          },
+          "width": 263,
+          "height": 335
+        }
+      ]
+    },
+    "C": {
+      "text": "acetato de etila.\nproceder a uma centrifugação da mistura para remover",
+      "images": []
+    },
+    "D": {
+      "text": "o acetato de etila.\ndecantar a mistura separando os dois componentes em",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q123\\D_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 146,
+            "y": 3333,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "E": {
+      "text": "um funil adequado.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q123\\E_01.webp",
+          "bbox": {
+            "page": 12,
+            "col": 0,
+            "x": 146,
+            "y": 3469,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 123,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 0,
+        "x": 27,
+        "y": 1991,
+        "w": 1357,
+        "h": 941
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 2932,
+          "w": 1357,
+          "h": 136
+        },
+        "B": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 3068,
+          "w": 1357,
+          "h": 136
+        },
+        "C": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 3204,
+          "w": 1357,
+          "h": 136
+        },
+        "D": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 3340,
+          "w": 1357,
+          "h": 136
+        },
+        "E": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 3476,
+          "w": 1357,
+          "h": 200
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 1991,
+          "w": 18,
+          "h": 1610
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1999,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1292,
+          "y": 2066,
+          "w": 66,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 229,
+          "y": 2067,
+          "w": 84,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 442,
+          "y": 2067,
+          "w": 250,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 810,
+          "y": 2067,
+          "w": 167,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1093,
+          "y": 2067,
+          "w": 182,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 331,
+          "y": 2076,
+          "w": 91,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 713,
+          "y": 2076,
+          "w": 79,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 995,
+          "y": 2076,
+          "w": 80,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2134,
+          "w": 304,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 673,
+          "y": 2134,
+          "w": 386,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 1161,
+          "y": 2134,
+          "w": 198,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 454,
+          "y": 2135,
+          "w": 212,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1064,
+          "y": 2143,
+          "w": 91,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 188,
+          "y": 2266,
+          "w": 928,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1117,
+          "y": 2267,
+          "w": 242,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2332,
+          "w": 287,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2834,
+          "w": 322,
+          "h": 54
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 2925,
+          "w": 263,
+          "h": 335
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 3333,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 146,
+          "y": 3469,
+          "w": 62,
+          "h": 63
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1991,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

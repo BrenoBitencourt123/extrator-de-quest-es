@@ -1,0 +1,493 @@
+{
+  "question_id": "enem2020_d2_q127",
+  "stem": {
+    "text": "Plantas pioneiras são as que iniciam o processo\nnatural de cicatrização de uma área desprovida de\nvegetação. Em geral, têm pequeno porte e crescem\nmuito rápido, desenvolvem-se a pleno sol e são pouco\nexigentes quanto às condições do solo. Produzem\ngrande quantidade de sementes e possuem ciclo de\nvida curto.\nLista preliminar de espécies vegetais pioneiras nativas do Paraná\nBLUM, C. T.\n– versão\n2008. Disponível em: www.chaua.org.br. Acesso em: 10 fev. 2015.\nEssas plantas são importantes em um projeto de\nrestauração ambiental, pois promovem, no solo,\naumento da incidência de luz solar.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_01.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 1366,
+          "y": 1651,
+          "w": 18,
+          "h": 1169
+        },
+        "width": 18,
+        "height": 1169
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_02.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 145,
+          "y": 1659,
+          "w": 593,
+          "h": 145
+        },
+        "width": 593,
+        "height": 145
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_03.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 915,
+          "y": 1741,
+          "w": 172,
+          "h": 54
+        },
+        "width": 172,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_04.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 741,
+          "y": 1750,
+          "w": 170,
+          "h": 54
+        },
+        "width": 170,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_05.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 1138,
+          "y": 1750,
+          "w": 221,
+          "h": 54
+        },
+        "width": 221,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_06.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 145,
+          "y": 1808,
+          "w": 621,
+          "h": 63
+        },
+        "width": 621,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_07.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 775,
+          "y": 1808,
+          "w": 584,
+          "h": 63
+        },
+        "width": 584,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_08.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 143,
+          "y": 1874,
+          "w": 608,
+          "h": 63
+        },
+        "width": 608,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_09.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 757,
+          "y": 1875,
+          "w": 346,
+          "h": 62
+        },
+        "width": 346,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_10.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 1153,
+          "y": 1883,
+          "w": 205,
+          "h": 45
+        },
+        "width": 205,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_11.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 144,
+          "y": 2008,
+          "w": 234,
+          "h": 63
+        },
+        "width": 234,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_12.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 388,
+          "y": 2008,
+          "w": 970,
+          "h": 63
+        },
+        "width": 970,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_13.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 144,
+          "y": 2074,
+          "w": 516,
+          "h": 63
+        },
+        "width": 516,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_14.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 1167,
+          "y": 2074,
+          "w": 192,
+          "h": 54
+        },
+        "width": 192,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_15.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 663,
+          "y": 2075,
+          "w": 500,
+          "h": 62
+        },
+        "width": 500,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_16.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 143,
+          "y": 2141,
+          "w": 252,
+          "h": 54
+        },
+        "width": 252,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_17.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 146,
+          "y": 2309,
+          "w": 733,
+          "h": 63
+        },
+        "width": 733,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_18.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 641,
+          "y": 2309,
+          "w": 718,
+          "h": 120
+        },
+        "width": 718,
+        "height": 120
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "diminuição da absorção de água.",
+      "images": []
+    },
+    "B": {
+      "text": "estabilização da umidade.",
+      "images": []
+    },
+    "C": {
+      "text": "elevação de temperatura.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q127\\C_01.webp",
+          "bbox": {
+            "page": 13,
+            "col": 0,
+            "x": 146,
+            "y": 2461,
+            "w": 62,
+            "h": 355
+          },
+          "width": 62,
+          "height": 355
+        }
+      ]
+    },
+    "D": {
+      "text": "liberação de oxigênio.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 127,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 27,
+        "y": 1651,
+        "w": 1357,
+        "h": 817
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2468,
+          "w": 1357,
+          "h": 73
+        },
+        "B": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2541,
+          "w": 1357,
+          "h": 73
+        },
+        "C": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2614,
+          "w": 1357,
+          "h": 73
+        },
+        "D": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2687,
+          "w": 1357,
+          "h": 73
+        },
+        "E": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 2760,
+          "w": 1357,
+          "h": 60
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 1651,
+          "w": 18,
+          "h": 1169
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1659,
+          "w": 593,
+          "h": 145
+        },
+        {
+          "role": "stem",
+          "x": 915,
+          "y": 1741,
+          "w": 172,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 741,
+          "y": 1750,
+          "w": 170,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1138,
+          "y": 1750,
+          "w": 221,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1808,
+          "w": 621,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 775,
+          "y": 1808,
+          "w": 584,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 1874,
+          "w": 608,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 757,
+          "y": 1875,
+          "w": 346,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 1153,
+          "y": 1883,
+          "w": 205,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2008,
+          "w": 234,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 388,
+          "y": 2008,
+          "w": 970,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2074,
+          "w": 516,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1167,
+          "y": 2074,
+          "w": 192,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 663,
+          "y": 2075,
+          "w": 500,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 2141,
+          "w": 252,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 146,
+          "y": 2309,
+          "w": 733,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 641,
+          "y": 2309,
+          "w": 718,
+          "h": 120
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 2461,
+          "w": 62,
+          "h": 355
+        }
+      ]
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1651,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

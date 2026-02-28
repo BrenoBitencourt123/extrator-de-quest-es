@@ -1,0 +1,174 @@
+{
+  "question_id": "enem2020_d2_q131",
+  "stem": {
+    "text": "A  Química Verde é um ramo da química que prega o desenvolvimento de processos eficientes, que transformem a maior\nparte do reagente em produto, de forma mais rápida e seletiva, que utilizem poucos reagentes, que produzam somente o\nproduto desejado, evitando a formação de coprodutos, e que utilizem solventes não agressivos ao meio ambiente. Assim,\nas indústrias contornariam problemas relacionados à poluição ambiental e ao desperdício de água e energia.\nO perfil de um processo que segue todos os princípios desse ramo da química pode ser representado por:\nA + B + C → D    (a reação ocorre a altas pressões).",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q131\\stem_01.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 145,
+          "y": 2755,
+          "w": 298,
+          "h": 59
+        },
+        "width": 298,
+        "height": 59
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A + B → C + D    (a reação é fortemente endotérmica).",
+      "images": []
+    },
+    "B": {
+      "text": "A + 3B → C    (a reação ocorre com uso de solvente orgânico).",
+      "images": []
+    },
+    "C": {
+      "text": "3A + 2B → 2C → 3D + 2E    (a reação ocorrre sob pressão atmosférica).",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q131\\C_01.webp",
+          "bbox": {
+            "page": 14,
+            "col": 0,
+            "x": 146,
+            "y": 3194,
+            "w": 644,
+            "h": 390
+          },
+          "width": 644,
+          "height": 390
+        }
+      ]
+    },
+    "D": {
+      "text": "1−\nA +\nB → C    (a reação ocorre com o uso de um catalisador contendo um metal não tóxico).",
+      "images": []
+    },
+    "E": {
+      "text": "2",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q131\\E_01.webp",
+          "bbox": {
+            "page": 14,
+            "col": 0,
+            "x": 1934,
+            "y": 3499,
+            "w": 132,
+            "h": 54
+          },
+          "width": 132,
+          "height": 54
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 131,
+    "page_span": [
+      14
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 14,
+        "col": 0,
+        "x": 27,
+        "y": 2747,
+        "w": 2039,
+        "h": 454
+      },
+      "options": {
+        "A": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3201,
+          "w": 2039,
+          "h": 68
+        },
+        "B": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3269,
+          "w": 2039,
+          "h": 68
+        },
+        "C": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3337,
+          "w": 2039,
+          "h": 69
+        },
+        "D": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3406,
+          "w": 2039,
+          "h": 95
+        },
+        "E": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 3501,
+          "w": 2039,
+          "h": 175
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2755,
+          "w": 298,
+          "h": 59
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 3194,
+          "w": 644,
+          "h": 390
+        },
+        {
+          "role": "E",
+          "x": 1934,
+          "y": 3499,
+          "w": 132,
+          "h": 54
+        }
+      ]
+    },
+    "source_pages": [
+      14
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2747,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

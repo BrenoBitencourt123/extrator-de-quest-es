@@ -1,0 +1,233 @@
+{
+  "question_id": "enem2020_d2_q094",
+  "stem": {
+    "text": "CHO\nCHO\nCHO\nCHO\nOH\nOH\nOH\nOH\ncatálogo dos óleos essenciais apresenta, para escolha da essência, estas estruturas químicas:\nCHO\nCHO\nOH\nOH\nCHO\nOH\nOH\nOH\nOH\nOH\nOH\nOH\nCHO\nCHO\n(1)\n(2)\n(1)\n(2)\n(1)\n(2)\nQual substância o empresário deverá utilizar?\n1\nOH\nOH\nCHO\nCHO",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q094\\stem_01.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 144,
+          "y": 2556,
+          "w": 1233,
+          "h": 229
+        },
+        "width": 1233,
+        "height": 229
+      },
+      {
+        "path": "assets\\enem2020_d2_q094\\stem_02.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 307,
+          "y": 2983,
+          "w": 517,
+          "h": 134
+        },
+        "width": 517,
+        "height": 134
+      },
+      {
+        "path": "assets\\enem2020_d2_q094\\stem_03.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 888,
+          "y": 2995,
+          "w": 488,
+          "h": 122
+        },
+        "width": 488,
+        "height": 122
+      },
+      {
+        "path": "assets\\enem2020_d2_q094\\stem_04.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 521,
+          "y": 3141,
+          "w": 83,
+          "h": 72
+        },
+        "width": 83,
+        "height": 72
+      },
+      {
+        "path": "assets\\enem2020_d2_q094\\stem_05.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 1082,
+          "y": 3141,
+          "w": 83,
+          "h": 72
+        },
+        "width": 83,
+        "height": 72
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "OH\nOH\nOH\nCHO\n2",
+      "images": []
+    },
+    "B": {
+      "text": "CHO\nHO\n3",
+      "images": []
+    },
+    "C": {
+      "text": "OH\nOH\n4",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q094\\C_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 146,
+            "y": 3308,
+            "w": 123,
+            "h": 297
+          },
+          "width": 123,
+          "height": 297
+        }
+      ]
+    },
+    "D": {
+      "text": "5",
+      "images": []
+    },
+    "E": {
+      "text": "(3)\n(4)\n(5)\n(3)\n(4)\n(5)\nUma pessoa percebe que a bateria de seu veículo fica descarregada após cinco dias sem uso. No início\ndesse período, a bateria funcionava normalmente e estava com o total de sua carga nominal, de 60 Ah. Pensando\nCHO\nCHO\nna possibilidade de haver uma corrente de fuga, que se estabelece mesmo com os dispositivos elétricos do\nAmperímetro\nCircuito do veículo\n12 A\nCHO\nC\nOH\nOH\nOH\nOH\nCHO\nCHO\nUm microempresário do ramo de cosméticos utiliza óleos essenciais e quer produzir um creme com fragrância\n(1)\n(2)\nde rosas. O principal componente do óleo de rosas tem cadeia poli-insaturada e hidroxila em carbono terminal. O\nOH\nCHO\nOH\nCHO\nCHO\nCHO\nOH\nOH\nOH\nOH\nOH\nOH\nOH\nOH\nOH\nCHO\nCHO\n(3)\n(4)\n(5)\n(3)\n(4)\n(5)\nCHO\nCHO",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 94,
+    "page_span": [
+      3
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 3,
+        "col": 0,
+        "x": 27,
+        "y": 2548,
+        "w": 1353,
+        "h": 767
+      },
+      "options": {
+        "A": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 3315,
+          "w": 1353,
+          "h": 59
+        },
+        "B": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 3374,
+          "w": 1353,
+          "h": 58
+        },
+        "C": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 3432,
+          "w": 1353,
+          "h": 58
+        },
+        "D": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 3490,
+          "w": 1353,
+          "h": 59
+        },
+        "E": {
+          "page": 3,
+          "col": 0,
+          "x": 27,
+          "y": 3549,
+          "w": 1353,
+          "h": 127
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2556,
+          "w": 1233,
+          "h": 229
+        },
+        {
+          "role": "stem",
+          "x": 307,
+          "y": 2983,
+          "w": 517,
+          "h": 134
+        },
+        {
+          "role": "stem",
+          "x": 888,
+          "y": 2995,
+          "w": 488,
+          "h": 122
+        },
+        {
+          "role": "stem",
+          "x": 521,
+          "y": 3141,
+          "w": 83,
+          "h": 72
+        },
+        {
+          "role": "stem",
+          "x": 1082,
+          "y": 3141,
+          "w": 83,
+          "h": 72
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 3308,
+          "w": 123,
+          "h": 297
+        }
+      ]
+    },
+    "source_pages": [
+      3
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2548,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

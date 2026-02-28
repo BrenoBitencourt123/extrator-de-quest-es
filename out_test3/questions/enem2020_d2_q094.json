@@ -1,0 +1,153 @@
+{
+  "question_id": "enem2020_d2_q094",
+  "stem": {
+    "text": "Questão 94\nCHO\nCHO\nCHO\nCHO\nOH\nOH\nOH\nOH\nCHO\nCHO\nOH\nOH\nCHO\nOH\nOH\nOH\nOH\nOH\nOH\nOH\nCHO\nCHO\nCHO\nCHO\n(1)\n(2)\n(1)\n(2)\n(1)\n(2)\nQual substância o empresário deverá utilizar?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q094\\stem_01.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 78,
+          "y": 1456,
+          "w": 786,
+          "h": 140
+        },
+        "width": 786,
+        "height": 140
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1\nOH\nOH\nCHO\nCHO\nA\nOH\nOH",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q094\\A_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 78,
+            "y": 1702,
+            "w": 786,
+            "h": 383
+          },
+          "width": 786,
+          "height": 383
+        }
+      ]
+    },
+    "B": {
+      "text": "OH\nCHO\n2\nB",
+      "images": []
+    },
+    "C": {
+      "text": "3\nC",
+      "images": []
+    },
+    "D": {
+      "text": "OH\nOH\n4\nD",
+      "images": []
+    },
+    "E": {
+      "text": "5\nE\n(3)\n(4)\n(5)\n(3)\n(4)\n(5)",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 94,
+    "page_span": [
+      3
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 3,
+        "col": 0,
+        "x": 15,
+        "y": 1456,
+        "w": 849,
+        "h": 418
+      },
+      "options": {
+        "A": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 1874,
+          "w": 849,
+          "h": 34
+        },
+        "B": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 1908,
+          "w": 849,
+          "h": 33
+        },
+        "C": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 1941,
+          "w": 849,
+          "h": 33
+        },
+        "D": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 1974,
+          "w": 849,
+          "h": 34
+        },
+        "E": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 2008,
+          "w": 849,
+          "h": 93
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 1456,
+          "w": 786,
+          "h": 140
+        },
+        {
+          "role": "A",
+          "x": 78,
+          "y": 1702,
+          "w": 786,
+          "h": 383
+        }
+      ]
+    },
+    "source_pages": [
+      3
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1456,
+      "w": 273,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

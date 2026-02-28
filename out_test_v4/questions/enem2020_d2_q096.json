@@ -1,0 +1,534 @@
+{
+  "question_id": "enem2020_d2_q096",
+  "stem": {
+    "text": "A sacarase (ou invertase) é uma enzima que atua no\nintestino humano hidrolisando o dissacarídeo sacarose\nnos monossacarídeos glicose e frutose. Em um estudo\nH\nO\n),\ncinético da reação de hidrólise da sacarose (C\n12\n22\n11\nforam dissolvidos 171 g de sacarose em 500 mL de\nágua. Observou-se que, a cada 100 minutos de reação,\na concentração de sacarose foi reduzida à metade,\nqualquer que fosse o momento escolhido como tempo\ninicial. As massas molares dos elementos H, C e O são\n, respectivamente.\niguais a 1, 12 e 16 g mol\n−1\nQual é a concentração de sacarose depois de 400 minutos\ndo início da reação de hidrólise?\n2,50 × 10\nmol L\n−3\n−1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_01.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 145,
+          "y": 1535,
+          "w": 411,
+          "h": 186
+        },
+        "width": 411,
+        "height": 186
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_02.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 627,
+          "y": 1667,
+          "w": 732,
+          "h": 171
+        },
+        "width": 732,
+        "height": 171
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_03.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 145,
+          "y": 1734,
+          "w": 92,
+          "h": 45
+        },
+        "width": 92,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_04.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 1095,
+          "y": 1734,
+          "w": 264,
+          "h": 162
+        },
+        "width": 264,
+        "height": 162
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_05.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 144,
+          "y": 1784,
+          "w": 480,
+          "h": 112
+        },
+        "width": 480,
+        "height": 112
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_06.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 820,
+          "y": 1784,
+          "w": 279,
+          "h": 54
+        },
+        "width": 279,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_07.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 143,
+          "y": 1841,
+          "w": 137,
+          "h": 55
+        },
+        "width": 137,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_08.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 552,
+          "y": 1842,
+          "w": 85,
+          "h": 53
+        },
+        "width": 85,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_09.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 654,
+          "y": 1842,
+          "w": 430,
+          "h": 63
+        },
+        "width": 430,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_10.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 144,
+          "y": 1899,
+          "w": 422,
+          "h": 64
+        },
+        "width": 422,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_11.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 567,
+          "y": 1900,
+          "w": 789,
+          "h": 119
+        },
+        "width": 789,
+        "height": 119
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_12.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 201,
+          "y": 1959,
+          "w": 384,
+          "h": 63
+        },
+        "width": 384,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_13.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 904,
+          "y": 1959,
+          "w": 253,
+          "h": 54
+        },
+        "width": 253,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_14.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 449,
+          "y": 1968,
+          "w": 358,
+          "h": 103
+        },
+        "width": 358,
+        "height": 103
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_15.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 144,
+          "y": 2017,
+          "w": 217,
+          "h": 112
+        },
+        "width": 217,
+        "height": 112
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_16.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 634,
+          "y": 2017,
+          "w": 434,
+          "h": 54
+        },
+        "width": 434,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_17.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 1210,
+          "y": 2018,
+          "w": 149,
+          "h": 111
+        },
+        "width": 149,
+        "height": 111
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_18.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 350,
+          "y": 2026,
+          "w": 95,
+          "h": 54
+        },
+        "width": 95,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q096\\stem_19.webp",
+        "bbox": {
+          "page": 4,
+          "col": 0,
+          "x": 1074,
+          "y": 2026,
+          "w": 191,
+          "h": 103
+        },
+        "width": 191,
+        "height": 103
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "6,25 × 10\nmol L\n−2\n−1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q096\\A_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 0,
+            "x": 144,
+            "y": 2075,
+            "w": 1215,
+            "h": 607
+          },
+          "width": 1215,
+          "height": 607
+        }
+      ]
+    },
+    "B": {
+      "text": "1,25 × 10\nmol L\n−1\n−1",
+      "images": []
+    },
+    "C": {
+      "text": "2,50 × 10\nmol L\n−1\n−1",
+      "images": []
+    },
+    "D": {
+      "text": "4,27 × 10\nmol L\n−1\n−1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q096\\D_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 0,
+            "x": 1366,
+            "y": 1527,
+            "w": 18,
+            "h": 2074
+          },
+          "width": 18,
+          "height": 2074
+        }
+      ]
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 96,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 0,
+        "x": 27,
+        "y": 1527,
+        "w": 1357,
+        "h": 830
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2357,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2424,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2491,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2557,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 2624,
+          "w": 1357,
+          "h": 1052
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1535,
+          "w": 411,
+          "h": 186
+        },
+        {
+          "role": "stem",
+          "x": 627,
+          "y": 1667,
+          "w": 732,
+          "h": 171
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1734,
+          "w": 92,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1095,
+          "y": 1734,
+          "w": 264,
+          "h": 162
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1784,
+          "w": 480,
+          "h": 112
+        },
+        {
+          "role": "stem",
+          "x": 820,
+          "y": 1784,
+          "w": 279,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 1841,
+          "w": 137,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 552,
+          "y": 1842,
+          "w": 85,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 654,
+          "y": 1842,
+          "w": 430,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1899,
+          "w": 422,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 567,
+          "y": 1900,
+          "w": 789,
+          "h": 119
+        },
+        {
+          "role": "stem",
+          "x": 201,
+          "y": 1959,
+          "w": 384,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 904,
+          "y": 1959,
+          "w": 253,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 449,
+          "y": 1968,
+          "w": 358,
+          "h": 103
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2017,
+          "w": 217,
+          "h": 112
+        },
+        {
+          "role": "stem",
+          "x": 634,
+          "y": 2017,
+          "w": 434,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1210,
+          "y": 2018,
+          "w": 149,
+          "h": 111
+        },
+        {
+          "role": "stem",
+          "x": 350,
+          "y": 2026,
+          "w": 95,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1074,
+          "y": 2026,
+          "w": 191,
+          "h": 103
+        },
+        {
+          "role": "A",
+          "x": 144,
+          "y": 2075,
+          "w": 1215,
+          "h": 607
+        },
+        {
+          "role": "D",
+          "x": 1366,
+          "y": 1527,
+          "w": 18,
+          "h": 2074
+        }
+      ]
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1527,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

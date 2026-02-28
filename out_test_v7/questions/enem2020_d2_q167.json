@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q167",
+  "stem": {
+    "text": "O quadro representa os gastos mensais, em real,\nde uma família com internet, mensalidade escolar e\nmesada do fi lho.\nInternet\nMensalidade escolar\nMesada do fi lho\n120\n700\n400\nNo início do ano, a internet e a mensalidade escolar\ntiveram acréscimos, respectivamente, de 20% e 10%.\nNecessitando manter o valor da despesa mensal total\ncom os itens citados, a família reduzirá a mesada do fi lho.\nQual será a porcentagem da redução da mesada?\n15,0",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "23,5",
+      "images": []
+    },
+    "B": {
+      "text": "30,0",
+      "images": []
+    },
+    "C": {
+      "text": "70,0",
+      "images": []
+    },
+    "D": {
+      "text": "76,5",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 167,
+    "page_span": [
+      25
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 25,
+        "col": 1,
+        "x": 1384,
+        "y": 2556,
+        "w": 1345,
+        "h": 737
+      },
+      "options": {
+        "A": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3293,
+          "w": 1345,
+          "h": 63
+        },
+        "B": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3356,
+          "w": 1345,
+          "h": 63
+        },
+        "C": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3419,
+          "w": 1345,
+          "h": 64
+        },
+        "D": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3483,
+          "w": 1345,
+          "h": 63
+        },
+        "E": {
+          "page": 25,
+          "col": 1,
+          "x": 1384,
+          "y": 3546,
+          "w": 1345,
+          "h": 130
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      25
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 2556,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

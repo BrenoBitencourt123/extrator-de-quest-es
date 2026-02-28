@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q157",
+  "stem": {
+    "text": "Questão 157\na revelar será definida por sorteio.\npessoas do casal?\n1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q157\\stem_01.webp",
+        "bbox": {
+          "page": 23,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 404,
+          "h": 865
+        },
+        "width": 404,
+        "height": 865
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "5\n1",
+      "images": []
+    },
+    "B": {
+      "text": "45\n1",
+      "images": []
+    },
+    "C": {
+      "text": "50\n1",
+      "images": []
+    },
+    "D": {
+      "text": "90\n1",
+      "images": []
+    },
+    "E": {
+      "text": "100",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 157,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 467,
+        "h": 487
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 690,
+          "w": 467,
+          "h": 75
+        },
+        "B": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 765,
+          "w": 467,
+          "h": 75
+        },
+        "C": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 840,
+          "w": 467,
+          "h": 75
+        },
+        "D": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 915,
+          "w": 467,
+          "h": 83
+        },
+        "E": {
+          "page": 23,
+          "col": 0,
+          "x": 15,
+          "y": 998,
+          "w": 467,
+          "h": 78
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 404,
+          "h": 865
+        }
+      ]
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

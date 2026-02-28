@@ -1,0 +1,764 @@
+{
+  "question_id": "enem2020_d2_q135",
+  "stem": {
+    "text": "Os diferentes tipos de café que consumimos nem\nsempre vêm da mesma espécie de planta. As duas\nespécies de café mais utilizadas são\nCoffea canephora\ne\n. A primeira é diploide (2n = 22) e a\nCoffea arabica\nsegunda é tetraploide (2n = 44). Acredita-se que a\nespécie tetraploide surgiu de um cruzamento natural\nentre\n.\ne\n.\n, ambas diploides,\nC\ncanephora\nC\neugenioides\nhá milhões de anos. De fato, as análises genéticas atuais\nnos cromossomos de\n.\ndetectam os alelos de\nC\narabica\nambas as origens.\nA alteração cromossômica que poderia explicar o\nsurgimento do café da espécie\n.\né:\nC\narabica\nDuplicação em uma das plantas parentais antes do",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1399,
+          "y": 2005,
+          "w": 390,
+          "h": 124
+        },
+        "width": 390,
+        "height": 124
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_02.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1998,
+          "y": 2074,
+          "w": 106,
+          "h": 55
+        },
+        "width": 106,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_03.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1797,
+          "y": 2075,
+          "w": 193,
+          "h": 63
+        },
+        "width": 193,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_04.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2111,
+          "y": 2075,
+          "w": 501,
+          "h": 63
+        },
+        "width": 501,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_05.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1584,
+          "y": 2141,
+          "w": 187,
+          "h": 54
+        },
+        "width": 187,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_06.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1969,
+          "y": 2141,
+          "w": 644,
+          "h": 63
+        },
+        "width": 644,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_07.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1398,
+          "y": 2150,
+          "w": 174,
+          "h": 54
+        },
+        "width": 174,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_08.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1676,
+          "y": 2150,
+          "w": 279,
+          "h": 112
+        },
+        "width": 279,
+        "height": 112
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_09.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2218,
+          "y": 2207,
+          "w": 152,
+          "h": 55
+        },
+        "width": 152,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_10.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1398,
+          "y": 2208,
+          "w": 275,
+          "h": 63
+        },
+        "width": 275,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_11.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1786,
+          "y": 2208,
+          "w": 426,
+          "h": 54
+        },
+        "width": 426,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_12.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2374,
+          "y": 2208,
+          "w": 239,
+          "h": 63
+        },
+        "width": 239,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_13.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1451,
+          "y": 2273,
+          "w": 152,
+          "h": 55
+        },
+        "width": 152,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_14.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2286,
+          "y": 2273,
+          "w": 81,
+          "h": 64
+        },
+        "width": 81,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_15.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2428,
+          "y": 2273,
+          "w": 85,
+          "h": 64
+        },
+        "width": 85,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_16.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1398,
+          "y": 2274,
+          "w": 1213,
+          "h": 263
+        },
+        "width": 1213,
+        "height": 263
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_17.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1807,
+          "y": 2606,
+          "w": 522,
+          "h": 55
+        },
+        "width": 522,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_18.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2401,
+          "y": 2607,
+          "w": 212,
+          "h": 54
+        },
+        "width": 212,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_19.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1399,
+          "y": 2616,
+          "w": 91,
+          "h": 45
+        },
+        "width": 91,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_20.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2332,
+          "y": 2616,
+          "w": 67,
+          "h": 45
+        },
+        "width": 67,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_21.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 1396,
+          "y": 2754,
+          "w": 628,
+          "h": 63
+        },
+        "width": 628,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q135\\stem_22.webp",
+        "bbox": {
+          "page": 15,
+          "col": 1,
+          "x": 2048,
+          "y": 2754,
+          "w": 500,
+          "h": 63
+        },
+        "width": 500,
+        "height": 63
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "cruzamento.\nInversão durante a meiose gamética em ambas as",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q135\\A_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1400,
+            "y": 2900,
+            "w": 331,
+            "h": 68
+          },
+          "width": 331,
+          "height": 68
+        },
+        {
+          "path": "assets\\enem2020_d2_q135\\A_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1929,
+            "y": 2905,
+            "w": 478,
+            "h": 63
+          },
+          "width": 478,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q135\\A_03.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 2409,
+            "y": 2905,
+            "w": 204,
+            "h": 54
+          },
+          "width": 204,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q135\\A_04.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1400,
+            "y": 2914,
+            "w": 892,
+            "h": 195
+          },
+          "width": 892,
+          "height": 195
+        }
+      ]
+    },
+    "B": {
+      "text": "plantas parentais.\nSeparação desigual na meiose gamética de uma das",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q135\\B_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 2298,
+            "y": 3046,
+            "w": 315,
+            "h": 54
+          },
+          "width": 315,
+          "height": 54
+        }
+      ]
+    },
+    "C": {
+      "text": "plantas parentais.\nFalha na separação durante a meiose gamética em",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q135\\C_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1400,
+            "y": 3182,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "D": {
+      "text": "ambas as plantas parentais.\nDeleções durante as primeiras mitoses zigóticas na",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q135\\D_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1400,
+            "y": 3323,
+            "w": 215,
+            "h": 63
+          },
+          "width": 215,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q135\\D_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1618,
+            "y": 3328,
+            "w": 994,
+            "h": 63
+          },
+          "width": 994,
+          "height": 63
+        }
+      ]
+    },
+    "E": {
+      "text": "planta descendente\n.\n.\nC\narabica\nMATEMÁTICA E SUAS TECNOLOGIAS\nQuestões de 136 a 180",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q135\\E_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1400,
+            "y": 3464,
+            "w": 474,
+            "h": 68
+          },
+          "width": 474,
+          "height": 68
+        },
+        {
+          "path": "assets\\enem2020_d2_q135\\E_02.webp",
+          "bbox": {
+            "page": 15,
+            "col": 1,
+            "x": 1876,
+            "y": 3469,
+            "w": 736,
+            "h": 63
+          },
+          "width": 736,
+          "height": 63
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 135,
+    "page_span": [
+      15,
+      16
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 1,
+        "x": 1384,
+        "y": 1997,
+        "w": 1345,
+        "h": 910
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 2907,
+          "w": 1345,
+          "h": 141
+        },
+        "B": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3048,
+          "w": 1345,
+          "h": 141
+        },
+        "C": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3189,
+          "w": 1345,
+          "h": 141
+        },
+        "D": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3330,
+          "w": 1345,
+          "h": 141
+        },
+        "E": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3471,
+          "w": 1345,
+          "h": 205
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 2005,
+          "w": 390,
+          "h": 124
+        },
+        {
+          "role": "stem",
+          "x": 1998,
+          "y": 2074,
+          "w": 106,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1797,
+          "y": 2075,
+          "w": 193,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2111,
+          "y": 2075,
+          "w": 501,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1584,
+          "y": 2141,
+          "w": 187,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1969,
+          "y": 2141,
+          "w": 644,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2150,
+          "w": 174,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1676,
+          "y": 2150,
+          "w": 279,
+          "h": 112
+        },
+        {
+          "role": "stem",
+          "x": 2218,
+          "y": 2207,
+          "w": 152,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2208,
+          "w": 275,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1786,
+          "y": 2208,
+          "w": 426,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2374,
+          "y": 2208,
+          "w": 239,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1451,
+          "y": 2273,
+          "w": 152,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 2286,
+          "y": 2273,
+          "w": 81,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 2428,
+          "y": 2273,
+          "w": 85,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 2274,
+          "w": 1213,
+          "h": 263
+        },
+        {
+          "role": "stem",
+          "x": 1807,
+          "y": 2606,
+          "w": 522,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 2401,
+          "y": 2607,
+          "w": 212,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 2616,
+          "w": 91,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2332,
+          "y": 2616,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 2754,
+          "w": 628,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2048,
+          "y": 2754,
+          "w": 500,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 2900,
+          "w": 331,
+          "h": 68
+        },
+        {
+          "role": "A",
+          "x": 1929,
+          "y": 2905,
+          "w": 478,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 2409,
+          "y": 2905,
+          "w": 204,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 2914,
+          "w": 892,
+          "h": 195
+        },
+        {
+          "role": "B",
+          "x": 2298,
+          "y": 3046,
+          "w": 315,
+          "h": 54
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 3182,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 1400,
+          "y": 3323,
+          "w": 215,
+          "h": 63
+        },
+        {
+          "role": "D",
+          "x": 1618,
+          "y": 3328,
+          "w": 994,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 1400,
+          "y": 3464,
+          "w": 474,
+          "h": 68
+        },
+        {
+          "role": "E",
+          "x": 1876,
+          "y": 3469,
+          "w": 736,
+          "h": 63
+        }
+      ]
+    },
+    "source_pages": [
+      15,
+      16
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1997,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

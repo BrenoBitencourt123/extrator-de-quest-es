@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q170",
+  "stem": {
+    "text": "Questão 170\nAntônio, Joaquim e José são sócios de uma\nempresa cujo capital é dividido, entre os três, em\npartes proporcionais a: 4, 6 e 6, respectivamente. Com\na intenção de igualar a participação dos três sócios no\ncapital da empresa, Antônio pretende adquirir uma fração\ndo capital de cada um dos outros dois sócios.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "fração do capital de cada sócio que Antônio deverá\nadquirir é\n1\nA\n2\n1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q170\\A_01.webp",
+          "bbox": {
+            "page": 26,
+            "col": 1,
+            "x": 483,
+            "y": 204,
+            "w": 1015,
+            "h": 744
+          },
+          "width": 1015,
+          "height": 744
+        }
+      ]
+    },
+    "B": {
+      "text": "3\n1",
+      "images": []
+    },
+    "C": {
+      "text": "9\n8 cm\n2",
+      "images": []
+    },
+    "D": {
+      "text": "3\n3 cm\n4",
+      "images": []
+    },
+    "E": {
+      "text": "3",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 170,
+    "page_span": [
+      26
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 26,
+        "col": 1,
+        "x": 483,
+        "y": 203,
+        "w": 1077,
+        "h": 231
+      },
+      "options": {
+        "A": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 434,
+          "w": 1077,
+          "h": 194
+        },
+        "B": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 628,
+          "w": 1077,
+          "h": 85
+        },
+        "C": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 713,
+          "w": 1077,
+          "h": 85
+        },
+        "D": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 798,
+          "w": 1077,
+          "h": 84
+        },
+        "E": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 882,
+          "w": 1077,
+          "h": 66
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 483,
+          "y": 204,
+          "w": 1015,
+          "h": 744
+        }
+      ]
+    },
+    "source_pages": [
+      26
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

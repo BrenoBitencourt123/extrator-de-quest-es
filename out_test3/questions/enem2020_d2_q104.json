@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q104",
+  "stem": {
+    "text": "Questão 104\nPara flutuar, essas aves precisam",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "recuperar o tônus muscular.\nA",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q104\\A_01.webp",
+          "bbox": {
+            "page": 6,
+            "col": 0,
+            "x": 77,
+            "y": 1583,
+            "w": 429,
+            "h": 518
+          },
+          "width": 429,
+          "height": 518
+        }
+      ]
+    },
+    "B": {
+      "text": "restaurar a massa corporal.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "substituir as penas danificadas.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 104,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 15,
+        "y": 1581,
+        "w": 491,
+        "h": 250
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1831,
+          "w": 491,
+          "h": 43
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1874,
+          "w": 491,
+          "h": 44
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1918,
+          "w": 491,
+          "h": 44
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 1962,
+          "w": 491,
+          "h": 43
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 2005,
+          "w": 491,
+          "h": 96
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 77,
+          "y": 1583,
+          "w": 429,
+          "h": 518
+        }
+      ]
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1581,
+      "w": 289,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

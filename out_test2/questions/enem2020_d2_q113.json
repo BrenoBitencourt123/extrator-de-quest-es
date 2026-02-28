@@ -1,0 +1,181 @@
+{
+  "question_id": "enem2020_d2_q113",
+  "stem": {
+    "text": "Questão 113\nqueda até o chão.\nV\n0\nMesa",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q113\\stem_01.webp",
+        "bbox": {
+          "page": 9,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 405,
+          "h": 466
+        },
+        "width": 405,
+        "height": 466
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q113\\A_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 0,
+            "x": 226,
+            "y": 838,
+            "w": 257,
+            "h": 239
+          },
+          "width": 257,
+          "height": 239
+        }
+      ]
+    },
+    "B": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": []
+    },
+    "C": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q113\\C_01.webp",
+          "bbox": {
+            "page": 9,
+            "col": 0,
+            "x": 226,
+            "y": 1127,
+            "w": 257,
+            "h": 481
+          },
+          "width": 257,
+          "height": 481
+        }
+      ]
+    },
+    "D": {
+      "text": "Solo\nV\n0\nMesa",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 113,
+    "page_span": [
+      9
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 9,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 468,
+        "h": 523
+      },
+      "options": {
+        "A": {
+          "page": 9,
+          "col": 0,
+          "x": 15,
+          "y": 726,
+          "w": 468,
+          "h": 291
+        },
+        "B": {
+          "page": 9,
+          "col": 0,
+          "x": 15,
+          "y": 1017,
+          "w": 468,
+          "h": 292
+        },
+        "C": {
+          "page": 9,
+          "col": 0,
+          "x": 15,
+          "y": 1309,
+          "w": 468,
+          "h": 291
+        },
+        "D": {
+          "page": 9,
+          "col": 0,
+          "x": 15,
+          "y": 1600,
+          "w": 468,
+          "h": 291
+        },
+        "E": {
+          "page": 9,
+          "col": 0,
+          "x": 15,
+          "y": 1891,
+          "w": 468,
+          "h": -1688
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 405,
+          "h": 466
+        },
+        {
+          "role": "A",
+          "x": 226,
+          "y": 838,
+          "w": 257,
+          "h": 239
+        },
+        {
+          "role": "C",
+          "x": 226,
+          "y": 1127,
+          "w": 257,
+          "h": 481
+        }
+      ]
+    },
+    "source_pages": [
+      9
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 226,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

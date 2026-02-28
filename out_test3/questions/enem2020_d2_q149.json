@@ -1,0 +1,139 @@
+{
+  "question_id": "enem2020_d2_q149",
+  "stem": {
+    "text": "Questão 149\nrelaciona a frequência (\nf\ndado texto com o seu ranking (\nr",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": ".\nf\n=\nB\nr\npalavra mais frequente,\nr\nfrequente e assim sucessivamente.\ne\nA\npositivas.\nCom base nos valores de\n= log (\nX\nr",
+      "images": []
+    },
+    "B": {
+      "text": "possível estimar valores para\ne\n.\nA\nB\na relação entre\ne\né\nY\nX\nl\no\ng\nA\nY\nB\nX\n=\n−\nA\nl\no\ng\nA\nY\n=\nB\nl\no\ng\nX\nB\n+\nl\no\ng\nA",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q149\\B_01.webp",
+          "bbox": {
+            "page": 20,
+            "col": 0,
+            "x": 77,
+            "y": 1048,
+            "w": 481,
+            "h": 999
+          },
+          "width": 481,
+          "height": 999
+        }
+      ]
+    },
+    "C": {
+      "text": "Y\nX\n=\n−\nC\nB\nl\no\ng\nA",
+      "images": []
+    },
+    "D": {
+      "text": "Y\n=\nD\nB\nX\nl\no\ng\nA",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 149,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 0,
+        "x": 15,
+        "y": 1046,
+        "w": 543,
+        "h": 140
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 1186,
+          "w": 543,
+          "h": 294
+        },
+        "B": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 1480,
+          "w": 543,
+          "h": 308
+        },
+        "C": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 1788,
+          "w": 543,
+          "h": 89
+        },
+        "D": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 1877,
+          "w": 543,
+          "h": 97
+        },
+        "E": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 1974,
+          "w": 543,
+          "h": -1771
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 77,
+          "y": 1048,
+          "w": 481,
+          "h": 999
+        }
+      ]
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1046,
+      "w": 227,
+      "h": 39
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

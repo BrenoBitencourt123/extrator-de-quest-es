@@ -1,0 +1,339 @@
+{
+  "question_id": "enem2020_d2_q134",
+  "stem": {
+    "text": "Questão 134\nAs moedas despertam o interesse de colecionadores,\nnumismatas e investidores há bastante tempo. Uma\nmoeda de 100% cobre, circulante no período do Brasil\nColônia, pode ser bastante valiosa. O elevado valor gera\na necessidade de realização de testes que validem a\nprocedência da moeda, bem como a veracidade de sua\ncomposição. Sabendo que a densidade do cobre metálico\né próxima de 9 g cm\n³, um investidor negocia a aquisição\n−\nde um lote de quatro moedas A, B, C e D fabricadas\nsupostamente de 100% cobre e massas 26 g, 27 g, 10 g\ne 36 g, respectivamente. Com o objetivo de testar a\ndensidade das moedas, foi realizado um procedimento\nem que elas foram sequencialmente inseridas em uma\nproveta contendo 5 mL de água, conforme esquematizado.\n16\nVolume de água (mL)\n14\n12\n10\n8\nD\n6\nC\nC\nB\nB\n4\nB\n2\nA\nA\nA\nA\nProveta Proveta Proveta Proveta Proveta\nCom base nos dados obtidos, o investidor adquiriu as moedas\nA e B.\nA\nA e C.\nB\nB e C.\nC\nB e D.\nD\nC e D.\nE",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1366,
+          "y": 2996,
+          "w": 18,
+          "h": 605
+        },
+        "width": 18,
+        "height": 605
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_02.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 3003,
+          "w": 305,
+          "h": 59
+        },
+        "width": 305,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_03.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 3139,
+          "w": 271,
+          "h": 54
+        },
+        "width": 271,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_04.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 489,
+          "y": 3139,
+          "w": 563,
+          "h": 54
+        },
+        "width": 563,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_05.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1066,
+          "y": 3139,
+          "w": 292,
+          "h": 63
+        },
+        "width": 292,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_06.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 385,
+          "y": 3204,
+          "w": 133,
+          "h": 56
+        },
+        "width": 133,
+        "height": 56
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_07.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 3205,
+          "w": 233,
+          "h": 54
+        },
+        "width": 233,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_08.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 523,
+          "y": 3205,
+          "w": 371,
+          "h": 60
+        },
+        "width": 371,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_09.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 899,
+          "y": 3205,
+          "w": 458,
+          "h": 63
+        },
+        "width": 458,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_10.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 3271,
+          "w": 724,
+          "h": 130
+        },
+        "width": 724,
+        "height": 130
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_11.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1129,
+          "y": 3338,
+          "w": 179,
+          "h": 54
+        },
+        "width": 179,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_12.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 876,
+          "y": 3339,
+          "w": 246,
+          "h": 62
+        },
+        "width": 246,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_13.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 3405,
+          "w": 625,
+          "h": 63
+        },
+        "width": 625,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q134\\stem_14.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 773,
+          "y": 3405,
+          "w": 585,
+          "h": 54
+        },
+        "width": 585,
+        "height": 54
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 134,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 2996,
+        "w": 1357,
+        "h": 680
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 2996,
+          "w": 18,
+          "h": 605
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 3003,
+          "w": 305,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 3139,
+          "w": 271,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 489,
+          "y": 3139,
+          "w": 563,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1066,
+          "y": 3139,
+          "w": 292,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 385,
+          "y": 3204,
+          "w": 133,
+          "h": 56
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 3205,
+          "w": 233,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 523,
+          "y": 3205,
+          "w": 371,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 899,
+          "y": 3205,
+          "w": 458,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 3271,
+          "w": 724,
+          "h": 130
+        },
+        {
+          "role": "stem",
+          "x": 1129,
+          "y": 3338,
+          "w": 179,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 876,
+          "y": 3339,
+          "w": 246,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 3405,
+          "w": 625,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 773,
+          "y": 3405,
+          "w": 585,
+          "h": 54
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2996,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [
+      "visual_markers_abc_not_ordered"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 21 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "visual_markers_abc_not_ordered",
+      "orphan_image: 21 imagem(ns) não atribuída(s)",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

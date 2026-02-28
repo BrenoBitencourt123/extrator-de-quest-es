@@ -1,0 +1,138 @@
+﻿import type { SnapshotTask } from '@/lib/types/snapshots';
+
+const n = (x: number, y: number, width: number, height: number) => ({ x, y, width, height });
+
+export const snapshotTasksMock: SnapshotTask[] = [
+  {
+    id: 'task-093-figure',
+    pdfId: 'enem-2020-dia2',
+    page: 3,
+    questionNumber: 93,
+    kind: 'figure',
+    status: 'pending',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.08, 0.26, 0.84, 0.6), score: 0.91 },
+      { id: 's2', bboxNormalized: n(0.11, 0.3, 0.78, 0.53), score: 0.77 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-099-figure',
+    pdfId: 'enem-2020-dia2',
+    page: 5,
+    questionNumber: 99,
+    kind: 'figure',
+    status: 'pending',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.18, 0.2, 0.53, 0.24), score: 0.82 },
+      { id: 's2', bboxNormalized: n(0.14, 0.16, 0.65, 0.31), score: 0.66 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-113-options',
+    pdfId: 'enem-2020-dia2',
+    page: 9,
+    questionNumber: 113,
+    kind: 'options',
+    status: 'needs_review',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.08, 0.48, 0.83, 0.42), score: 0.73 },
+      { id: 's2', bboxNormalized: n(0.1, 0.5, 0.78, 0.38), score: 0.58 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-136-figure',
+    pdfId: 'enem-2020-dia2',
+    page: 16,
+    questionNumber: 136,
+    kind: 'figure',
+    status: 'done',
+    suggestions: [{ id: 's1', bboxNormalized: n(0.09, 0.42, 0.81, 0.38), score: 0.85 }],
+    selectedSuggestionId: 's1',
+    final: {
+      bboxNormalized: n(0.09, 0.42, 0.81, 0.38),
+      url: 'https://example.supabase.co/storage/v1/object/public/question-images/enem-2020-dia2/q136.png',
+      storagePath: 'enem-2020-dia2/q136.png',
+    },
+  },
+  {
+    id: 'task-160-table',
+    pdfId: 'enem-2020-dia2',
+    page: 23,
+    questionNumber: 160,
+    kind: 'table',
+    status: 'pending',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.06, 0.13, 0.88, 0.68), score: 0.71 },
+      { id: 's2', bboxNormalized: n(0.12, 0.2, 0.76, 0.56), score: 0.65 },
+      { id: 's3', bboxNormalized: n(0.15, 0.23, 0.7, 0.51), score: 0.49 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-166-options',
+    pdfId: 'enem-2020-dia2',
+    page: 25,
+    questionNumber: 166,
+    kind: 'options',
+    status: 'error',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.07, 0.34, 0.86, 0.5), score: 0.54 },
+      { id: 's2', bboxNormalized: n(0.1, 0.4, 0.8, 0.43), score: 0.46 },
+    ],
+    selectedSuggestionId: 's1',
+    notes: 'Falha no upload anterior (timeout).',
+  },
+  {
+    id: 'task-175-options',
+    pdfId: 'enem-2020-dia2',
+    page: 29,
+    questionNumber: 175,
+    kind: 'options',
+    status: 'pending',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.05, 0.2, 0.9, 0.76), score: 0.8 },
+      { id: 's2', bboxNormalized: n(0.08, 0.24, 0.84, 0.68), score: 0.61 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-176-figure',
+    pdfId: 'enem-2020-dia2',
+    page: 30,
+    questionNumber: 176,
+    kind: 'figure',
+    status: 'pending',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.1, 0.28, 0.8, 0.54), score: 0.67 },
+      { id: 's2', bboxNormalized: n(0.13, 0.32, 0.74, 0.48), score: 0.52 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-177-figure',
+    pdfId: 'enem-2020-dia2',
+    page: 31,
+    questionNumber: 177,
+    kind: 'figure',
+    status: 'needs_review',
+    suggestions: [
+      { id: 's1', bboxNormalized: n(0.09, 0.22, 0.82, 0.62), score: 0.63 },
+      { id: 's2', bboxNormalized: n(0.18, 0.31, 0.64, 0.42), score: 0.38 },
+    ],
+    selectedSuggestionId: 's1',
+  },
+  {
+    id: 'task-180-table',
+    pdfId: 'enem-2020-dia2',
+    page: 32,
+    questionNumber: 180,
+    kind: 'table',
+    status: 'pending',
+    suggestions: [{ id: 's1', bboxNormalized: n(0.07, 0.16, 0.87, 0.74), score: 0.69 }],
+    selectedSuggestionId: 's1',
+  },
+];
+

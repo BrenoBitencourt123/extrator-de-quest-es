@@ -1,0 +1,353 @@
+{
+  "question_id": "enem2020_d2_q159",
+  "stem": {
+    "text": "Questão 159\nUma pessoa precisa comprar 15 sacos de cimento\npara uma reforma em sua casa. Faz pesquisa de preço em\ncinco depósitos que vendem o cimento de sua preferência\ne cobram frete para entrega do material, conforme a\ndistância do depósito à sua casa. As informações sobre\npreço do cimento, valor do frete e distância do depósito\naté a casa dessa pessoa estão apresentadas no quadro.\nValor do\nDistância entre\nValor do saco\nfrete para cada\na casa e o\nde cimento\nDepósito\nquilômetro\ndepósito\n(R$)\n(R$)\n(km)\nA\n23,00\n1,00\n10\nB\n21,50\n3,00\n12\nC\n22,00\n1,50\n14\nD\n21,00\n3,50\n18\nE\n24,00\n2,50\n2\nA pessoa escolherá um desses depósitos para\nrealizar sua compra, considerando os preços do cimento\ne do frete oferecidos em cada opção.\nSe a pessoa decidir pela opção mais econômica, o depósito\nescolhido para a realização dessa compra será o",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_01.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1399,
+          "y": 363,
+          "w": 304,
+          "h": 127
+        },
+        "width": 304,
+        "height": 127
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_02.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1775,
+          "y": 436,
+          "w": 167,
+          "h": 63
+        },
+        "width": 167,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_03.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 2144,
+          "y": 436,
+          "w": 66,
+          "h": 54
+        },
+        "width": 66,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_04.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 2358,
+          "y": 436,
+          "w": 255,
+          "h": 54
+        },
+        "width": 255,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_05.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1602,
+          "y": 445,
+          "w": 167,
+          "h": 54
+        },
+        "width": 167,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_06.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 2214,
+          "y": 445,
+          "w": 140,
+          "h": 45
+        },
+        "width": 140,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_07.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1633,
+          "y": 606,
+          "w": 112,
+          "h": 55
+        },
+        "width": 112,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_08.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 2347,
+          "y": 606,
+          "w": 214,
+          "h": 55
+        },
+        "width": 214,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_09.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1450,
+          "y": 607,
+          "w": 173,
+          "h": 54
+        },
+        "width": 173,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_10.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1398,
+          "y": 607,
+          "w": 1215,
+          "h": 176
+        },
+        "width": 1215,
+        "height": 176
+      },
+      {
+        "path": "assets\\enem2020_d2_q159\\stem_11.webp",
+        "bbox": {
+          "page": 23,
+          "col": 1,
+          "x": 1396,
+          "y": 858,
+          "w": 1219,
+          "h": 689
+        },
+        "width": 1219,
+        "height": 689
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q159\\C_01.webp",
+          "bbox": {
+            "page": 23,
+            "col": 1,
+            "x": 1400,
+            "y": 1797,
+            "w": 159,
+            "h": 316
+          },
+          "width": 159,
+          "height": 316
+        }
+      ]
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 159,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 1428
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1784,
+          "w": 1345,
+          "h": 64
+        },
+        "B": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1848,
+          "w": 1345,
+          "h": 63
+        },
+        "C": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1911,
+          "w": 1345,
+          "h": 63
+        },
+        "D": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 1974,
+          "w": 1345,
+          "h": 63
+        },
+        "E": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 2037,
+          "w": 1345,
+          "h": 94
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 363,
+          "w": 304,
+          "h": 127
+        },
+        {
+          "role": "stem",
+          "x": 1775,
+          "y": 436,
+          "w": 167,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2144,
+          "y": 436,
+          "w": 66,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2358,
+          "y": 436,
+          "w": 255,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1602,
+          "y": 445,
+          "w": 167,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2214,
+          "y": 445,
+          "w": 140,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1633,
+          "y": 606,
+          "w": 112,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 2347,
+          "y": 606,
+          "w": 214,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1450,
+          "y": 607,
+          "w": 173,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 607,
+          "w": 1215,
+          "h": 176
+        },
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 858,
+          "w": 1219,
+          "h": 689
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 1797,
+          "w": 159,
+          "h": 316
+        }
+      ]
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

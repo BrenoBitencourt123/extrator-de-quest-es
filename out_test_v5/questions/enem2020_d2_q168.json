@@ -1,0 +1,233 @@
+{
+  "question_id": "enem2020_d2_q168",
+  "stem": {
+    "text": "Num recipiente com a forma de paralelepípedo\nreto-retângulo, colocou-se água até a altura de 8 cm e\num objeto, que ficou flutuando na superfície da água.\nPara retirar o objeto de dentro do recipiente, a altura\nda coluna de água deve ser de, pelo menos, 15 cm. Para\na coluna de água chegar até essa altura, é necessário\ncolocar dentro do recipiente bolinhas de volume igual a\n6 cm³ cada, que ficarão totalmente submersas.\n17 cm\n8 cm\n3 cm\n4 cm\nO número mínimo de bolinhas necessárias para que se\npossa retirar o objeto que flutua na água, seguindo as\ninstruções dadas, é de\n14.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q168\\stem_01.webp",
+        "bbox": {
+          "page": 26,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q168\\stem_02.webp",
+        "bbox": {
+          "page": 26,
+          "col": 0,
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 1790
+        },
+        "width": 18,
+        "height": 1790
+      },
+      {
+        "path": "assets\\enem2020_d2_q168\\stem_03.webp",
+        "bbox": {
+          "page": 26,
+          "col": 0,
+          "x": 778,
+          "y": 421,
+          "w": 141,
+          "h": 55
+        },
+        "width": 141,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q168\\stem_04.webp",
+        "bbox": {
+          "page": 26,
+          "col": 0,
+          "x": 229,
+          "y": 422,
+          "w": 359,
+          "h": 63
+        },
+        "width": 359,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q168\\stem_05.webp",
+        "bbox": {
+          "page": 26,
+          "col": 0,
+          "x": 144,
+          "y": 422,
+          "w": 1215,
+          "h": 1162
+        },
+        "width": 1215,
+        "height": 1162
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "16.",
+      "images": []
+    },
+    "B": {
+      "text": "18.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q168\\B_01.webp",
+          "bbox": {
+            "page": 26,
+            "col": 0,
+            "x": 145,
+            "y": 1644,
+            "w": 1214,
+            "h": 506
+          },
+          "width": 1214,
+          "height": 506
+        }
+      ]
+    },
+    "C": {
+      "text": "30.",
+      "images": []
+    },
+    "D": {
+      "text": "34.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 168,
+    "page_span": [
+      26
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 26,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1472
+      },
+      "options": {
+        "A": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 1828,
+          "w": 1357,
+          "h": 66
+        },
+        "B": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 1894,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 1961,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 2028,
+          "w": 1357,
+          "h": 66
+        },
+        "E": {
+          "page": 26,
+          "col": 0,
+          "x": 27,
+          "y": 2094,
+          "w": 1357,
+          "h": 60
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 1790
+        },
+        {
+          "role": "stem",
+          "x": 778,
+          "y": 421,
+          "w": 141,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 229,
+          "y": 422,
+          "w": 359,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 422,
+          "w": 1215,
+          "h": 1162
+        },
+        {
+          "role": "B",
+          "x": 145,
+          "y": 1644,
+          "w": 1214,
+          "h": 506
+        }
+      ]
+    },
+    "source_pages": [
+      26
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

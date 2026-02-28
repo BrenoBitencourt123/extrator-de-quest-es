@@ -1,0 +1,120 @@
+{
+  "question_id": "enem2020_d2_q116",
+  "stem": {
+    "text": "Questão 116\nUm estudante tem uma fonte de tensão com corrente\ncontínua que opera em tensão fixa de 12 V. Como\nprecisa alimentar equipamentos que operam em tensões\nmenores, ele emprega quatro resistores de 100 Ω para\nconstruir um divisor de tensão. Obtém-se este divisor\nassociando os resistores, como exibido na figura. Os\naparelhos podem ser ligados entre os pontos\n,\n,\n,\ne",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "",
+      "images": []
+    },
+    "B": {
+      "text": "",
+      "images": []
+    },
+    "C": {
+      "text": "",
+      "images": []
+    },
+    "D": {
+      "text": "A\nB\nC\nD\n, dependendo da tensão especificada.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 116,
+    "page_span": [
+      10
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 10,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 772,
+        "h": 238
+      },
+      "options": {
+        "A": {
+          "page": 10,
+          "col": 0,
+          "x": 15,
+          "y": 441,
+          "w": 772,
+          "h": 0
+        },
+        "B": {
+          "page": 10,
+          "col": 0,
+          "x": 15,
+          "y": 441,
+          "w": 772,
+          "h": 0
+        },
+        "C": {
+          "page": 10,
+          "col": 0,
+          "x": 15,
+          "y": 441,
+          "w": 772,
+          "h": 0
+        },
+        "D": {
+          "page": 10,
+          "col": 0,
+          "x": 15,
+          "y": 441,
+          "w": 772,
+          "h": 32
+        },
+        "E": {
+          "page": 10,
+          "col": 0,
+          "x": 15,
+          "y": 473,
+          "w": 772,
+          "h": -270
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      10
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 226,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 3 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 3 imagem(ns) não atribuída(s)",
+      "missing_options: []",
+      "option_A_empty",
+      "option_B_empty",
+      "option_C_empty",
+      "option_E_empty"
+    ]
+  }
+}

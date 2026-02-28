@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q145",
+  "stem": {
+    "text": "Questão 145\nde altura, incluída sua base.\n8 cm\n50 cm\n50 cm\nFigura 1\ndeverá ser igual a\n12.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q145\\stem_01.webp",
+        "bbox": {
+          "page": 19,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 406,
+          "h": 1277
+        },
+        "width": 406,
+        "height": 1277
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "14.",
+      "images": []
+    },
+    "B": {
+      "text": "16.",
+      "images": []
+    },
+    "C": {
+      "text": "18.",
+      "images": []
+    },
+    "D": {
+      "text": "20.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 145,
+    "page_span": [
+      19
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 19,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 468,
+        "h": 1093
+      },
+      "options": {
+        "A": {
+          "page": 19,
+          "col": 0,
+          "x": 15,
+          "y": 1296,
+          "w": 468,
+          "h": 38
+        },
+        "B": {
+          "page": 19,
+          "col": 0,
+          "x": 15,
+          "y": 1334,
+          "w": 468,
+          "h": 38
+        },
+        "C": {
+          "page": 19,
+          "col": 0,
+          "x": 15,
+          "y": 1372,
+          "w": 468,
+          "h": 38
+        },
+        "D": {
+          "page": 19,
+          "col": 0,
+          "x": 15,
+          "y": 1410,
+          "w": 468,
+          "h": 38
+        },
+        "E": {
+          "page": 19,
+          "col": 0,
+          "x": 15,
+          "y": 1448,
+          "w": 468,
+          "h": 34
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 406,
+          "h": 1277
+        }
+      ]
+    },
+    "source_pages": [
+      19
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

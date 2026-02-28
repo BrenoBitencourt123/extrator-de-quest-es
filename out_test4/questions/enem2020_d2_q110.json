@@ -1,0 +1,317 @@
+{
+  "question_id": "enem2020_d2_q110",
+  "stem": {
+    "text": "Questão 110",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q110\\stem_01.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 145,
+          "y": 2542,
+          "w": 301,
+          "h": 59
+        },
+        "width": 301,
+        "height": 59
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "nanotecnologia pode ser caracterizada quando os\ncompostos estão na ordem de milionésimos de milímetros,\ncomo na utilização de nanomateriais catalíticos nos\nprocessos industriais. O uso desses materiais aumenta\na eficiência da produção, consome menos energia e gera\nmenores quantidades de resíduos. O sucesso dessa\naplicação tecnológica muitas vezes está relacionado ao\naumento da velocidade da reação química envolvida.\nO êxito da aplicação dessa tecnologia é por causa\nda realização de reações químicas que ocorrem em\ncondições de\nalta pressão.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q110\\A_01.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 1366,
+            "y": 2534,
+            "w": 18,
+            "h": 1067
+          },
+          "width": 18,
+          "height": 1067
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_02.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 1293,
+            "y": 2617,
+            "w": 66,
+            "h": 45
+          },
+          "width": 66,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_03.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 379,
+            "y": 2721,
+            "w": 871,
+            "h": 111
+          },
+          "width": 871,
+          "height": 111
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_04.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 144,
+            "y": 2730,
+            "w": 217,
+            "h": 45
+          },
+          "width": 217,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_05.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 1268,
+            "y": 2730,
+            "w": 91,
+            "h": 45
+          },
+          "width": 91,
+          "height": 45
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_06.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 626,
+            "y": 2777,
+            "w": 52,
+            "h": 55
+          },
+          "width": 52,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_07.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 777,
+            "y": 2778,
+            "w": 581,
+            "h": 54
+          },
+          "width": 581,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_08.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 145,
+            "y": 2787,
+            "w": 231,
+            "h": 54
+          },
+          "width": 231,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q110\\A_09.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 144,
+            "y": 2787,
+            "w": 1215,
+            "h": 808
+          },
+          "width": 1215,
+          "height": 808
+        }
+      ]
+    },
+    "B": {
+      "text": "alta temperatura.",
+      "images": []
+    },
+    "C": {
+      "text": "excesso de reagentes.",
+      "images": []
+    },
+    "D": {
+      "text": "maior superfície de contato.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 110,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 27,
+        "y": 2534,
+        "w": 1357,
+        "h": 46
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2580,
+          "w": 1357,
+          "h": 739
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 3319,
+          "w": 1357,
+          "h": 67
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 3386,
+          "w": 1357,
+          "h": 66
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 3452,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 3519,
+          "w": 1357,
+          "h": -3163
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2542,
+          "w": 301,
+          "h": 59
+        },
+        {
+          "role": "A",
+          "x": 1366,
+          "y": 2534,
+          "w": 18,
+          "h": 1067
+        },
+        {
+          "role": "A",
+          "x": 1293,
+          "y": 2617,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "A",
+          "x": 379,
+          "y": 2721,
+          "w": 871,
+          "h": 111
+        },
+        {
+          "role": "A",
+          "x": 144,
+          "y": 2730,
+          "w": 217,
+          "h": 45
+        },
+        {
+          "role": "A",
+          "x": 1268,
+          "y": 2730,
+          "w": 91,
+          "h": 45
+        },
+        {
+          "role": "A",
+          "x": 626,
+          "y": 2777,
+          "w": 52,
+          "h": 55
+        },
+        {
+          "role": "A",
+          "x": 777,
+          "y": 2778,
+          "w": 581,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 145,
+          "y": 2787,
+          "w": 231,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 144,
+          "y": 2787,
+          "w": 1215,
+          "h": 808
+        }
+      ]
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2534,
+      "w": 395,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

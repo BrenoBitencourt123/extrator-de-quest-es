@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q107",
+  "stem": {
+    "text": "A Torre Eiff el, com seus 324 metros de altura, feita\ncom treliças de ferro, pesava 7 300 toneladas quando\nterminou de ser construída em 1889. Um arquiteto\nresolve construir um protótipo dessa torre em escala\n1:100, usando os mesmos materiais (cada dimensão\nlinear em escala de 1:100 do monumento real).\nConsidere que a torre real tenha uma massa M\ntorre\ne exerça na fundação sobre a qual foi erguida uma\n. O modelo construído pelo arquiteto terá\npressão P\ntorre\ne exercerá uma pressão P\n.\numa massa M\nmodelo\nmodelo\nComo a pressão exercida pela torre se compara  com a\npressão exercida pelo protótipo? Ou seja, qual é a razão\n)/(P\n) ?\nentre as pressões (P\ntorre\nmodelo\n10\n0",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q107\\stem_01.webp",
+        "bbox": {
+          "page": 7,
+          "col": 1,
+          "x": 1630,
+          "y": 1748,
+          "w": 750,
+          "h": 1245
+        },
+        "width": 750,
+        "height": 1245
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "10\n1",
+      "images": []
+    },
+    "B": {
+      "text": "10\n2",
+      "images": []
+    },
+    "C": {
+      "text": "10\n4",
+      "images": []
+    },
+    "D": {
+      "text": "10\n6",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 107,
+    "page_span": [
+      7
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 1,
+        "x": 1384,
+        "y": 1015,
+        "w": 1345,
+        "h": 2260
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 3275,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 3342,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 3408,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 3475,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 3542,
+          "w": 1345,
+          "h": 134
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1630,
+          "y": 1748,
+          "w": 750,
+          "h": 1245
+        }
+      ]
+    },
+    "source_pages": [
+      7
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1015,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

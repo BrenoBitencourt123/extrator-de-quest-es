@@ -1,0 +1,133 @@
+{
+  "question_id": "enem2020_d2_q100",
+  "stem": {
+    "text": "Nos dias atuais, o amplo uso de objetos de plástico\ngera bastante lixo, que muitas vezes é eliminado pela\npopulação por meio da queima. Esse procedimento é\nprejudicial ao meio ambiente por lançar substâncias\npoluentes. Para constatar esse problema, um estudante\nanalisou a decomposição térmica do policloreto de\nvinila (PVC), um tipo de plástico, cuja estrutura é\nrepresentada na figura.\nPolicloreto de vinila (PVC)\nPara realizar esse experimento, o estudante colocou\numa amostra de filme de PVC em um tubo de ensaio e o\naqueceu, promovendo a decomposição térmica. Houve a\nliberação majoritária de um gás diatômico heteronuclear\nque foi recolhido em um recipiente acoplado ao tubo\nde ensaio. Esse gás, quando borbulhado em solução\nalcalina diluída contendo indicador ácido-base, alterou a\ncor da solução. Além disso, em contato com uma solução\naquosa de carbonato de sódio (Na\nCO\n), liberou gás\n2\n3\ncarbônico.\nQual foi o gás liberado majoritariamente na decomposição\ntérmica desse tipo de plástico?\nH",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q100\\stem_01.webp",
+        "bbox": {
+          "page": 5,
+          "col": 0,
+          "x": 563,
+          "y": 2525,
+          "w": 377,
+          "h": 352
+        },
+        "width": 377,
+        "height": 352
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "2\nCl",
+      "images": []
+    },
+    "B": {
+      "text": "2\nCO",
+      "images": []
+    },
+    "C": {
+      "text": "CO",
+      "images": []
+    },
+    "D": {
+      "text": "2\nHCl",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 100,
+    "page_span": [
+      5
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 5,
+        "col": 0,
+        "x": 27,
+        "y": 1974,
+        "w": 1357,
+        "h": 1702
+      },
+      "options": {
+        "A": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 512,
+          "w": 1345,
+          "h": 68
+        },
+        "B": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 580,
+          "w": 1345,
+          "h": 68
+        },
+        "C": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 648,
+          "w": 1345,
+          "h": 68
+        },
+        "D": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 716,
+          "w": 1345,
+          "h": 68
+        },
+        "E": {
+          "page": 5,
+          "col": 1,
+          "x": 1384,
+          "y": 784,
+          "w": 1345,
+          "h": 101
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 563,
+          "y": 2525,
+          "w": 377,
+          "h": 352
+        }
+      ]
+    },
+    "source_pages": [
+      5
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1974,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

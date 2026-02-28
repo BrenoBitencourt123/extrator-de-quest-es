@@ -1,0 +1,333 @@
+{
+  "question_id": "enem2020_d2_q092",
+  "stem": {
+    "text": "Questão 92\nbiodegradáveis.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_01.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 145,
+          "y": 1929,
+          "w": 277,
+          "h": 59
+        },
+        "width": 277,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_02.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 222,
+          "y": 2035,
+          "w": 1078,
+          "h": 63
+        },
+        "width": 1078,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_03.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 1303,
+          "y": 2036,
+          "w": 433,
+          "h": 53
+        },
+        "width": 433,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_04.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 262,
+          "y": 2111,
+          "w": 660,
+          "h": 63
+        },
+        "width": 660,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_05.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 1021,
+          "y": 2111,
+          "w": 715,
+          "h": 63
+        },
+        "width": 715,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_06.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 145,
+          "y": 2120,
+          "w": 109,
+          "h": 45
+        },
+        "width": 109,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_07.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 931,
+          "y": 2120,
+          "w": 82,
+          "h": 45
+        },
+        "width": 82,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_08.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 145,
+          "y": 2187,
+          "w": 348,
+          "h": 63
+        },
+        "width": 348,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_09.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 849,
+          "y": 2187,
+          "w": 873,
+          "h": 63
+        },
+        "width": 873,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q092\\stem_10.webp",
+        "bbox": {
+          "page": 2,
+          "col": 0,
+          "x": 145,
+          "y": 2264,
+          "w": 360,
+          "h": 63
+        },
+        "width": 360,
+        "height": 63
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "não são tóxicos.",
+      "images": []
+    },
+    "B": {
+      "text": "não precisam ser reciclados.",
+      "images": []
+    },
+    "C": {
+      "text": "não causam poluição ambiental quando descartados.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q092\\C_01.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 146,
+            "y": 2467,
+            "w": 62,
+            "h": 368
+          },
+          "width": 62,
+          "height": 368
+        }
+      ]
+    },
+    "D": {
+      "text": "são degradados em um tempo bastante menor que os convencionais.",
+      "images": []
+    },
+    "E": {
+      "text": "apresentam propriedades mecânicas semelhantes aos convencionais.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 92,
+    "page_span": [
+      2
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 2,
+        "col": 0,
+        "x": 27,
+        "y": 1921,
+        "w": 1709,
+        "h": 533
+      },
+      "options": {
+        "A": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2454,
+          "w": 1709,
+          "h": 76
+        },
+        "B": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2530,
+          "w": 1709,
+          "h": 76
+        },
+        "C": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2606,
+          "w": 1709,
+          "h": 76
+        },
+        "D": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2682,
+          "w": 1709,
+          "h": 77
+        },
+        "E": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 2759,
+          "w": 1709,
+          "h": 917
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1929,
+          "w": 277,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 222,
+          "y": 2035,
+          "w": 1078,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1303,
+          "y": 2036,
+          "w": 433,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 262,
+          "y": 2111,
+          "w": 660,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1021,
+          "y": 2111,
+          "w": 715,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2120,
+          "w": 109,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 931,
+          "y": 2120,
+          "w": 82,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2187,
+          "w": 348,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 849,
+          "y": 2187,
+          "w": 873,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2264,
+          "w": 360,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 2467,
+          "w": 62,
+          "h": 368
+        }
+      ]
+    },
+    "source_pages": [
+      2
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1921,
+      "w": 478,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

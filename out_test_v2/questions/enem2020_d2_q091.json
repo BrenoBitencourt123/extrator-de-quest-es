@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q091",
+  "stem": {
+    "text": "Por qual motivo ocorre a eletrização ilustrada na tirinha?\nTroca de átomos entre a calça e os pelos do gato.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Diminuição do número de prótons nos pelos do gato.",
+      "images": []
+    },
+    "B": {
+      "text": "Criação de novas partículas eletrizadas nos pelos do gato.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q091\\B_01.webp",
+          "bbox": {
+            "page": 2,
+            "col": 0,
+            "x": 146,
+            "y": 1535,
+            "w": 62,
+            "h": 367
+          },
+          "width": 62,
+          "height": 367
+        }
+      ]
+    },
+    "C": {
+      "text": "Movimentação de elétrons entre a calça e os pelos do gato.",
+      "images": []
+    },
+    "D": {
+      "text": "Repulsão entre partículas elétricas da calça e dos pelos do gato.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 91,
+    "page_span": [
+      2
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 2,
+        "col": 0,
+        "x": 27,
+        "y": 1428,
+        "w": 1709,
+        "h": 169
+      },
+      "options": {
+        "A": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 1542,
+          "w": 1709,
+          "h": 131
+        },
+        "B": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 1618,
+          "w": 1709,
+          "h": 131
+        },
+        "C": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 1694,
+          "w": 1709,
+          "h": 132
+        },
+        "D": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 1771,
+          "w": 1709,
+          "h": 131
+        },
+        "E": {
+          "page": 2,
+          "col": 0,
+          "x": 27,
+          "y": 1847,
+          "w": 1709,
+          "h": 49
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 146,
+          "y": 1535,
+          "w": 62,
+          "h": 367
+        }
+      ]
+    },
+    "source_pages": [
+      2
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 500,
+      "w": 478,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

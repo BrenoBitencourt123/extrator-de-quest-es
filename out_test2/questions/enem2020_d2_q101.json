@@ -1,0 +1,81 @@
+{
+  "question_id": "enem2020_d2_q101",
+  "stem": {
+    "text": "Questão 101\nUma população (momento A) sofre isolamento\naté atingir a\nem duas subpopulações (momento B) por um fator de\n−2\nisolamento (I). Passado um tempo, essas subpopulações\napresentam características fenotípicas e genotípicas que\nas distinguem (momento C), representadas na figura\npelas tonalidades de cor. O posterior desaparecimento\ndo fator de isolamento I pode levar, no momento D, às\nsituações D1 e D2.\naproximadamente\nC\nD\nB\nA\nD1\nD2\nTempo\nA representação indica que, no momento D, na situação\nD1 ocorre um novo fator de isolamento geográfico.\nA\nD1 existe uma única população distribuída em\nB\ngradiente.\nD1 ocorrem duas populações separadas por\nC\nisolamento reprodutivo.\nD2 coexistem duas populações com características\nD\nfenotípicas distintas.\nD2 foram preservadas as mesmas características\nE\nfenotípicas da população original A.\nCO\n), liberou gás\n2\n3",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q101\\stem_01.webp",
+        "bbox": {
+          "page": 5,
+          "col": 1,
+          "x": 483,
+          "y": 506,
+          "w": 1015,
+          "h": 1595
+        },
+        "width": 1015,
+        "height": 1595
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 101,
+    "page_span": [
+      5,
+      6
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 5,
+        "col": 1,
+        "x": 483,
+        "y": 506,
+        "w": 1077,
+        "h": 1595
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 483,
+          "y": 506,
+          "w": 1015,
+          "h": 1595
+        }
+      ]
+    },
+    "source_pages": [
+      5,
+      6
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 506,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "visual_markers_abc_not_ordered"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "visual_markers_abc_not_ordered",
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

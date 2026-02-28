@@ -1,0 +1,193 @@
+{
+  "question_id": "enem2020_d2_q119",
+  "stem": {
+    "text": "Questão 119\nde água, obtendo o gráfico:\n14\n+\n12\n10\n)\n1\n−\nOD e DBO (mg L\n8\n+\n∗\n6\n+\n∗\n4\n+\n∗\n∗\n2\n+\n∗\n1\n2\n3\n4\n5\nPontos de amostragem\nConama n. 357/2005:\nOD\n≥\n5 mg L\ne  DBO\n≤\n5 mg L\n.\n1\n1\n−\n−\ntemperatura de incubação específica.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q119\\stem_01.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 475,
+          "h": 337
+        },
+        "width": 475,
+        "height": 337
+      },
+      {
+        "path": "assets\\enem2020_d2_q119\\stem_02.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 116,
+          "y": 591,
+          "w": 437,
+          "h": 526
+        },
+        "width": 437,
+        "height": 526
+      },
+      {
+        "path": "assets\\enem2020_d2_q119\\stem_03.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 77,
+          "y": 1162,
+          "w": 476,
+          "h": 311
+        },
+        "width": 476,
+        "height": 311
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1\nA",
+      "images": []
+    },
+    "B": {
+      "text": "2\nB",
+      "images": []
+    },
+    "C": {
+      "text": "3\nC",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q119\\C_01.webp",
+          "bbox": {
+            "page": 11,
+            "col": 0,
+            "x": 79,
+            "y": 1562,
+            "w": 79,
+            "h": 194
+          },
+          "width": 79,
+          "height": 194
+        }
+      ]
+    },
+    "D": {
+      "text": "4\nD",
+      "images": []
+    },
+    "E": {
+      "text": "5\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 119,
+    "page_span": [
+      11
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 11,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 538,
+        "h": 1346
+      },
+      "options": {
+        "A": {
+          "page": 11,
+          "col": 0,
+          "x": 15,
+          "y": 1549,
+          "w": 538,
+          "h": 38
+        },
+        "B": {
+          "page": 11,
+          "col": 0,
+          "x": 15,
+          "y": 1587,
+          "w": 538,
+          "h": 38
+        },
+        "C": {
+          "page": 11,
+          "col": 0,
+          "x": 15,
+          "y": 1625,
+          "w": 538,
+          "h": 38
+        },
+        "D": {
+          "page": 11,
+          "col": 0,
+          "x": 15,
+          "y": 1663,
+          "w": 538,
+          "h": 38
+        },
+        "E": {
+          "page": 11,
+          "col": 0,
+          "x": 15,
+          "y": 1701,
+          "w": 538,
+          "h": 55
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 475,
+          "h": 337
+        },
+        {
+          "role": "stem",
+          "x": 116,
+          "y": 591,
+          "w": 437,
+          "h": 526
+        },
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 1162,
+          "w": 476,
+          "h": 311
+        },
+        {
+          "role": "C",
+          "x": 79,
+          "y": 1562,
+          "w": 79,
+          "h": 194
+        }
+      ]
+    },
+    "source_pages": [
+      11
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 226,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

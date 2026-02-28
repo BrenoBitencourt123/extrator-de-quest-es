@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q142",
+  "stem": {
+    "text": "O Estatuto do Idoso, no Brasil, prevê certos\ndireitos às pessoas com idade avançada, concedendo\na estas, entre outros benefícios, a restituição de\nimposto de renda antes dos demais contribuintes. A\ntabela informa os nomes e as idades de 12 idosos\nque aguardam suas restituições de imposto de\nrenda. Considere que, entre os idosos, a restituição\nseja concedida em ordem decrescente de idade e\nque, em subgrupos de pessoas com a mesma idade,\na ordem seja decidida por sorteio.\nNome\nIdade (em ano)\nOrlando\n89\nGustavo\n86\nLuana\n86\nTeresa\n85\nMárcia\n84\nRoberto\n82\nHeloisa\n75\nMarisa\n75\nPedro\n75\nJoão\n75\nAntônio\n72\nFernanda\n70\nNessas condições, a probabilidade de João ser a sétima\npessoa do grupo a receber sua restituição é igual a\n1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_01.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 257,
+          "y": 1142,
+          "w": 989,
+          "h": 1290
+        },
+        "width": 989,
+        "height": 1290
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "12\n7",
+      "images": []
+    },
+    "B": {
+      "text": "12\n1",
+      "images": []
+    },
+    "C": {
+      "text": "8\n5",
+      "images": []
+    },
+    "D": {
+      "text": "6\n1",
+      "images": []
+    },
+    "E": {
+      "text": "4",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 142,
+    "page_span": [
+      18
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 18,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 2298
+      },
+      "options": {
+        "A": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 2654,
+          "w": 1357,
+          "h": 214
+        },
+        "B": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 2868,
+          "w": 1357,
+          "h": 214
+        },
+        "C": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 3082,
+          "w": 1357,
+          "h": 214
+        },
+        "D": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 3296,
+          "w": 1357,
+          "h": 203
+        },
+        "E": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 3499,
+          "w": 1357,
+          "h": 177
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 257,
+          "y": 1142,
+          "w": 989,
+          "h": 1290
+        }
+      ]
+    },
+    "source_pages": [
+      18
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

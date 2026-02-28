@@ -1,0 +1,1197 @@
+{
+  "question_id": "enem2020_d2_q137",
+  "stem": {
+    "text": "Questão 137\nUma  empresa de ônibus utiliza um sistema de\nvendas de passagens que fornece a imagem de todos\nos assentos do ônibus, diferenciando os assentos já\nvendidos, por uma cor mais escura, dos assentos ainda\ndisponíveis. A empresa monitora, permanentemente,\no número de assentos já vendidos e compara-o com\no número total de assentos do ônibus para avaliar a\nnecessidade de alocação de veículos extras.\nNa imagem tem-se a informação dos assentos já\nvendidos e dos ainda disponíveis em um determinado\ninstante.\nA razão entre o número de assentos já vendidos e o total\nde assentos desse ônibus, no instante considerado na\nimagem, é\n16",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_01.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1399,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_02.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1482,
+          "y": 460,
+          "w": 114,
+          "h": 54
+        },
+        "width": 114,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_03.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1853,
+          "y": 460,
+          "w": 389,
+          "h": 54
+        },
+        "width": 389,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_04.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2351,
+          "y": 460,
+          "w": 262,
+          "h": 54
+        },
+        "width": 262,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_05.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1640,
+          "y": 469,
+          "w": 200,
+          "h": 54
+        },
+        "width": 200,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_06.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2257,
+          "y": 469,
+          "w": 80,
+          "h": 45
+        },
+        "width": 80,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_07.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1992,
+          "y": 525,
+          "w": 176,
+          "h": 55
+        },
+        "width": 176,
+        "height": 55
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_08.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1397,
+          "y": 526,
+          "w": 243,
+          "h": 54
+        },
+        "width": 243,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_09.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2220,
+          "y": 526,
+          "w": 393,
+          "h": 63
+        },
+        "width": 393,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_10.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1646,
+          "y": 535,
+          "w": 608,
+          "h": 118
+        },
+        "width": 608,
+        "height": 118
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_11.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2556,
+          "y": 593,
+          "w": 56,
+          "h": 63
+        },
+        "width": 56,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_12.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1475,
+          "y": 594,
+          "w": 206,
+          "h": 53
+        },
+        "width": 206,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_13.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2343,
+          "y": 594,
+          "w": 206,
+          "h": 53
+        },
+        "width": 206,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_14.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1398,
+          "y": 602,
+          "w": 66,
+          "h": 45
+        },
+        "width": 66,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_15.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2265,
+          "y": 602,
+          "w": 66,
+          "h": 45
+        },
+        "width": 66,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_16.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1397,
+          "y": 659,
+          "w": 217,
+          "h": 60
+        },
+        "width": 217,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_17.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1811,
+          "y": 659,
+          "w": 198,
+          "h": 54
+        },
+        "width": 198,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_18.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2182,
+          "y": 659,
+          "w": 430,
+          "h": 54
+        },
+        "width": 430,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_19.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1619,
+          "y": 668,
+          "w": 191,
+          "h": 54
+        },
+        "width": 191,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_20.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2010,
+          "y": 668,
+          "w": 169,
+          "h": 51
+        },
+        "width": 169,
+        "height": 51
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_21.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1398,
+          "y": 726,
+          "w": 333,
+          "h": 63
+        },
+        "width": 333,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_22.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1746,
+          "y": 726,
+          "w": 431,
+          "h": 63
+        },
+        "width": 431,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_23.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1451,
+          "y": 793,
+          "w": 253,
+          "h": 54
+        },
+        "width": 253,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_24.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1713,
+          "y": 793,
+          "w": 482,
+          "h": 63
+        },
+        "width": 482,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_25.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2256,
+          "y": 802,
+          "w": 356,
+          "h": 54
+        },
+        "width": 356,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_26.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1451,
+          "y": 859,
+          "w": 368,
+          "h": 54
+        },
+        "width": 368,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_27.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2043,
+          "y": 859,
+          "w": 234,
+          "h": 54
+        },
+        "width": 234,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_28.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2405,
+          "y": 859,
+          "w": 159,
+          "h": 54
+        },
+        "width": 159,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_29.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1828,
+          "y": 860,
+          "w": 206,
+          "h": 53
+        },
+        "width": 206,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_30.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2287,
+          "y": 868,
+          "w": 109,
+          "h": 54
+        },
+        "width": 109,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_31.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1984,
+          "y": 1005,
+          "w": 249,
+          "h": 64
+        },
+        "width": 249,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_32.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1482,
+          "y": 1006,
+          "w": 268,
+          "h": 63
+        },
+        "width": 268,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_33.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2243,
+          "y": 1006,
+          "w": 92,
+          "h": 54
+        },
+        "width": 92,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_34.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2556,
+          "y": 1006,
+          "w": 56,
+          "h": 63
+        },
+        "width": 56,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_35.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1760,
+          "y": 1007,
+          "w": 162,
+          "h": 53
+        },
+        "width": 162,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_36.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2345,
+          "y": 1007,
+          "w": 205,
+          "h": 53
+        },
+        "width": 205,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_37.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1397,
+          "y": 1073,
+          "w": 207,
+          "h": 54
+        },
+        "width": 207,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_38.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1659,
+          "y": 1073,
+          "w": 491,
+          "h": 63
+        },
+        "width": 491,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_39.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2333,
+          "y": 1073,
+          "w": 280,
+          "h": 54
+        },
+        "width": 280,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_40.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2157,
+          "y": 1082,
+          "w": 169,
+          "h": 45
+        },
+        "width": 169,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_41.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1399,
+          "y": 1139,
+          "w": 192,
+          "h": 54
+        },
+        "width": 192,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_42.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1400,
+          "y": 1230,
+          "w": 1213,
+          "h": 489
+        },
+        "width": 1213,
+        "height": 489
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_43.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1398,
+          "y": 1831,
+          "w": 69,
+          "h": 54
+        },
+        "width": 69,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_44.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1682,
+          "y": 1831,
+          "w": 314,
+          "h": 60
+        },
+        "width": 314,
+        "height": 60
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_45.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2079,
+          "y": 1831,
+          "w": 460,
+          "h": 54
+        },
+        "width": 460,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_46.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1472,
+          "y": 1832,
+          "w": 206,
+          "h": 53
+        },
+        "width": 206,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_47.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2005,
+          "y": 1840,
+          "w": 68,
+          "h": 45
+        },
+        "width": 68,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_48.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 2545,
+          "y": 1840,
+          "w": 67,
+          "h": 45
+        },
+        "width": 67,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q137\\stem_49.webp",
+        "bbox": {
+          "page": 16,
+          "col": 1,
+          "x": 1399,
+          "y": 1897,
+          "w": 236,
+          "h": 63
+        },
+        "width": 236,
+        "height": 63
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "42\n16",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q137\\A_01.webp",
+          "bbox": {
+            "page": 16,
+            "col": 1,
+            "x": 1400,
+            "y": 2027,
+            "w": 145,
+            "h": 123
+          },
+          "width": 145,
+          "height": 123
+        }
+      ]
+    },
+    "B": {
+      "text": "26\n26",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q137\\B_01.webp",
+          "bbox": {
+            "page": 16,
+            "col": 1,
+            "x": 1400,
+            "y": 2185,
+            "w": 145,
+            "h": 124
+          },
+          "width": 145,
+          "height": 124
+        }
+      ]
+    },
+    "C": {
+      "text": "42\n42",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q137\\C_01.webp",
+          "bbox": {
+            "page": 16,
+            "col": 1,
+            "x": 1400,
+            "y": 2351,
+            "w": 145,
+            "h": 123
+          },
+          "width": 145,
+          "height": 123
+        }
+      ]
+    },
+    "D": {
+      "text": "26\n42",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q137\\D_01.webp",
+          "bbox": {
+            "page": 16,
+            "col": 1,
+            "x": 1400,
+            "y": 2517,
+            "w": 148,
+            "h": 124
+          },
+          "width": 148,
+          "height": 124
+        }
+      ]
+    },
+    "E": {
+      "text": "16",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q137\\E_01.webp",
+          "bbox": {
+            "page": 16,
+            "col": 1,
+            "x": 1400,
+            "y": 2674,
+            "w": 147,
+            "h": 124
+          },
+          "width": 147,
+          "height": 124
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 137,
+    "page_span": [
+      16
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 16,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 1687
+      },
+      "options": {
+        "A": {
+          "page": 16,
+          "col": 1,
+          "x": 1384,
+          "y": 2043,
+          "w": 1345,
+          "h": 164
+        },
+        "B": {
+          "page": 16,
+          "col": 1,
+          "x": 1384,
+          "y": 2207,
+          "w": 1345,
+          "h": 164
+        },
+        "C": {
+          "page": 16,
+          "col": 1,
+          "x": 1384,
+          "y": 2371,
+          "w": 1345,
+          "h": 164
+        },
+        "D": {
+          "page": 16,
+          "col": 1,
+          "x": 1384,
+          "y": 2535,
+          "w": 1345,
+          "h": 163
+        },
+        "E": {
+          "page": 16,
+          "col": 1,
+          "x": 1384,
+          "y": 2698,
+          "w": 1345,
+          "h": 978
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1482,
+          "y": 460,
+          "w": 114,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1853,
+          "y": 460,
+          "w": 389,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2351,
+          "y": 460,
+          "w": 262,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1640,
+          "y": 469,
+          "w": 200,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2257,
+          "y": 469,
+          "w": 80,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1992,
+          "y": 525,
+          "w": 176,
+          "h": 55
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 526,
+          "w": 243,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2220,
+          "y": 526,
+          "w": 393,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1646,
+          "y": 535,
+          "w": 608,
+          "h": 118
+        },
+        {
+          "role": "stem",
+          "x": 2556,
+          "y": 593,
+          "w": 56,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1475,
+          "y": 594,
+          "w": 206,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 2343,
+          "y": 594,
+          "w": 206,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 602,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2265,
+          "y": 602,
+          "w": 66,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 659,
+          "w": 217,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 1811,
+          "y": 659,
+          "w": 198,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2182,
+          "y": 659,
+          "w": 430,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1619,
+          "y": 668,
+          "w": 191,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2010,
+          "y": 668,
+          "w": 169,
+          "h": 51
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 726,
+          "w": 333,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1746,
+          "y": 726,
+          "w": 431,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1451,
+          "y": 793,
+          "w": 253,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1713,
+          "y": 793,
+          "w": 482,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2256,
+          "y": 802,
+          "w": 356,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1451,
+          "y": 859,
+          "w": 368,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2043,
+          "y": 859,
+          "w": 234,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2405,
+          "y": 859,
+          "w": 159,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1828,
+          "y": 860,
+          "w": 206,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 2287,
+          "y": 868,
+          "w": 109,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1984,
+          "y": 1005,
+          "w": 249,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1482,
+          "y": 1006,
+          "w": 268,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2243,
+          "y": 1006,
+          "w": 92,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2556,
+          "y": 1006,
+          "w": 56,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1760,
+          "y": 1007,
+          "w": 162,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 2345,
+          "y": 1007,
+          "w": 205,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 1073,
+          "w": 207,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1659,
+          "y": 1073,
+          "w": 491,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 2333,
+          "y": 1073,
+          "w": 280,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 2157,
+          "y": 1082,
+          "w": 169,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1139,
+          "w": 192,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1400,
+          "y": 1230,
+          "w": 1213,
+          "h": 489
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1831,
+          "w": 69,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1682,
+          "y": 1831,
+          "w": 314,
+          "h": 60
+        },
+        {
+          "role": "stem",
+          "x": 2079,
+          "y": 1831,
+          "w": 460,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1472,
+          "y": 1832,
+          "w": 206,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 2005,
+          "y": 1840,
+          "w": 68,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 2545,
+          "y": 1840,
+          "w": 67,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1399,
+          "y": 1897,
+          "w": 236,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 2027,
+          "w": 145,
+          "h": 123
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 2185,
+          "w": 145,
+          "h": 124
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 2351,
+          "w": 145,
+          "h": 123
+        },
+        {
+          "role": "D",
+          "x": 1400,
+          "y": 2517,
+          "w": 148,
+          "h": 124
+        },
+        {
+          "role": "E",
+          "x": 1400,
+          "y": 2674,
+          "w": 147,
+          "h": 124
+        }
+      ]
+    },
+    "source_pages": [
+      16
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q171",
+  "stem": {
+    "text": "Questão 171\nAzulejo designa peça de cerâmica vitrificada e/ou\nesmaltada usada, sobretudo, no revestimento de paredes. A\norigem das técnicas de fabricação de azulejos é oriental, mas\nsua expansão pela Europa traz consigo uma diversificação\nde estilos, padrões e usos, que podem ser decorativos,\nutilitários e arquitetônicos.\nDisponível em: www.itaucultural.org.br. Acesso em: 31 jul. 2012.\nAzulejos no formato de octógonos regulares serão\nutilizados para cobrir um painel retangular conforme\nilustrado na figura.\nEntre os octógonos e na borda lateral dessa área,\nserá necessária a colocação de 15 azulejos de outros\nformatos para preencher os 15 espaços em branco do\npainel. Uma loja oferece azulejos nos seguintes formatos:\n1 – Triângulo retângulo isósceles;\n2 – Triângulo equilátero;\n3 – Quadrado.\nOs azulejos necessários para o devido preenchimento\ndas áreas em branco desse painel são os de formato\n1.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q171\\stem_01.webp",
+        "bbox": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 948,
+          "w": 1017,
+          "h": 1153
+        },
+        "width": 1017,
+        "height": 1153
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "3.",
+      "images": []
+    },
+    "B": {
+      "text": "1 e 2.",
+      "images": []
+    },
+    "C": {
+      "text": "1 e 3.",
+      "images": []
+    },
+    "D": {
+      "text": "2 e 3.",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 171,
+    "page_span": [
+      26,
+      27
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 26,
+        "col": 1,
+        "x": 483,
+        "y": 948,
+        "w": 1077,
+        "h": 939
+      },
+      "options": {
+        "A": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 1887,
+          "w": 1077,
+          "h": 35
+        },
+        "B": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 1922,
+          "w": 1077,
+          "h": 35
+        },
+        "C": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 1957,
+          "w": 1077,
+          "h": 34
+        },
+        "D": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 1991,
+          "w": 1077,
+          "h": 35
+        },
+        "E": {
+          "page": 26,
+          "col": 1,
+          "x": 483,
+          "y": 2026,
+          "w": 1077,
+          "h": -1823
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 483,
+          "y": 948,
+          "w": 1017,
+          "h": 1153
+        }
+      ]
+    },
+    "source_pages": [
+      26,
+      27
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 948,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

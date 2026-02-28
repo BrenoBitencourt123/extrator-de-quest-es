@@ -1,0 +1,358 @@
+{
+  "question_id": "enem2020_d2_q142",
+  "stem": {
+    "text": "Questão 142\nO Estatuto do Idoso, no Brasil, prevê certos\ndireitos às pessoas com idade avançada, concedendo\na estas, entre outros benefícios, a restituição de\nimposto de renda antes dos demais contribuintes. A\ntabela informa os nomes e as idades de 12 idosos\nque aguardam suas restituições de imposto de\nrenda. Considere que, entre os idosos, a restituição\nseja concedida em ordem decrescente de idade e\nque, em subgrupos de pessoas com a mesma idade,\na ordem seja decidida por sorteio.\nNome\nIdade (em ano)\nOrlando\n89\nGustavo\n86\nLuana\n86\nTeresa\n85\nMárcia\n84\nRoberto\n82\nHeloisa\n75\nMarisa\n75\nPedro\n75\nJoão\n75\nAntônio\n72\nFernanda\n70\nNessas condições, a probabilidade de João ser a sétima\npessoa do grupo a receber sua restituição é igual a\n1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_01.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_02.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 3237
+        },
+        "width": 18,
+        "height": 3237
+      },
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_03.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 228,
+          "y": 459,
+          "w": 531,
+          "h": 61
+        },
+        "width": 531,
+        "height": 61
+      },
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_04.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 780,
+          "y": 460,
+          "w": 579,
+          "h": 63
+        },
+        "width": 579,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_05.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 688,
+          "y": 592,
+          "w": 260,
+          "h": 61
+        },
+        "width": 260,
+        "height": 61
+      },
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_06.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 1024,
+          "y": 593,
+          "w": 335,
+          "h": 63
+        },
+        "width": 335,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q142\\stem_07.webp",
+        "bbox": {
+          "page": 18,
+          "col": 0,
+          "x": 143,
+          "y": 594,
+          "w": 1220,
+          "h": 1838
+        },
+        "width": 1220,
+        "height": 1838
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "12\n7",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q142\\A_01.webp",
+          "bbox": {
+            "page": 18,
+            "col": 0,
+            "x": 146,
+            "y": 2647,
+            "w": 140,
+            "h": 89
+          },
+          "width": 140,
+          "height": 89
+        }
+      ]
+    },
+    "B": {
+      "text": "12\n1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q142\\B_01.webp",
+          "bbox": {
+            "page": 18,
+            "col": 0,
+            "x": 146,
+            "y": 2861,
+            "w": 140,
+            "h": 90
+          },
+          "width": 140,
+          "height": 90
+        }
+      ]
+    },
+    "C": {
+      "text": "8\n5",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q142\\C_01.webp",
+          "bbox": {
+            "page": 18,
+            "col": 0,
+            "x": 146,
+            "y": 3075,
+            "w": 126,
+            "h": 92
+          },
+          "width": 126,
+          "height": 92
+        }
+      ]
+    },
+    "D": {
+      "text": "6\n1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q142\\D_01.webp",
+          "bbox": {
+            "page": 18,
+            "col": 0,
+            "x": 146,
+            "y": 3253,
+            "w": 126,
+            "h": 125
+          },
+          "width": 126,
+          "height": 125
+        }
+      ]
+    },
+    "E": {
+      "text": "4",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q142\\E_01.webp",
+          "bbox": {
+            "page": 18,
+            "col": 0,
+            "x": 146,
+            "y": 3492,
+            "w": 126,
+            "h": 89
+          },
+          "width": 126,
+          "height": 89
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 142,
+    "page_span": [
+      18
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 18,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 2278
+      },
+      "options": {
+        "A": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 2634,
+          "w": 1357,
+          "h": 214
+        },
+        "B": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 2848,
+          "w": 1357,
+          "h": 214
+        },
+        "C": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 3062,
+          "w": 1357,
+          "h": 214
+        },
+        "D": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 3276,
+          "w": 1357,
+          "h": 203
+        },
+        "E": {
+          "page": 18,
+          "col": 0,
+          "x": 27,
+          "y": 3479,
+          "w": 1357,
+          "h": 197
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 364,
+          "w": 18,
+          "h": 3237
+        },
+        {
+          "role": "stem",
+          "x": 228,
+          "y": 459,
+          "w": 531,
+          "h": 61
+        },
+        {
+          "role": "stem",
+          "x": 780,
+          "y": 460,
+          "w": 579,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 688,
+          "y": 592,
+          "w": 260,
+          "h": 61
+        },
+        {
+          "role": "stem",
+          "x": 1024,
+          "y": 593,
+          "w": 335,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 594,
+          "w": 1220,
+          "h": 1838
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 2647,
+          "w": 140,
+          "h": 89
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 2861,
+          "w": 140,
+          "h": 90
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 3075,
+          "w": 126,
+          "h": 92
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 3253,
+          "w": 126,
+          "h": 125
+        },
+        {
+          "role": "E",
+          "x": 146,
+          "y": 3492,
+          "w": 126,
+          "h": 89
+        }
+      ]
+    },
+    "source_pages": [
+      18
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

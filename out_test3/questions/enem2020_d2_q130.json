@@ -1,0 +1,152 @@
+{
+  "question_id": "enem2020_d2_q130",
+  "stem": {
+    "text": "Questão 130\ne a afere em cada recipiente.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_01.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 514,
+          "h": 373
+        },
+        "width": 514,
+        "height": 373
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_02.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 79,
+          "y": 814,
+          "w": 513,
+          "h": 756
+        },
+        "width": 513,
+        "height": 756
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 130,
+    "page_span": [
+      14
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 14,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 577,
+        "h": 1164
+      },
+      "options": {
+        "A": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1367,
+          "w": 577,
+          "h": 38
+        },
+        "B": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1405,
+          "w": 577,
+          "h": 37
+        },
+        "C": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1442,
+          "w": 577,
+          "h": 38
+        },
+        "D": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1480,
+          "w": 577,
+          "h": 37
+        },
+        "E": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1517,
+          "w": 577,
+          "h": 53
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 514,
+          "h": 373
+        },
+        {
+          "role": "stem",
+          "x": 79,
+          "y": 814,
+          "w": 513,
+          "h": 756
+        }
+      ]
+    },
+    "source_pages": [
+      14
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 289,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

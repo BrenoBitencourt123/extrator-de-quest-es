@@ -1,0 +1,79 @@
+{
+  "question_id": "enem2020_d2_q120",
+  "stem": {
+    "text": "Questão 120\nna forma de CO\n2\nque os veículos tradicionais a combustão, movidos a\netanol (massa molar igual a 46 g mol\n), emitem uma\n−1\nmédia de 2,6 mol de CO\npor quilômetro rodado, e os\n2\nelétricos emitem o equivalente a 0,45 mol de CO\npor\n2\nquilômetro rodado (considerando as emissões na geração\ne transmissão da eletricidade). A reação de combustão\ndo etanol pode ser representada pela equação química:\nC\nH\nOH (l) + 3 O\n(g) → 2 CO\n(g) + 3 H\nO (g)\n2\n5\n2\n2\n2\nForam analisadas as emissões de CO\nenvolvidas\n2\nem dois veículos, um movido a etanol e outro elétrico,\nem um mesmo trajeto de 1 000 km.\nCHIARADIA, C. A.\nEstudo da viabilidade da implantação de frotas de veículos elétricos\ne híbridos elétricos no atual cenário econômico, político, energético e ambiental brasileiro.\nGuaratinguetá: Unesp, 2015 (adaptado).\nA quantidade equivalente de etanol economizada, em\nLegenda:\nquilograma, com o uso do veículo elétrico nesse trajeto,\n∗\nOD\né mais próxima de\n+\nDBO\n50.\nA\n60.\nB\n95.\nC\n99.\nD\n120.\nE",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q120\\stem_01.webp",
+        "bbox": {
+          "page": 11,
+          "col": 0,
+          "x": 77,
+          "y": 1758,
+          "w": 476,
+          "h": 327
+        },
+        "width": 476,
+        "height": 327
+      }
+    ]
+  },
+  "options": {},
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 120,
+    "page_span": [
+      11
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 11,
+        "col": 0,
+        "x": 15,
+        "y": 1756,
+        "w": 538,
+        "h": 345
+      },
+      "options": {},
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 1758,
+          "w": 476,
+          "h": 327
+        }
+      ]
+    },
+    "source_pages": [
+      11
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1756,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "markers_not_in_vertical_order"
+    ],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "markers_not_in_vertical_order",
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "missing_options: ['A', 'B', 'C', 'D', 'E']"
+    ]
+  }
+}

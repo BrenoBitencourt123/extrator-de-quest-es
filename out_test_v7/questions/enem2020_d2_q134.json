@@ -1,0 +1,115 @@
+{
+  "question_id": "enem2020_d2_q134",
+  "stem": {
+    "text": "As moedas despertam o interesse de colecionadores,\nnumismatas e investidores há bastante tempo. Uma\nmoeda de 100% cobre, circulante no período do Brasil\nColônia, pode ser bastante valiosa. O elevado valor gera\na necessidade de realização de testes que validem a\nprocedência da moeda, bem como a veracidade de sua\ncomposição. Sabendo que a densidade do cobre metálico\né próxima de 9 g cm\n³, um investidor negocia a aquisição\n−\nde um lote de quatro moedas A, B, C e D fabricadas\nsupostamente de 100% cobre e massas 26 g, 27 g, 10 g\ne 36 g, respectivamente. Com o objetivo de testar a\ndensidade das moedas, foi realizado um procedimento\nem que elas foram sequencialmente inseridas em uma\nproveta contendo 5 mL de água, conforme esquematizado.\n16\nVolume de água (mL)\n14\n12\n10\n8\nD\n6\nC\nC\nB\nB\n4\nB\n2\nA\nA\nA\nA\nProveta Proveta Proveta Proveta Proveta\nCom base nos dados obtidos, o investidor adquiriu as moedas\nA e B.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "A e C.",
+      "images": []
+    },
+    "B": {
+      "text": "B e C.",
+      "images": []
+    },
+    "C": {
+      "text": "B e D.",
+      "images": []
+    },
+    "D": {
+      "text": "C e D.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 134,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 2996,
+        "w": 1357,
+        "h": 680
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1667,
+          "w": 1345,
+          "h": 66
+        },
+        "B": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1733,
+          "w": 1345,
+          "h": 67
+        },
+        "C": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1800,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1867,
+          "w": 1345,
+          "h": 66
+        },
+        "E": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 1933,
+          "w": 1345,
+          "h": 64
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2996,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

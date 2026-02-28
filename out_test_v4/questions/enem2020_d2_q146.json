@@ -1,0 +1,238 @@
+{
+  "question_id": "enem2020_d2_q146",
+  "stem": {
+    "text": "Uma casa de dois andares está sendo projetada.\nÉ necessário incluir no projeto a construção de uma\nescada para o acesso ao segundo andar. Para o cálculo\ndas dimensões dos degraus utilizam-se as regras:\n|2\n+\n− 63,5| ≤ 1,5 e 16 ≤\n≤ 19,\nh\nb\nh\nnas quais\né a altura do degrau (denominada espelho)\nh\ne\né a profundidade da pisada, como mostra a fi gura.\nb\nPor conveniência, escolheu-se a altura do degrau como\nsendo\n16. As unidades de\ne\nestão em centímetro.\nh =\nh\nb\nNesse caso, o mais amplo intervalo numérico ao qual a\nprofundidade da pisada (\n) deve pertencer, para que as\nb\nregras sejam satisfeitas é\n30 ≤\nb",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q146\\stem_01.webp",
+        "bbox": {
+          "page": 19,
+          "col": 0,
+          "x": 1366,
+          "y": 2595,
+          "w": 18,
+          "h": 1006
+        },
+        "width": 18,
+        "height": 1006
+      },
+      {
+        "path": "assets\\enem2020_d2_q146\\stem_02.webp",
+        "bbox": {
+          "page": 19,
+          "col": 0,
+          "x": 145,
+          "y": 2602,
+          "w": 973,
+          "h": 179
+        },
+        "width": 973,
+        "height": 179
+      },
+      {
+        "path": "assets\\enem2020_d2_q146\\stem_03.webp",
+        "bbox": {
+          "page": 19,
+          "col": 0,
+          "x": 1250,
+          "y": 2727,
+          "w": 108,
+          "h": 45
+        },
+        "width": 108,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q146\\stem_04.webp",
+        "bbox": {
+          "page": 19,
+          "col": 0,
+          "x": 145,
+          "y": 2902,
+          "w": 1214,
+          "h": 249
+        },
+        "width": 1214,
+        "height": 249
+      },
+      {
+        "path": "assets\\enem2020_d2_q146\\stem_05.webp",
+        "bbox": {
+          "page": 19,
+          "col": 0,
+          "x": 478,
+          "y": 3242,
+          "w": 581,
+          "h": 362
+        },
+        "width": 581,
+        "height": 362
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "30 ≤\n≤ 31,5\nb",
+      "images": []
+    },
+    "B": {
+      "text": "30 ≤\n≤ 33",
+      "images": []
+    },
+    "C": {
+      "text": "31,5 ≤\n33\nb ≤",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q146\\C_01.webp",
+          "bbox": {
+            "page": 19,
+            "col": 1,
+            "x": 1400,
+            "y": 567,
+            "w": 337,
+            "h": 375
+          },
+          "width": 337,
+          "height": 375
+        }
+      ]
+    },
+    "D": {
+      "text": "≤ 33\nb",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 146,
+    "page_span": [
+      19
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 19,
+        "col": 0,
+        "x": 27,
+        "y": 2595,
+        "w": 1357,
+        "h": 1081
+      },
+      "options": {
+        "A": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 574,
+          "w": 1345,
+          "h": 78
+        },
+        "B": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 652,
+          "w": 1345,
+          "h": 78
+        },
+        "C": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 730,
+          "w": 1345,
+          "h": 78
+        },
+        "D": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 808,
+          "w": 1345,
+          "h": 78
+        },
+        "E": {
+          "page": 19,
+          "col": 1,
+          "x": 1384,
+          "y": 886,
+          "w": 1345,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 2595,
+          "w": 18,
+          "h": 1006
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2602,
+          "w": 973,
+          "h": 179
+        },
+        {
+          "role": "stem",
+          "x": 1250,
+          "y": 2727,
+          "w": 108,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2902,
+          "w": 1214,
+          "h": 249
+        },
+        {
+          "role": "stem",
+          "x": 478,
+          "y": 3242,
+          "w": 581,
+          "h": 362
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 567,
+          "w": 337,
+          "h": 375
+        }
+      ]
+    },
+    "source_pages": [
+      19
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2595,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 7 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 7 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

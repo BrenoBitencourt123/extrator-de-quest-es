@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q109",
+  "stem": {
+    "text": "As panelas de pressão reduzem o tempo de\ncozimento dos alimentos por elevar a temperatura de\nebulição da água. Os usuários conhecedores do utensílio\nnormalmente abaixam a intensidade do fogo em panelas\nde pressão após estas iniciarem a saída dos vapores.\nAo abaixar o fogo, reduz-se a chama, pois assim evita-se o(a)\naumento da pressão interna e os riscos de explosão.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "dilatação da panela e a desconexão com sua tampa.",
+      "images": []
+    },
+    "B": {
+      "text": "perda da qualidade nutritiva do alimento.",
+      "images": []
+    },
+    "C": {
+      "text": "deformação da borracha de vedação.",
+      "images": []
+    },
+    "D": {
+      "text": "consumo de gás desnecessário.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 109,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 27,
+        "y": 1746,
+        "w": 1357,
+        "h": 461
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2207,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2274,
+          "w": 1357,
+          "h": 66
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2340,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2407,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2474,
+          "w": 1357,
+          "h": 60
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1746,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

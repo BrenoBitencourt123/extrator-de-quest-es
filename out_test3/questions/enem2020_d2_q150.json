@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q150",
+  "stem": {
+    "text": "Questão 150\nEnquanto um ser está vivo, a quantidade de carbono\n14 nele existente não se altera. Quando ele morre, essa\nquantidade vai diminuindo. Sabe-se que a meia-vida do\ncarbono 14 é de 5 730 anos, ou seja, num fóssil de um\norganismo que morreu há 5 730 anos haverá metade do\ncarbono 14 que existia quando ele estava vivo. Assim,\ncientistas e arqueólogos usam a seguinte fórmula para\nt\n−\nsaber a idade de um fóssil encontrado:\n2\nQ\nt\nQ\n5730\n=\n∙\n0\n19,6\nem que\né o tempo, medido em ano,\né a quantidade\nt\nQ\nt\nde carbono 14 medida no instante\ne\né a quantidade\nt\nQ\n0\nde carbono 14 no ser vivo correspondente.\nNão trabalha\nnem estuda\nU\nm grupo de arqueólogos, numa de suas expedições,\nencontrou 5 fósseis de espécies conhecidas e mediram\na quantidade de carbono 14 neles existente. Na tabela\ntemos esses valores juntamente com a quantidade de\ncarbono 14 nas referidas espécies vivas.\nFóssil\n(\n)\nQ\nQ\nt\n0\n1\n128\n32\n2\n256\n8\n3\n512\n64\n4\n1 024\n512\n5\n2 048\n128\nO fóssil mais antigo encontrado nessa expedição foi",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q150\\stem_01.webp",
+        "bbox": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 204,
+          "w": 940,
+          "h": 1310
+        },
+        "width": 940,
+        "height": 1310
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1.\nA\n= 1 para a\nr",
+      "images": []
+    },
+    "B": {
+      "text": "2.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "são constantes\nB\n3.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "4.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "5.\n) e\n= log (\n) , é\nY\nf\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 150,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 1,
+        "x": 558,
+        "y": 203,
+        "w": 1002,
+        "h": 1082
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1285,
+          "w": 1002,
+          "h": 42
+        },
+        "B": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1327,
+          "w": 1002,
+          "h": 42
+        },
+        "C": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1369,
+          "w": 1002,
+          "h": 41
+        },
+        "D": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1410,
+          "w": 1002,
+          "h": 42
+        },
+        "E": {
+          "page": 20,
+          "col": 1,
+          "x": 558,
+          "y": 1452,
+          "w": 1002,
+          "h": 62
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 558,
+          "y": 204,
+          "w": 940,
+          "h": 1310
+        }
+      ]
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

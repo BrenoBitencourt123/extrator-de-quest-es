@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q137",
+  "stem": {
+    "text": "Questão 137\nUma  empresa de ônibus utiliza um sistema de\nvendas de passagens que fornece a imagem de todos\nos assentos do ônibus, diferenciando os assentos já\nvendidos, por uma cor mais escura, dos assentos ainda\ndisponíveis. A empresa monitora, permanentemente,\no número de assentos já vendidos e compara-o com\no número total de assentos do ônibus para avaliar a\nnecessidade de alocação de veículos extras.\nNa imagem tem-se a informação dos assentos já\nvendidos e dos ainda disponíveis em um determinado\ninstante.\nAcesso em: 15 set. 2015.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "razão entre o número de assentos já vendidos e o total\nde assentos desse ônibus, no instante considerado na\nimagem, é\nLargura do quadro externo\n16\nA\n42\n16",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q137\\A_01.webp",
+          "bbox": {
+            "page": 16,
+            "col": 1,
+            "x": 529,
+            "y": 204,
+            "w": 969,
+            "h": 1881
+          },
+          "width": 969,
+          "height": 1881
+        }
+      ]
+    },
+    "B": {
+      "text": "26\n26",
+      "images": []
+    },
+    "C": {
+      "text": "42\n42",
+      "images": []
+    },
+    "D": {
+      "text": "26\n42",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 137,
+    "page_span": [
+      16,
+      17
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 16,
+        "col": 1,
+        "x": 529,
+        "y": 203,
+        "w": 1031,
+        "h": 780
+      },
+      "options": {
+        "A": {
+          "page": 16,
+          "col": 1,
+          "x": 529,
+          "y": 983,
+          "w": 1031,
+          "h": 269
+        },
+        "B": {
+          "page": 16,
+          "col": 1,
+          "x": 529,
+          "y": 1252,
+          "w": 1031,
+          "h": 94
+        },
+        "C": {
+          "page": 16,
+          "col": 1,
+          "x": 529,
+          "y": 1346,
+          "w": 1031,
+          "h": 94
+        },
+        "D": {
+          "page": 16,
+          "col": 1,
+          "x": 529,
+          "y": 1440,
+          "w": 1031,
+          "h": 93
+        },
+        "E": {
+          "page": 16,
+          "col": 1,
+          "x": 529,
+          "y": 1533,
+          "w": 1031,
+          "h": -1330
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 529,
+          "y": 204,
+          "w": 969,
+          "h": 1881
+        }
+      ]
+    },
+    "source_pages": [
+      16,
+      17
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

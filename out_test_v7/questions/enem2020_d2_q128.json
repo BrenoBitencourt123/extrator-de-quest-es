@@ -1,0 +1,133 @@
+{
+  "question_id": "enem2020_d2_q128",
+  "stem": {
+    "text": "Mesmo para peixes de aquário, como o peixe\narco-íris, a temperatura da água fora da faixa ideal\n(26 °C a 28 °C), bem como sua variação brusca, pode\nafetar a saúde do animal. Para manter a temperatura\nda água dentro do aquário na média desejada, utilizam-\nse dispositivos de aquecimento com termostato. Por\nexemplo, para um aquário de 50 L, pode-se utilizar um\nsistema de aquecimento de 50 W otimizado para suprir\nsua taxa de resfriamento. Essa taxa pode ser considerada\npraticamente constante, já que a temperatura externa ao\naquário é mantida pelas estufas. Utilize para a água o\ncalor específico 4,0 kJ kg\nK\ne a densidade 1 kg L\n.\n−1\n−1\n−1\nSe o sistema de aquecimento for desligado por 1 h, qual\no valor mais próximo para a redução da temperatura da\nágua do aquário?\n4,0 °C",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q128\\stem_01.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 144,
+          "y": 3149,
+          "w": 585,
+          "h": 225
+        },
+        "width": 585,
+        "height": 225
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "3,6 °C",
+      "images": []
+    },
+    "B": {
+      "text": "0,9 °C",
+      "images": []
+    },
+    "C": {
+      "text": "0,6 °C",
+      "images": []
+    },
+    "D": {
+      "text": "0,3 °C",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 128,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 27,
+        "y": 2820,
+        "w": 1357,
+        "h": 856
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 594,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 661,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 727,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 794,
+          "w": 1345,
+          "h": 66
+        },
+        "E": {
+          "page": 13,
+          "col": 1,
+          "x": 1384,
+          "y": 860,
+          "w": 1345,
+          "h": 47
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 3149,
+          "w": 585,
+          "h": 225
+        }
+      ]
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 2820,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

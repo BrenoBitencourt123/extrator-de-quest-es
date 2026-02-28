@@ -1,0 +1,275 @@
+{
+  "question_id": "enem2020_d2_q177",
+  "stem": {
+    "text": "A\nFigura 1 apresenta uma casa e a planta do seu\ntelhado, em que as setas indicam o sentido do escoamento\nda água de chuva. Um pedreiro precisa fazer a planta do\nescoamento da água de chuva de um telhado que tem\ntrês caídas de água, como apresentado na Figura 2.\n(a) Casa\n(b) Planta do telhado\nFigura 1\nFigura 2\nA\nfigura que representa a planta do telhado da Figura 2 com\no escoamento da água de chuva que o pedreiro precisa\nfazer é",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q177\\stem_01.webp",
+        "bbox": {
+          "page": 31,
+          "col": 0,
+          "x": 164,
+          "y": 765,
+          "w": 650,
+          "h": 209
+        },
+        "width": 650,
+        "height": 209
+      },
+      {
+        "path": "assets\\enem2020_d2_q177\\stem_02.webp",
+        "bbox": {
+          "page": 31,
+          "col": 0,
+          "x": 926,
+          "y": 766,
+          "w": 391,
+          "h": 261
+        },
+        "width": 391,
+        "height": 261
+      },
+      {
+        "path": "assets\\enem2020_d2_q177\\stem_03.webp",
+        "bbox": {
+          "page": 31,
+          "col": 0,
+          "x": 589,
+          "y": 808,
+          "w": 229,
+          "h": 172
+        },
+        "width": 229,
+        "height": 172
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q177\\A_01.webp",
+          "bbox": {
+            "page": 31,
+            "col": 0,
+            "x": 257,
+            "y": 1365,
+            "w": 389,
+            "h": 289
+          },
+          "width": 389,
+          "height": 289
+        },
+        {
+          "path": "assets\\enem2020_d2_q177\\A_02.webp",
+          "bbox": {
+            "page": 31,
+            "col": 0,
+            "x": 861,
+            "y": 1365,
+            "w": 384,
+            "h": 283
+          },
+          "width": 384,
+          "height": 283
+        }
+      ]
+    },
+    "B": {
+      "text": "B",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q177\\B_01.webp",
+          "bbox": {
+            "page": 31,
+            "col": 0,
+            "x": 257,
+            "y": 1680,
+            "w": 389,
+            "h": 288
+          },
+          "width": 389,
+          "height": 288
+        },
+        {
+          "path": "assets\\enem2020_d2_q177\\B_02.webp",
+          "bbox": {
+            "page": 31,
+            "col": 0,
+            "x": 861,
+            "y": 1680,
+            "w": 384,
+            "h": 250
+          },
+          "width": 384,
+          "height": 250
+        }
+      ]
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q177\\E_01.webp",
+          "bbox": {
+            "page": 31,
+            "col": 0,
+            "x": 257,
+            "y": 1997,
+            "w": 386,
+            "h": 287
+          },
+          "width": 386,
+          "height": 287
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 177,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1131
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 0,
+          "x": 27,
+          "y": 1487,
+          "w": 1357,
+          "h": 315
+        },
+        "B": {
+          "page": 31,
+          "col": 0,
+          "x": 27,
+          "y": 1802,
+          "w": 1357,
+          "h": 316
+        },
+        "C": {
+          "page": 31,
+          "col": 0,
+          "x": 27,
+          "y": 2118,
+          "w": 1357,
+          "h": -631
+        },
+        "D": {
+          "page": 31,
+          "col": 0,
+          "x": 27,
+          "y": 1487,
+          "w": 1357,
+          "h": 315
+        },
+        "E": {
+          "page": 31,
+          "col": 0,
+          "x": 27,
+          "y": 1802,
+          "w": 1357,
+          "h": 538
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 164,
+          "y": 765,
+          "w": 650,
+          "h": 209
+        },
+        {
+          "role": "stem",
+          "x": 926,
+          "y": 766,
+          "w": 391,
+          "h": 261
+        },
+        {
+          "role": "stem",
+          "x": 589,
+          "y": 808,
+          "w": 229,
+          "h": 172
+        },
+        {
+          "role": "A",
+          "x": 257,
+          "y": 1365,
+          "w": 389,
+          "h": 289
+        },
+        {
+          "role": "A",
+          "x": 861,
+          "y": 1365,
+          "w": 384,
+          "h": 283
+        },
+        {
+          "role": "B",
+          "x": 257,
+          "y": 1680,
+          "w": 389,
+          "h": 288
+        },
+        {
+          "role": "B",
+          "x": 861,
+          "y": 1680,
+          "w": 384,
+          "h": 250
+        },
+        {
+          "role": "E",
+          "x": 257,
+          "y": 1997,
+          "w": 386,
+          "h": 287
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

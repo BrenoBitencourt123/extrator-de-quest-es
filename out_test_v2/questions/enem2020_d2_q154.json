@@ -1,0 +1,153 @@
+{
+  "question_id": "enem2020_d2_q154",
+  "stem": {
+    "text": "Pesquisadores da Universidade de Tecnologia\nde Viena, na Áustria, produziram miniaturas de\nobjetos em impressoras 3D de alta precisão. Ao\nserem ativadas, tais impressoras lançam feixes de\nlaser sobre um tipo de resina, esculpindo o objeto\ndesejado. O produto final da impressão é uma\nescultura microscópica de três dimensões, como\nvisto na imagem ampliada.\nA escultura apresentada é uma miniatura de\num carro de Fórmula 1, com 100 micrômetros de\ncomprimento. Um micrômetro é a milionésima parte\nde um metro.\nUsando notação científica, qual é a representação do\ncomprimento dessa miniatura, em metro?\n1,0 × 10\n− 1",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q154\\stem_01.webp",
+        "bbox": {
+          "page": 21,
+          "col": 1,
+          "x": 1396,
+          "y": 1618,
+          "w": 1219,
+          "h": 1599
+        },
+        "width": 1219,
+        "height": 1599
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "1,0 × 10\n− 3",
+      "images": []
+    },
+    "B": {
+      "text": "1,0 × 10\n− 4",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q154\\B_01.webp",
+          "bbox": {
+            "page": 21,
+            "col": 1,
+            "x": 1400,
+            "y": 3250,
+            "w": 274,
+            "h": 353
+          },
+          "width": 274,
+          "height": 353
+        }
+      ]
+    },
+    "C": {
+      "text": "1,0 × 10\n− 6",
+      "images": []
+    },
+    "D": {
+      "text": "1,0 × 10\n− 7",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 154,
+    "page_span": [
+      21
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 21,
+        "col": 1,
+        "x": 1384,
+        "y": 1610,
+        "w": 1345,
+        "h": 1702
+      },
+      "options": {
+        "A": {
+          "page": 21,
+          "col": 1,
+          "x": 1384,
+          "y": 3257,
+          "w": 1345,
+          "h": 128
+        },
+        "B": {
+          "page": 21,
+          "col": 1,
+          "x": 1384,
+          "y": 3330,
+          "w": 1345,
+          "h": 128
+        },
+        "C": {
+          "page": 21,
+          "col": 1,
+          "x": 1384,
+          "y": 3403,
+          "w": 1345,
+          "h": 128
+        },
+        "D": {
+          "page": 21,
+          "col": 1,
+          "x": 1384,
+          "y": 3476,
+          "w": 1345,
+          "h": 127
+        },
+        "E": {
+          "page": 21,
+          "col": 1,
+          "x": 1384,
+          "y": 3549,
+          "w": 1345,
+          "h": 48
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 1618,
+          "w": 1219,
+          "h": 1599
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 3250,
+          "w": 274,
+          "h": 353
+        }
+      ]
+    },
+    "source_pages": [
+      21
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1538,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

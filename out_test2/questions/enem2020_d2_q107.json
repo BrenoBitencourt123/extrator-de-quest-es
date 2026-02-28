@@ -1,0 +1,142 @@
+{
+  "question_id": "enem2020_d2_q107",
+  "stem": {
+    "text": "Questão 107",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Torre Eiff el, com seus 324 metros de altura, feita\nrefrigerante\nno\ncom treliças de ferro, pesava 7 300 toneladas quando\nterminou de ser construída em 1889. Um arquiteto\nresolve construir um protótipo dessa torre em escala\n1:100, usando os mesmos materiais (cada dimensão\nrefrigerante\nno\nlinear em escala de 1:100 do monumento real).\nConsidere que a torre real tenha uma massa M\ntorre\ne exerça na fundação sobre a qual foi erguida uma\npressão P\n. O modelo construído pelo arquiteto terá\ntorre\numa massa M\ne exercerá uma pressão P\n.\nmodelo\nmodelo\nComo a pressão exercida pela torre se compara  com a\npressão exercida pelo protótipo? Ou seja, qual é a razão\nentre as pressões (P\n)/(P\n) ?\ntorre\nmodelo\n10\n0\nA\n10\n1",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q107\\A_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 1,
+            "x": 497,
+            "y": 580,
+            "w": 1001,
+            "h": 1521
+          },
+          "width": 1001,
+          "height": 1521
+        }
+      ]
+    },
+    "B": {
+      "text": "10\n2",
+      "images": []
+    },
+    "C": {
+      "text": "500\n600\n700\n10\n4",
+      "images": []
+    },
+    "D": {
+      "text": "10\n6",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 107,
+    "page_span": [
+      7,
+      8
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 1,
+        "x": 497,
+        "y": 580,
+        "w": 1063,
+        "h": 46
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 626,
+          "w": 1063,
+          "h": 1283
+        },
+        "B": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 1909,
+          "w": 1063,
+          "h": 38
+        },
+        "C": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 1947,
+          "w": 1063,
+          "h": 38
+        },
+        "D": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 1985,
+          "w": 1063,
+          "h": 39
+        },
+        "E": {
+          "page": 7,
+          "col": 1,
+          "x": 497,
+          "y": 2024,
+          "w": 1063,
+          "h": -1821
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 497,
+          "y": 580,
+          "w": 1001,
+          "h": 1521
+        }
+      ]
+    },
+    "source_pages": [
+      7,
+      8
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 580,
+      "w": 227,
+      "h": 39
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty",
+      "stem_leaked_into_A"
+    ]
+  }
+}

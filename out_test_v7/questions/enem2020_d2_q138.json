@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q138",
+  "stem": {
+    "text": "A caixa-d’água de um edifício terá a forma de um\nparalelepípedo retângulo reto com volume igual a\n28 080 litros. Em uma maquete que representa o edifício,\na caixa-d’água tem dimensões 2 cm × 3,51 cm × 4 cm.\nDado: 1 dm³ = 1 L.\nA escala usada pelo arquiteto foi\n1 : 10",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "1 : 100",
+      "images": []
+    },
+    "B": {
+      "text": "1 : 1 000",
+      "images": []
+    },
+    "C": {
+      "text": "1 : 10 000",
+      "images": []
+    },
+    "D": {
+      "text": "1 : 100 000",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 138,
+    "page_span": [
+      17
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 17,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 490
+      },
+      "options": {
+        "A": {
+          "page": 17,
+          "col": 0,
+          "x": 27,
+          "y": 846,
+          "w": 1357,
+          "h": 83
+        },
+        "B": {
+          "page": 17,
+          "col": 0,
+          "x": 27,
+          "y": 929,
+          "w": 1357,
+          "h": 83
+        },
+        "C": {
+          "page": 17,
+          "col": 0,
+          "x": 27,
+          "y": 1012,
+          "w": 1357,
+          "h": 82
+        },
+        "D": {
+          "page": 17,
+          "col": 0,
+          "x": 27,
+          "y": 1094,
+          "w": 1357,
+          "h": 83
+        },
+        "E": {
+          "page": 17,
+          "col": 0,
+          "x": 27,
+          "y": 1177,
+          "w": 1357,
+          "h": 74
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      17
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

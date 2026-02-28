@@ -1,0 +1,137 @@
+{
+  "question_id": "enem2020_d2_q106",
+  "stem": {
+    "text": "Considere que a aceleração da gravidade seja\nigual a 10 m s\ne que a densidade da água seja de\n−2\nρ = 1 000 kg m\n.\n−3\nEm minutos, qual é o tempo de descompressão a que o\nmergulhador deverá ser submetido?",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "100",
+      "images": []
+    },
+    "B": {
+      "text": "80",
+      "images": []
+    },
+    "C": {
+      "text": "60",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q106\\C_01.webp",
+          "bbox": {
+            "page": 7,
+            "col": 1,
+            "x": 1400,
+            "y": 695,
+            "w": 175,
+            "h": 320
+          },
+          "width": 175,
+          "height": 320
+        }
+      ]
+    },
+    "D": {
+      "text": "40",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 106,
+    "page_span": [
+      7
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 0,
+        "x": 27,
+        "y": 1633,
+        "w": 1357,
+        "h": -951
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 682,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 749,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 815,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 882,
+          "w": 1345,
+          "h": 66
+        },
+        "E": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 948,
+          "w": 1345,
+          "h": 67
+        }
+      },
+      "images": [
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 695,
+          "w": 175,
+          "h": 320
+        }
+      ]
+    },
+    "source_pages": [
+      7
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1633,
+      "w": 397,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 43 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 43 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "question_id": "enem2020_d2_q093",
+  "stem": {
+    "text": "Questão 93\nCircuito do veículo\nAmperímetro\n0,5 A\nCHO\nCHO\nCHO\nCHO",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q093\\stem_01.webp",
+        "bbox": {
+          "page": 3,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 786,
+          "h": 539
+        },
+        "width": 786,
+        "height": 539
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "D\nBateria\nCircuito do veículo\nAmperímetro\n0,5 A",
+      "images": []
+    },
+    "B": {
+      "text": "E\nBateria\nCircuito do veículo",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q093\\B_01.webp",
+          "bbox": {
+            "page": 3,
+            "col": 0,
+            "x": 144,
+            "y": 770,
+            "w": 341,
+            "h": 671
+          },
+          "width": 341,
+          "height": 671
+        }
+      ]
+    },
+    "C": {
+      "text": "",
+      "images": []
+    },
+    "D": {
+      "text": "A\nD\nBateria\nCircuito do veículo\nAmperímetro\n0,5 A",
+      "images": []
+    },
+    "E": {
+      "text": "B\nE\nBateria\nCircuito do veículo\nC\nBateria\nAmperímetro\n2,5 A",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 93,
+    "page_span": [
+      3
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 3,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 849,
+        "h": 367
+      },
+      "options": {
+        "A": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 570,
+          "w": 849,
+          "h": 346
+        },
+        "B": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 916,
+          "w": 849,
+          "h": 347
+        },
+        "C": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 1263,
+          "w": 849,
+          "h": -693
+        },
+        "D": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 570,
+          "w": 849,
+          "h": 346
+        },
+        "E": {
+          "page": 3,
+          "col": 0,
+          "x": 15,
+          "y": 916,
+          "w": 849,
+          "h": 540
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 786,
+          "h": 539
+        },
+        {
+          "role": "B",
+          "x": 144,
+          "y": 770,
+          "w": 341,
+          "h": 671
+        }
+      ]
+    },
+    "source_pages": [
+      3
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 273,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "incomplete_options: ['C']",
+      "option_C_empty"
+    ]
+  }
+}

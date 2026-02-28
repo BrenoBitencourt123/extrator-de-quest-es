@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q122",
+  "stem": {
+    "text": "Questão 122\ndenominado\nde\ndensidade 1,15 g mL\n−1\napresentados na tabela.\nParasito\nAncylostoma\nAscaris lumbricoides\nAscaris suum\nSchistosoma mansoni\nTaenia saginata\nZERBINI, A. M.\nrampas de escoamento superficial",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 420,
+          "h": 928
+        },
+        "width": 420,
+        "height": 928
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 122,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 482,
+        "h": 720
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 923,
+          "w": 482,
+          "h": 38
+        },
+        "B": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 961,
+          "w": 482,
+          "h": 38
+        },
+        "C": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 999,
+          "w": 482,
+          "h": 38
+        },
+        "D": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1037,
+          "w": 482,
+          "h": 38
+        },
+        "E": {
+          "page": 12,
+          "col": 0,
+          "x": 15,
+          "y": 1075,
+          "w": 482,
+          "h": 62
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 420,
+          "h": 928
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

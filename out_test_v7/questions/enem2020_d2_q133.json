@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q133",
+  "stem": {
+    "text": "Há muitos mitos em relação a como se proteger de\nraios, cobrir espelhos e não pegar em facas, garfos e\noutros objetos metálicos, por exemplo. Mas, de fato, se\nhouver uma tempestade com raios, alguns cuidados são\nimportantes, como evitar ambientes abertos. Um bom\nabrigo para proteção é o interior de um automóvel, desde\nque este não seja conversível.\nRaios nas tempestades de verão\nOLIVEIRA, A.\n. Disponível em:\nhttp://cienciahoje.uol.com.br. Acesso em: 10 dez. 2014 (adaptado).\nQual o motivo físico da proteção fornecida pelos\nautomóveis, conforme citado no texto?\nIsolamento elétrico dos pneus.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Efeito de para-raios da antena.",
+      "images": []
+    },
+    "B": {
+      "text": "Blindagem pela carcaça metálica.",
+      "images": []
+    },
+    "C": {
+      "text": "Escoamento da água pela lataria.",
+      "images": []
+    },
+    "D": {
+      "text": "Aterramento pelo fio terra da bateria.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 133,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 1881,
+        "w": 1357,
+        "h": 749
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2630,
+          "w": 1357,
+          "h": 73
+        },
+        "B": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2703,
+          "w": 1357,
+          "h": 73
+        },
+        "C": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2776,
+          "w": 1357,
+          "h": 73
+        },
+        "D": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2849,
+          "w": 1357,
+          "h": 73
+        },
+        "E": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2922,
+          "w": 1357,
+          "h": 74
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1881,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

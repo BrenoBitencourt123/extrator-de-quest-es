@@ -1,0 +1,152 @@
+{
+  "question_id": "enem2020_d2_q132",
+  "stem": {
+    "text": "Megaespetáculos com queima de grande quantidade\nde fogos de artifício em festas de final de ano são muito\ncomuns no Brasil. Após a queima, grande quantidade\nde material particulado permanece suspensa no ar.\nEntre os resíduos, encontram-se compostos de sódio,\npotássio, bário, cálcio, chumbo, antimônio, cromo, além\nde percloratos e gases, como os dióxidos de nitrogênio\ne enxofre.\nThe Chemistry of Firework Pollution\nBRUNNING, A.\n. Disponível em:\nwww.compoundchem.com. Acesso em: 1 dez. 2017 (adaptado).\nEsses espetáculos promovem riscos ambientais, porque\nas substâncias resultantes da queima de fogos de",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 356,
+          "y": 536,
+          "w": 331,
+          "h": 231
+        },
+        "width": 331,
+        "height": 231
+      },
+      {
+        "path": "assets\\enem2020_d2_q132\\stem_02.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 840,
+          "y": 602,
+          "w": 346,
+          "h": 165
+        },
+        "width": 346,
+        "height": 165
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "artifício são inflamáveis.\nos resíduos produzidos na queima de fogos de",
+      "images": []
+    },
+    "B": {
+      "text": "artifício ainda são explosivos.\no sódio e o potássio são os principais responsáveis",
+      "images": []
+    },
+    "C": {
+      "text": "pela toxicidade do produto da queima.\nos produtos da queima contêm metais pesados e",
+      "images": []
+    },
+    "D": {
+      "text": "gases tóxicos que resultam em poluição atmosférica.\no material particulado gerado se deposita na superfície",
+      "images": []
+    },
+    "E": {
+      "text": "das folhas das plantas impedindo os processos de\nrespiração celular.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 132,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 721
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1077,
+          "w": 1357,
+          "h": 146
+        },
+        "B": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1223,
+          "w": 1357,
+          "h": 146
+        },
+        "C": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1369,
+          "w": 1357,
+          "h": 146
+        },
+        "D": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1515,
+          "w": 1357,
+          "h": 146
+        },
+        "E": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 1661,
+          "w": 1357,
+          "h": 220
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 356,
+          "y": 536,
+          "w": 331,
+          "h": 231
+        },
+        {
+          "role": "stem",
+          "x": 840,
+          "y": 602,
+          "w": 346,
+          "h": 165
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

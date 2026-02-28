@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q098",
+  "stem": {
+    "text": "Em uma usina geradora de energia elétrica, seja\natravés de uma queda-d’água ou através de vapor\nsob pressão, as pás do gerador são postas a girar.\nO movimento relativo de um ímã em relação a um\nconjunto de bobinas produz um fluxo magnético variável\natravés delas, gerando uma diferença de potencial em\nseus terminais. Durante o funcionamento de um dos\ngeradores, o operador da usina percebeu que houve um\naumento inesperado da diferença de potencial elétrico\nnos terminais das bobinas.\nNessa situação, o aumento do módulo da diferença de\npotencial obtida nos terminais das bobinas resulta do\naumento do(a)\nintervalo de tempo em que as bobinas ficam imersas no",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "campo magnético externo, por meio de uma diminuição\nde velocidade no eixo de rotação do gerador.\nfluxo magnético através das bobinas, por meio de",
+      "images": []
+    },
+    "B": {
+      "text": "um aumento em sua área interna exposta ao campo\nmagnético aplicado.\nintensidade do campo magnético no qual as bobinas",
+      "images": []
+    },
+    "C": {
+      "text": "estão imersas, por meio de aplicação de campos\nmagnéticos mais intensos.\nrapidez com que o fluxo magnético varia através das",
+      "images": []
+    },
+    "D": {
+      "text": "bobinas, por meio de um aumento em sua velocidade\nangular.\nresistência interna do condutor que constitui as bobinas,",
+      "images": []
+    },
+    "E": {
+      "text": "por meio de um aumento na espessura dos terminais.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 98,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 1,
+        "x": 1384,
+        "y": 1626,
+        "w": 1345,
+        "h": 1029
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 2655,
+          "w": 1345,
+          "h": 204
+        },
+        "B": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 2859,
+          "w": 1345,
+          "h": 204
+        },
+        "C": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 3063,
+          "w": 1345,
+          "h": 204
+        },
+        "D": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 3267,
+          "w": 1345,
+          "h": 204
+        },
+        "E": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 3471,
+          "w": 1345,
+          "h": 205
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1626,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

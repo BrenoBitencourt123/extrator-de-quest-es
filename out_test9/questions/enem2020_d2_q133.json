@@ -1,0 +1,333 @@
+{
+  "question_id": "enem2020_d2_q133",
+  "stem": {
+    "text": "Questão 133\nHá muitos mitos em relação a como se proteger de\nraios, cobrir espelhos e não pegar em facas, garfos e\noutros objetos metálicos, por exemplo. Mas, de fato, se\nhouver uma tempestade com raios, alguns cuidados são\nimportantes, como evitar ambientes abertos. Um bom\nabrigo para proteção é o interior de um automóvel, desde\nque este não seja conversível.\nOLIVEIRA, A.\nRaios nas tempestades de verão\n. Disponível em:\nhttp://cienciahoje.uol.com.br. Acesso em: 10 dez. 2014 (adaptado).\nQual o motivo físico da proteção fornecida pelos\nautomóveis, conforme citado no texto?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_01.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1366,
+          "y": 1881,
+          "w": 18,
+          "h": 1115
+        },
+        "width": 18,
+        "height": 1115
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_02.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 1888,
+          "w": 447,
+          "h": 127
+        },
+        "width": 447,
+        "height": 127
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_03.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 678,
+          "y": 1961,
+          "w": 170,
+          "h": 63
+        },
+        "width": 170,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_04.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 1097,
+          "y": 1961,
+          "w": 262,
+          "h": 174
+        },
+        "width": 262,
+        "height": 174
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_05.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 594,
+          "y": 1970,
+          "w": 80,
+          "h": 45
+        },
+        "width": 80,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_06.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 895,
+          "y": 1970,
+          "w": 286,
+          "h": 159
+        },
+        "width": 286,
+        "height": 159
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_07.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 145,
+          "y": 2018,
+          "w": 483,
+          "h": 63
+        },
+        "width": 483,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_08.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 684,
+          "y": 2018,
+          "w": 323,
+          "h": 63
+        },
+        "width": 323,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_09.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 144,
+          "y": 2075,
+          "w": 964,
+          "h": 63
+        },
+        "width": 964,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q133\\stem_10.webp",
+        "bbox": {
+          "page": 15,
+          "col": 0,
+          "x": 144,
+          "y": 2084,
+          "w": 1215,
+          "h": 450
+        },
+        "width": 1215,
+        "height": 450
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Isolamento elétrico dos pneus.",
+      "images": []
+    },
+    "B": {
+      "text": "Efeito de para-raios da antena.",
+      "images": []
+    },
+    "C": {
+      "text": "Blindagem pela carcaça metálica.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q133\\C_01.webp",
+          "bbox": {
+            "page": 15,
+            "col": 0,
+            "x": 146,
+            "y": 2623,
+            "w": 62,
+            "h": 355
+          },
+          "width": 62,
+          "height": 355
+        }
+      ]
+    },
+    "D": {
+      "text": "Escoamento da água pela lataria.",
+      "images": []
+    },
+    "E": {
+      "text": "Aterramento pelo fio terra da bateria.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 133,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 0,
+        "x": 27,
+        "y": 1881,
+        "w": 1357,
+        "h": 729
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2610,
+          "w": 1357,
+          "h": 73
+        },
+        "B": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2683,
+          "w": 1357,
+          "h": 73
+        },
+        "C": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2756,
+          "w": 1357,
+          "h": 73
+        },
+        "D": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2829,
+          "w": 1357,
+          "h": 73
+        },
+        "E": {
+          "page": 15,
+          "col": 0,
+          "x": 27,
+          "y": 2902,
+          "w": 1357,
+          "h": 94
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 1881,
+          "w": 18,
+          "h": 1115
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 1888,
+          "w": 447,
+          "h": 127
+        },
+        {
+          "role": "stem",
+          "x": 678,
+          "y": 1961,
+          "w": 170,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1097,
+          "y": 1961,
+          "w": 262,
+          "h": 174
+        },
+        {
+          "role": "stem",
+          "x": 594,
+          "y": 1970,
+          "w": 80,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 895,
+          "y": 1970,
+          "w": 286,
+          "h": 159
+        },
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 2018,
+          "w": 483,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 684,
+          "y": 2018,
+          "w": 323,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2075,
+          "w": 964,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 2084,
+          "w": 1215,
+          "h": 450
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 2623,
+          "w": 62,
+          "h": 355
+        }
+      ]
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1881,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

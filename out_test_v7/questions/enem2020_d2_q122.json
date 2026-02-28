@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q122",
+  "stem": {
+    "text": "O exame parasitológico de fezes é utilizado para\ndetectar ovos de parasitos. Um dos métodos utilizados,\ndenominado\nde\ncentrífugo-flutuação,\nconsidera\na\ndensidade dos ovos em relação a uma solução de\n. Assim, ovos que flutuam na\ndensidade 1,15 g mL\n−1\nsuperfície dessa solução são detectados. Os dados\nde densidade dos ovos de alguns parasitos estão\napresentados na tabela.\nParasito\nDensidade (g mL\n)\n1\n-\n1,06\nAncylostoma\n1,11\nAscaris lumbricoides\n1,13\nAscaris suum\n1,18\nSchistosoma mansoni\n1,30\nTaenia saginata\nIdentificação e análise de viabilidade de ovos de helmintos em um\nZERBINI, A. M.\nsistema de tratamento de esgotos domésticos constituídos de reatores anaeróbios e\nrampas de escoamento superficial\n. Belo Horizonte: Prosab, 2001 (adaptado).\nConsiderando-se a densidade dos ovos e da solução, ovos\nde quais parasitos podem ser detectados por esse método?\nA. lumbricoides, A. suum e S. mansoni.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q122\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 0,
+          "x": 142,
+          "y": 893,
+          "w": 1217,
+          "h": 463
+        },
+        "width": 1217,
+        "height": 463
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "S. mansoni, T. saginata e Ancylostoma.",
+      "images": []
+    },
+    "B": {
+      "text": "Ancylostoma, A. lumbricoides e A. suum.",
+      "images": []
+    },
+    "C": {
+      "text": "T. saginata, S. mansoni e A. lumbricoides.",
+      "images": []
+    },
+    "D": {
+      "text": "A. lumbricoides, A. suum e T. saginata.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 122,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 1294
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1650,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1717,
+          "w": 1357,
+          "h": 66
+        },
+        "C": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1783,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1850,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 12,
+          "col": 0,
+          "x": 27,
+          "y": 1917,
+          "w": 1357,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 142,
+          "y": 893,
+          "w": 1217,
+          "h": 463
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

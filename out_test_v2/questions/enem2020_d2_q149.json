@@ -1,0 +1,356 @@
+{
+  "question_id": "enem2020_d2_q149",
+  "stem": {
+    "text": "A Lei de Zipf, batizada com o nome do linguista\namericano George Zipf, é uma lei empírica que\nrelaciona a frequência (\n)  de uma palavra em um\nf\ndado texto com o seu ranking (\n). Ela é dada por\nr\nA\n.\nf\n=\nB\nr\nO ranking da palavra é a sua posição ao ordenar as\npalavras por ordem de frequência. Ou seja,\n= 1 para a\nr\npalavra mais frequente,\n= 2 para a segunda palavra mais\nr\nfrequente e assim sucessivamente.\ne\nsão constantes\nA\nB\npositivas.\nDiponível em: http://klein.sbm.org.br. Acesso em: 12 ago. 2020 (adatpado).\nCom base nos valores de\n= log (\n) e\n= log (\n) , é\nX\nr\nY\nf\npossível estimar valores para\ne\n.\nA\nB\nNo caso hipotético em que a lei é verificada exatamente,\na relação entre\ne\né\nY\nX\ng\no\nl\nA\nX\nB\nY\n−\n=",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_01.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1366,
+          "y": 1886,
+          "w": 18,
+          "h": 1692
+        },
+        "width": 18,
+        "height": 1692
+      },
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_02.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 144,
+          "y": 1893,
+          "w": 777,
+          "h": 224
+        },
+        "width": 777,
+        "height": 224
+      },
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_03.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 869,
+          "y": 1894,
+          "w": 490,
+          "h": 223
+        },
+        "width": 490,
+        "height": 223
+      },
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_04.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 587,
+          "y": 2063,
+          "w": 91,
+          "h": 45
+        },
+        "width": 91,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_05.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 1276,
+          "y": 2063,
+          "w": 85,
+          "h": 54
+        },
+        "width": 85,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_06.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 620,
+          "y": 2118,
+          "w": 154,
+          "h": 124
+        },
+        "width": 154,
+        "height": 124
+      },
+      {
+        "path": "assets\\enem2020_d2_q149\\stem_07.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 143,
+          "y": 2257,
+          "w": 1216,
+          "h": 557
+        },
+        "width": 1216,
+        "height": 557
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "l\ng\no\nA\nY\n=",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q149\\A_01.webp",
+          "bbox": {
+            "page": 20,
+            "col": 0,
+            "x": 146,
+            "y": 2847,
+            "w": 472,
+            "h": 67
+          },
+          "width": 472,
+          "height": 67
+        },
+        {
+          "path": "assets\\enem2020_d2_q149\\A_02.webp",
+          "bbox": {
+            "page": 20,
+            "col": 0,
+            "x": 146,
+            "y": 2949,
+            "w": 409,
+            "h": 138
+          },
+          "width": 409,
+          "height": 138
+        }
+      ]
+    },
+    "B": {
+      "text": "l\ng\no\nX\nB\n+\ng\no\nl\nA\nY\nX\n=\n−",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q149\\B_01.webp",
+          "bbox": {
+            "page": 20,
+            "col": 0,
+            "x": 146,
+            "y": 3120,
+            "w": 408,
+            "h": 127
+          },
+          "width": 408,
+          "height": 127
+        }
+      ]
+    },
+    "C": {
+      "text": "B\ng\no\nl\nA\nY\n=",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q149\\C_01.webp",
+          "bbox": {
+            "page": 20,
+            "col": 0,
+            "x": 146,
+            "y": 3283,
+            "w": 321,
+            "h": 119
+          },
+          "width": 321,
+          "height": 119
+        }
+      ]
+    },
+    "D": {
+      "text": "B\nX\nl\ng\no\nA\nY\n=",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q149\\D_01.webp",
+          "bbox": {
+            "page": 20,
+            "col": 0,
+            "x": 146,
+            "y": 3448,
+            "w": 326,
+            "h": 125
+          },
+          "width": 326,
+          "height": 125
+        }
+      ]
+    },
+    "E": {
+      "text": "B\nX",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 149,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 0,
+        "x": 27,
+        "y": 1886,
+        "w": 1357,
+        "h": 1023
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 2854,
+          "w": 1357,
+          "h": 193
+        },
+        "B": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 2996,
+          "w": 1357,
+          "h": 222
+        },
+        "C": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 3165,
+          "w": 1357,
+          "h": 209
+        },
+        "D": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 3321,
+          "w": 1357,
+          "h": 224
+        },
+        "E": {
+          "page": 20,
+          "col": 0,
+          "x": 27,
+          "y": 3490,
+          "w": 1357,
+          "h": 88
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 1886,
+          "w": 18,
+          "h": 1692
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1893,
+          "w": 777,
+          "h": 224
+        },
+        {
+          "role": "stem",
+          "x": 869,
+          "y": 1894,
+          "w": 490,
+          "h": 223
+        },
+        {
+          "role": "stem",
+          "x": 587,
+          "y": 2063,
+          "w": 91,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 1276,
+          "y": 2063,
+          "w": 85,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 620,
+          "y": 2118,
+          "w": 154,
+          "h": 124
+        },
+        {
+          "role": "stem",
+          "x": 143,
+          "y": 2257,
+          "w": 1216,
+          "h": 557
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 2847,
+          "w": 472,
+          "h": 67
+        },
+        {
+          "role": "A",
+          "x": 146,
+          "y": 2949,
+          "w": 409,
+          "h": 138
+        },
+        {
+          "role": "B",
+          "x": 146,
+          "y": 3120,
+          "w": 408,
+          "h": 127
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 3283,
+          "w": 321,
+          "h": 119
+        },
+        {
+          "role": "D",
+          "x": 146,
+          "y": 3448,
+          "w": 326,
+          "h": 125
+        }
+      ]
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1830,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

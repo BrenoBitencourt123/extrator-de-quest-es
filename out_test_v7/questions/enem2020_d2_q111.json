@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q111",
+  "stem": {
+    "text": "Os fones de ouvido  tradicionais transmitem a música\ndiretamente para os nossos ouvidos. Já os modelos\ndotados de tecnologia redutora de ruído — Cancelamento\nde Ruído (CR) —  além de transmitirem música, também\nreduzem todo ruído inconsistente à nossa volta, como\no barulho de turbinas de avião e aspiradores de pó. Os\nfones de ouvido CR não reduzem realmente barulhos\nirregulares como discursos e choros de bebês. Mesmo\nassim, a supressão do ronco das turbinas do avião\ncontribui para reduzir a “fadiga de ruído”, um cansaço\npersistente provocado pela exposição a um barulho alto\npor horas a fio. Esses aparelhos também permitem que\nnós ouçamos músicas ou assistamos a vídeos no trem ou\nno avião a um volume muito menor (e mais seguro).\nDisponível em: http://tecnologia.uol.com.br. Acesso em: 21 abr. 2015 (adaptado).\nA tecnologia redutora de ruído CR utilizada na produção\nde fones de ouvido baseia-se em qual fenômeno\nondulatório?\nAbsorção.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Interferência.",
+      "images": []
+    },
+    "B": {
+      "text": "Polarização.",
+      "images": []
+    },
+    "C": {
+      "text": "Reflexão.",
+      "images": []
+    },
+    "D": {
+      "text": "Difração.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 111,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 1234
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 1590,
+          "w": 1345,
+          "h": 63
+        },
+        "B": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 1653,
+          "w": 1345,
+          "h": 63
+        },
+        "C": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 1716,
+          "w": 1345,
+          "h": 63
+        },
+        "D": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 1779,
+          "w": 1345,
+          "h": 64
+        },
+        "E": {
+          "page": 8,
+          "col": 1,
+          "x": 1384,
+          "y": 1843,
+          "w": 1345,
+          "h": 87
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 391,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

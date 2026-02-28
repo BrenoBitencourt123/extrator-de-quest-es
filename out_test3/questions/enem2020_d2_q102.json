@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q102",
+  "stem": {
+    "text": "Questão 102\nEtapa\nPreparação da\nmatéria-prima\nExtração do\nóleo bruto",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q102\\stem_01.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 429,
+          "h": 782
+        },
+        "width": 429,
+        "height": 782
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Trituração.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "Cozimento.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "Prensagem.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "Extração.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "Destilação.\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 102,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 491,
+        "h": 524
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 727,
+          "w": 491,
+          "h": 50
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 777,
+          "w": 491,
+          "h": 50
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 827,
+          "w": 491,
+          "h": 50
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 877,
+          "w": 491,
+          "h": 50
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 15,
+          "y": 927,
+          "w": 491,
+          "h": 63
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 429,
+          "h": 782
+        }
+      ]
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 289,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

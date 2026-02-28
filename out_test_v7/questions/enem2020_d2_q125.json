@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q125",
+  "stem": {
+    "text": "Uma população encontra-se em equilíbrio genético\nquanto ao sistema ABO, em que 25% dos indivíduos\npertencem ao grupo O e 16%, ao grupo A homozigotos.\n; q = frequência\nConsiderando que: p = frequência de I\nA\nde I\n; e r = frequência de i, espera-se encontrar:\nB\nGrupo\nGenótipos\nFrequências\nI\ne I\ni\np\n+ 2pr\nA\nI\nA\nA\nA\n2\nI\ne I\ni\nq\n+ 2qr\nB\nI\nB\nB\nB\n2\nI\n2pq\nAB\nI\nA\nB\nO\nii\nr\n2\nA porcentagem de doadores compatíveis para alguém do\ngrupo B nessa população deve ser de\n11%.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q125\\stem_01.webp",
+        "bbox": {
+          "page": 12,
+          "col": 1,
+          "x": 1436,
+          "y": 1904,
+          "w": 1139,
+          "h": 399
+        },
+        "width": 1139,
+        "height": 399
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "19%.",
+      "images": []
+    },
+    "B": {
+      "text": "26%.",
+      "images": []
+    },
+    "C": {
+      "text": "36%.",
+      "images": []
+    },
+    "D": {
+      "text": "60%.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 125,
+    "page_span": [
+      12
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 12,
+        "col": 1,
+        "x": 1384,
+        "y": 1529,
+        "w": 1345,
+        "h": 939
+      },
+      "options": {
+        "A": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 2468,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 2535,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 2601,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 2668,
+          "w": 1345,
+          "h": 67
+        },
+        "E": {
+          "page": 12,
+          "col": 1,
+          "x": 1384,
+          "y": 2735,
+          "w": 1345,
+          "h": 941
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1436,
+          "y": 1904,
+          "w": 1139,
+          "h": 399
+        }
+      ]
+    },
+    "source_pages": [
+      12
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1529,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

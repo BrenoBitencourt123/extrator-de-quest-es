@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q127",
+  "stem": {
+    "text": "Questão 127\nvida curto.\nBLUM, C. T.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q127\\stem_01.webp",
+        "bbox": {
+          "page": 13,
+          "col": 0,
+          "x": 78,
+          "y": 945,
+          "w": 406,
+          "h": 666
+        },
+        "width": 406,
+        "height": 666
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "estabilização da umidade.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "elevação de temperatura.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "liberação de oxigênio.\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 127,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 15,
+        "y": 943,
+        "w": 469,
+        "h": 447
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 1390,
+          "w": 469,
+          "h": 42
+        },
+        "B": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 1432,
+          "w": 469,
+          "h": 42
+        },
+        "C": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 1474,
+          "w": 469,
+          "h": 41
+        },
+        "D": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 1515,
+          "w": 469,
+          "h": 42
+        },
+        "E": {
+          "page": 13,
+          "col": 0,
+          "x": 15,
+          "y": 1557,
+          "w": 469,
+          "h": 54
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 945,
+          "w": 406,
+          "h": 666
+        }
+      ]
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 943,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

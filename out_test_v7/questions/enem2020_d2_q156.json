@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q156",
+  "stem": {
+    "text": "O gerente de uma loja de cosméticos colocou à venda\ncinco diferentes tipos de perfume, tendo em estoque na\nloja as mesmas quantidades de cada um deles. O setor\nde controle de estoque encaminhou ao gerente registros\ngráficos descrevendo os preços unitários de cada\nperfume, em real, e a quantidade vendida de cada um\ndeles, em percentual, ocorrida no mês de novembro.\nPreço do perfume por unidade (R$)\n200\n170\n150\n100\n80\nPerfume I\nPerfume II\nPerfume III\nPerfume IV\nPerfume V\nPorcentagem da quantidade vendida de\ncada perfume\nPerfume I\n13%\nPerfume II\nPerfume V\n10%\n32%\nPerfume III\n16%\nPerfume IV\n29%\nDados a chegada do final de ano e o aumento das\nvendas, a gerência pretende aumentar a quantidade\nestocada do perfume do tipo que gerou a maior\narrecadação em espécie, em real, no mês de novembro.\nNessas condições, qual o tipo de perfume que deverá ter\nmaior reposição no estoque?\nI",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q156\\stem_01.webp",
+        "bbox": {
+          "page": 22,
+          "col": 1,
+          "x": 1422,
+          "y": 1019,
+          "w": 1170,
+          "h": 648
+        },
+        "width": 1170,
+        "height": 648
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "II",
+      "images": []
+    },
+    "B": {
+      "text": "III",
+      "images": []
+    },
+    "C": {
+      "text": "IV",
+      "images": []
+    },
+    "D": {
+      "text": "V",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 156,
+    "page_span": [
+      22
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 22,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 2843
+      },
+      "options": {
+        "A": {
+          "page": 22,
+          "col": 1,
+          "x": 1384,
+          "y": 3199,
+          "w": 1345,
+          "h": 87
+        },
+        "B": {
+          "page": 22,
+          "col": 1,
+          "x": 1384,
+          "y": 3286,
+          "w": 1345,
+          "h": 88
+        },
+        "C": {
+          "page": 22,
+          "col": 1,
+          "x": 1384,
+          "y": 3374,
+          "w": 1345,
+          "h": 87
+        },
+        "D": {
+          "page": 22,
+          "col": 1,
+          "x": 1384,
+          "y": 3461,
+          "w": 1345,
+          "h": 88
+        },
+        "E": {
+          "page": 22,
+          "col": 1,
+          "x": 1384,
+          "y": 3549,
+          "w": 1345,
+          "h": 127
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1422,
+          "y": 1019,
+          "w": 1170,
+          "h": 648
+        }
+      ]
+    },
+    "source_pages": [
+      22
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

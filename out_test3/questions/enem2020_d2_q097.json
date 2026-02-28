@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q097",
+  "stem": {
+    "text": "Questão 97\nGrandes reservatórios de óleo leve de melhor\nqualidade e que produz petróleo mais fino foram\ndescobertos\nno\nlitoral\nbrasileiro\nnuma\ncamada\ndenominada pré-sal, formada há 150 milhões de anos.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "utilização desse recurso energético acarreta para o\nambiente um desequilíbrio no ciclo do\nnitrogênio,\ndevido\nà\nnitrificação\nambiental\nA\ntransformando amônia em nitrito.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q097\\A_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 478,
+            "y": 204,
+            "w": 1020,
+            "h": 725
+          },
+          "width": 1020,
+          "height": 725
+        }
+      ]
+    },
+    "B": {
+      "text": "nitrogênio, devido ao aumento dos compostos\nB\nnitrogenados no ambiente terrestre.",
+      "images": []
+    },
+    "C": {
+      "text": "carbono, devido ao aumento dos carbonatos\nC\ndissolvidos no ambiente marinho.",
+      "images": []
+    },
+    "D": {
+      "text": "carbono, devido à liberação das cadeias carbônicas\nD\naprisionadas abaixo dos sedimentos.",
+      "images": []
+    },
+    "E": {
+      "text": "fósforo, devido à liberação dos fosfatos acumulados\nE\nno ambiente marinho.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 97,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 1,
+        "x": 478,
+        "y": 203,
+        "w": 1082,
+        "h": 180
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 383,
+          "w": 1082,
+          "h": 192
+        },
+        "B": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 575,
+          "w": 1082,
+          "h": 83
+        },
+        "C": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 658,
+          "w": 1082,
+          "h": 84
+        },
+        "D": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 742,
+          "w": 1082,
+          "h": 83
+        },
+        "E": {
+          "page": 4,
+          "col": 1,
+          "x": 478,
+          "y": 825,
+          "w": 1082,
+          "h": 104
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 478,
+          "y": 204,
+          "w": 1020,
+          "h": 725
+        }
+      ]
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 211,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

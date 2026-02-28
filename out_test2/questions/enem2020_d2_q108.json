@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q108",
+  "stem": {
+    "text": "Questão 108\nBORTOLINI, K.\net al\ncelulose?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q108\\stem_01.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 405,
+          "h": 793
+        },
+        "width": 405,
+        "height": 793
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "secreções gástricas.",
+      "images": []
+    },
+    "D": {
+      "text": "amilases salivares.",
+      "images": []
+    },
+    "E": {
+      "text": "biliares sobre o revestimento.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 108,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 468,
+        "h": 494
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 697,
+          "w": 468,
+          "h": 38
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 735,
+          "w": 468,
+          "h": 38
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 773,
+          "w": 468,
+          "h": 76
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 849,
+          "w": 468,
+          "h": 76
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 15,
+          "y": 925,
+          "w": 468,
+          "h": 73
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 405,
+          "h": 793
+        }
+      ]
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

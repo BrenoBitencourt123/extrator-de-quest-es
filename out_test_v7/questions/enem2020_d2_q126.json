@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q126",
+  "stem": {
+    "text": "Embora a energia nuclear possa ser utilizada\npara fins pacíficos, recentes conflitos geopolíticos\ntêm trazido preocupações em várias partes do\nplaneta e estimulado discussões visando o combate\nao uso de armas de destruição em massa. Além do\npotencial destrutivo da bomba atômica, uma grande\npreocupação associada ao emprego desse artefato\nbélico é a poeira radioativa deixada após a bomba\nser detonada.\nQual é o processo envolvido na detonação dessa bomba?\nFissão nuclear do urânio, provocada por nêutrons.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "Fusão nuclear do hidrogênio, provocada por",
+      "images": []
+    },
+    "B": {
+      "text": "prótons.\nDesintegração nuclear do plutônio, provocada por",
+      "images": []
+    },
+    "C": {
+      "text": "elétrons.\nAssociação em cadeia de chumbo, provocada por",
+      "images": []
+    },
+    "D": {
+      "text": "pósitrons.\nDecaimento radioativo do carbono, provocado por",
+      "images": []
+    },
+    "E": {
+      "text": "partículas beta.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 126,
+    "page_span": [
+      13
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 13,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 702
+      },
+      "options": {
+        "A": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 1058,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 1125,
+          "w": 1357,
+          "h": 133
+        },
+        "C": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 1258,
+          "w": 1357,
+          "h": 133
+        },
+        "D": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 1391,
+          "w": 1357,
+          "h": 133
+        },
+        "E": {
+          "page": 13,
+          "col": 0,
+          "x": 27,
+          "y": 1524,
+          "w": 1357,
+          "h": 127
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      13
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

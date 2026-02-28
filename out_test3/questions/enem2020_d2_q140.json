@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q140",
+  "stem": {
+    "text": "Questão 140\nO proprietário de um apartamento decidiu instalar\nporcelanato no piso da sala. Essa sala tem formato\nretangular com 3,2 m de largura e 3,6 m de comprimento.\nAs peças do porcelanato têm formato de um quadrado\ncom lado medindo 80 cm. Esse porcelanato é vendido em\ndois tipos de caixas, com os preços indicados a seguir.\n•\nCaixas do tipo A: 4 unidades de piso, R$ 35,00;\n•\nCaixas do tipo B: 3 unidades de piso, R$ 27,00.\nNa instalação do porcelanato, as peças podem ser\nrecortadas e devem ser assentadas sem espaçamento\nentre elas, aproveitando-se ao máximo os recortes\nfeitos.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q140\\stem_01.webp",
+        "bbox": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 204,
+          "w": 1018,
+          "h": 911
+        },
+        "width": 1018,
+        "height": 911
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "compra que atende às necessidades do proprietário,\nproporciona a menor sobra de pisos e resulta no menor\npreço é\n5 caixas do tipo A.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "1 caixa do tipo A e 4 caixas do tipo B.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "3 caixas do tipo A e 2 caixas do tipo B.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "5 caixas do tipo A e 1 caixa do tipo B.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "6 caixas do tipo B.\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 140,
+    "page_span": [
+      17
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 17,
+        "col": 1,
+        "x": 480,
+        "y": 203,
+        "w": 1080,
+        "h": 510
+      },
+      "options": {
+        "A": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 713,
+          "w": 1080,
+          "h": 184
+        },
+        "B": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 897,
+          "w": 1080,
+          "h": 49
+        },
+        "C": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 946,
+          "w": 1080,
+          "h": 50
+        },
+        "D": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 996,
+          "w": 1080,
+          "h": 49
+        },
+        "E": {
+          "page": 17,
+          "col": 1,
+          "x": 480,
+          "y": 1045,
+          "w": 1080,
+          "h": 70
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 480,
+          "y": 204,
+          "w": 1018,
+          "h": 911
+        }
+      ]
+    },
+    "source_pages": [
+      17
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q180",
+  "stem": {
+    "text": "Questão 180\nCom o objetivo de contratar uma empresa responsável\npelo serviço de atendimento ao público, os executivos\nde uma agência bancária realizaram uma pesquisa de\nsatisfação envolvendo cinco empresas especializadas\nnesse segmento. Os procedimentos analisados (com\npesos que medem sua importância para a agência) e\nas respectivas notas que cada empresa recebeu estão\norganizados no quadro.\nNotas da empresa\nProcedimento\nPeso\nX\nY\nZ\nW\nT\nRapidez no\n3\n5\n1\n4\n3\n4\natendimento\nClareza nas\ninformações\n5\n1\n4\n3\n3\n2\npassadas aos\nclientes\nCortesia no\n2\n2\n2\n2\n3\n4\natendimento\n.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q180\\stem_01.webp",
+        "bbox": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 993,
+          "w": 984,
+          "h": 1108
+        },
+        "width": 984,
+        "height": 1108
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "agência bancária contratará a empresa com a maior\nmédia ponderada das notas obtidas nos procedimentos\nanalisados.\nApós a análise dos resultados da pesquisa de satisfação,\nos executivos da agência bancária contrataram a empresa\nX.\nA\nY.",
+      "images": []
+    },
+    "B": {
+      "text": "Z.",
+      "images": []
+    },
+    "C": {
+      "text": "W.",
+      "images": []
+    },
+    "D": {
+      "text": "T.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 180,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 1,
+        "x": 515,
+        "y": 993,
+        "w": 1045,
+        "h": 692
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 1685,
+          "w": 1045,
+          "h": 228
+        },
+        "B": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 1913,
+          "w": 1045,
+          "h": 38
+        },
+        "C": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 1951,
+          "w": 1045,
+          "h": 38
+        },
+        "D": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 1989,
+          "w": 1045,
+          "h": 38
+        },
+        "E": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 2027,
+          "w": 1045,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 515,
+          "y": 993,
+          "w": 984,
+          "h": 1108
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 993,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

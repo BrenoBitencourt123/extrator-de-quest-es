@@ -1,0 +1,233 @@
+{
+  "question_id": "enem2020_d2_q121",
+  "stem": {
+    "text": "Em uma aula sobre metabolismo energético,\nfoi apresentado um experimento clássico realizado\npor Engelmann. Um recipiente contendo bactérias\naeróbias e uma alga verde filamentosa foi submetido\nà iluminação de uma fonte de luz, representada\npelo microespectro. Após a explicação, um aluno\nesquematizou na lousa o resultado do referido\nexperimento.\nBactérias aeróbias\nFilamento de alga verde\nVermelho\nAmarelo\nVioleta\nVerde\nAzul\nAnil\nMicroespectro\nConsiderando a figura, a faixa do microespectro em que a\nalga possui maior taxa de realização fotossintética é a do:\nAnil.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_01.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1482,
+          "y": 1905,
+          "w": 86,
+          "h": 53
+        },
+        "width": 86,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_02.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1592,
+          "y": 1905,
+          "w": 1018,
+          "h": 63
+        },
+        "width": 1018,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_03.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1397,
+          "y": 1971,
+          "w": 378,
+          "h": 64
+        },
+        "width": 378,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_04.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1398,
+          "y": 1972,
+          "w": 1215,
+          "h": 462
+        },
+        "width": 1215,
+        "height": 462
+      },
+      {
+        "path": "assets\\enem2020_d2_q121\\stem_05.webp",
+        "bbox": {
+          "page": 11,
+          "col": 1,
+          "x": 1426,
+          "y": 2476,
+          "w": 1129,
+          "h": 582
+        },
+        "width": 1129,
+        "height": 582
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Verde.",
+      "images": []
+    },
+    "B": {
+      "text": "Violeta.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q121\\B_01.webp",
+          "bbox": {
+            "page": 11,
+            "col": 1,
+            "x": 1400,
+            "y": 3221,
+            "w": 308,
+            "h": 373
+          },
+          "width": 308,
+          "height": 373
+        }
+      ]
+    },
+    "C": {
+      "text": "Amarelo.",
+      "images": []
+    },
+    "D": {
+      "text": "Vermelho.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 121,
+    "page_span": [
+      11
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 11,
+        "col": 1,
+        "x": 1384,
+        "y": 1897,
+        "w": 1345,
+        "h": 1386
+      },
+      "options": {
+        "A": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3228,
+          "w": 1345,
+          "h": 133
+        },
+        "B": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3306,
+          "w": 1345,
+          "h": 133
+        },
+        "C": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3384,
+          "w": 1345,
+          "h": 132
+        },
+        "D": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3461,
+          "w": 1345,
+          "h": 133
+        },
+        "E": {
+          "page": 11,
+          "col": 1,
+          "x": 1384,
+          "y": 3539,
+          "w": 1345,
+          "h": 49
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1482,
+          "y": 1905,
+          "w": 86,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1592,
+          "y": 1905,
+          "w": 1018,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1397,
+          "y": 1971,
+          "w": 378,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 1972,
+          "w": 1215,
+          "h": 462
+        },
+        {
+          "role": "stem",
+          "x": 1426,
+          "y": 2476,
+          "w": 1129,
+          "h": 582
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 3221,
+          "w": 308,
+          "h": 373
+        }
+      ]
+    },
+    "source_pages": [
+      11
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1815,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

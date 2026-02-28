@@ -1,0 +1,293 @@
+{
+  "question_id": "enem2020_d2_q130",
+  "stem": {
+    "text": "Questão 130\ne a afere em cada recipiente.\nIncidência de luz\nsolar\nPRISMA\nCaixa isolada e\nopaca\nLuz\nsolar\ndecomposta\nVioleta\nVermelho\nEspectro\nvisível\nA\nB\nC\nD\nE\nRecipientes\nEm qual dos recipientes a água terá maior temperatura ao final do experimento?",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_01.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        "width": 304,
+        "height": 59
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_02.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 506,
+          "y": 545,
+          "w": 78,
+          "h": 45
+        },
+        "width": 78,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_03.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 229,
+          "y": 711,
+          "w": 596,
+          "h": 64
+        },
+        "width": 596,
+        "height": 64
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_04.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 1123,
+          "y": 712,
+          "w": 217,
+          "h": 54
+        },
+        "width": 217,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_05.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 1790,
+          "y": 712,
+          "w": 270,
+          "h": 63
+        },
+        "width": 270,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_06.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 1344,
+          "y": 713,
+          "w": 166,
+          "h": 53
+        },
+        "width": 166,
+        "height": 53
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_07.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 1041,
+          "y": 721,
+          "w": 78,
+          "h": 45
+        },
+        "width": 78,
+        "height": 45
+      },
+      {
+        "path": "assets\\enem2020_d2_q130\\stem_08.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 887,
+          "y": 1023,
+          "w": 983,
+          "h": 1261
+        },
+        "width": 983,
+        "height": 1261
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q130\\C_01.webp",
+          "bbox": {
+            "page": 14,
+            "col": 0,
+            "x": 146,
+            "y": 2431,
+            "w": 130,
+            "h": 316
+          },
+          "width": 130,
+          "height": 316
+        }
+      ]
+    },
+    "D": {
+      "text": "D",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 130,
+    "page_span": [
+      14
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 14,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 2039,
+        "h": 2062
+      },
+      "options": {
+        "A": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2418,
+          "w": 2039,
+          "h": 66
+        },
+        "B": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2484,
+          "w": 2039,
+          "h": 65
+        },
+        "C": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2549,
+          "w": 2039,
+          "h": 66
+        },
+        "D": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2615,
+          "w": 2039,
+          "h": 66
+        },
+        "E": {
+          "page": 14,
+          "col": 0,
+          "x": 27,
+          "y": 2681,
+          "w": 2039,
+          "h": 66
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 304,
+          "h": 59
+        },
+        {
+          "role": "stem",
+          "x": 506,
+          "y": 545,
+          "w": 78,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 229,
+          "y": 711,
+          "w": 596,
+          "h": 64
+        },
+        {
+          "role": "stem",
+          "x": 1123,
+          "y": 712,
+          "w": 217,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 1790,
+          "y": 712,
+          "w": 270,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1344,
+          "y": 713,
+          "w": 166,
+          "h": 53
+        },
+        {
+          "role": "stem",
+          "x": 1041,
+          "y": 721,
+          "w": 78,
+          "h": 45
+        },
+        {
+          "role": "stem",
+          "x": 887,
+          "y": 1023,
+          "w": 983,
+          "h": 1261
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 2431,
+          "w": 130,
+          "h": 316
+        }
+      ]
+    },
+    "source_pages": [
+      14
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

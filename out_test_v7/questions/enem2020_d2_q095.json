@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q095",
+  "stem": {
+    "text": "A fragmentação dos hábitats é caracterizada pela\nformação de ilhas da paisagem original, circundadas\npor áreas transformadas. Esse tipo de interferência no\nambiente ameaça a biodiversidade. Imagine que uma\npopulação de onças foi isolada em uma mata pequena.\nElas se extinguiriam mesmo sem terem sido abatidas.\nDiversos componentes da ilha de hábitat, como o\ntamanho, a heterogeneidade, o seu entorno, a sua\nconectividade e o efeito de borda são determinantes para\na persistência ou não das espécies originais.\nUma medida que auxilia na conservação da biodiversidade\nnas ilhas mencionadas no texto compreende a\nformação de micro-hábitats.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "ampliação do efeito de borda.",
+      "images": []
+    },
+    "B": {
+      "text": "construção de corredores ecológicos.",
+      "images": []
+    },
+    "C": {
+      "text": "promoção da sucessão ecológica.",
+      "images": []
+    },
+    "D": {
+      "text": "introdução de novas espécies de animais e vegetais.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 95,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1357,
+        "h": 822
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1178,
+          "w": 1357,
+          "h": 72
+        },
+        "B": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1250,
+          "w": 1357,
+          "h": 72
+        },
+        "C": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1322,
+          "w": 1357,
+          "h": 72
+        },
+        "D": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1394,
+          "w": 1357,
+          "h": 72
+        },
+        "E": {
+          "page": 4,
+          "col": 0,
+          "x": 27,
+          "y": 1466,
+          "w": 1357,
+          "h": 61
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

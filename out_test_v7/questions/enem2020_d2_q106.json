@@ -1,0 +1,133 @@
+{
+  "question_id": "enem2020_d2_q106",
+  "stem": {
+    "text": "Um mergulhador fi ca preso ao explorar uma caverna\nno oceano. Dentro da caverna formou-se um bolsão de\nar, como mostrado na fi gura, onde o mergulhador se\nabrigou.\nDurante o resgate, para evitar danos a seu\norganismo, foi necessário que o mergulhador passasse\npor um processo de descompressão antes de retornar\nà superfície para que seu corpo fi casse novamente sob\npressão atmosférica. O gráfi co mostra a relação entre\nos tempos de descompressão recomendados para\nindivíduos nessa situação e a variação de pressão.\ndescompressão  (min)\n100\n80\nTempo de\n60\n40\n20\n100\n200\n300\n400\n500\n600\n700\nVariação de pressão (kPa)\nConsidere que a aceleração da gravidade seja\nigual a 10 m s\ne que a densidade da água seja de\n−2\nρ = 1 000 kg m\n.\n−3\nEm minutos, qual é o tempo de descompressão a que o\nmergulhador deverá ser submetido?\n100",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q106\\stem_01.webp",
+        "bbox": {
+          "page": 7,
+          "col": 0,
+          "x": 287,
+          "y": 3080,
+          "w": 972,
+          "h": 433
+        },
+        "width": 972,
+        "height": 433
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "80",
+      "images": []
+    },
+    "B": {
+      "text": "60",
+      "images": []
+    },
+    "C": {
+      "text": "40",
+      "images": []
+    },
+    "D": {
+      "text": "20",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 106,
+    "page_span": [
+      7
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 7,
+        "col": 0,
+        "x": 27,
+        "y": 1633,
+        "w": 1357,
+        "h": 2043
+      },
+      "options": {
+        "A": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 702,
+          "w": 1345,
+          "h": 67
+        },
+        "B": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 769,
+          "w": 1345,
+          "h": 66
+        },
+        "C": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 835,
+          "w": 1345,
+          "h": 67
+        },
+        "D": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 902,
+          "w": 1345,
+          "h": 66
+        },
+        "E": {
+          "page": 7,
+          "col": 1,
+          "x": 1384,
+          "y": 968,
+          "w": 1345,
+          "h": 47
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 287,
+          "y": 3080,
+          "w": 972,
+          "h": 433
+        }
+      ]
+    },
+    "source_pages": [
+      7
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1633,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "question_id": "enem2020_d2_q175",
+  "stem": {
+    "text": "Questão 175\nR$\n55\n50\n45\n40\n35\n30\n25\n20\n15\n10\n5\n0\nR$\n40\n35\n30\n25\n20\n15",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q175\\stem_01.webp",
+        "bbox": {
+          "page": 29,
+          "col": 0,
+          "x": 78,
+          "y": 205,
+          "w": 485,
+          "h": 497
+        },
+        "width": 485,
+        "height": 497
+      },
+      {
+        "path": "assets\\enem2020_d2_q175\\stem_02.webp",
+        "bbox": {
+          "page": 29,
+          "col": 0,
+          "x": 79,
+          "y": 740,
+          "w": 484,
+          "h": 451
+        },
+        "width": 484,
+        "height": 451
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "10\n5\n0\n5\n10\n20\n25\n30\n15\n−\n5\n−\n10\n15\n−\n−\n20\nR$\n20\n15\n10\n5\n0\n5\n10\n20\n25\n30\n15\n−\n5",
+      "images": []
+    },
+    "B": {
+      "text": "−\n10\n−\n15\n−\n20\n25\n−\n30\n−\n35\n−\n−\n40\nR$\n55\n50\n45\n40\n35\n30\n25",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q175\\B_01.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 138,
+            "y": 1227,
+            "w": 425,
+            "h": 361
+          },
+          "width": 425,
+          "height": 361
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\B_02.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 144,
+            "y": 1624,
+            "w": 419,
+            "h": 356
+          },
+          "width": 419,
+          "height": 356
+        }
+      ]
+    },
+    "C": {
+      "text": "20\n15\n10\n5\n0\n5\n10\n20\n25\n30\n15\n−\n5",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q175\\C_01.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 77,
+            "y": 2063,
+            "w": 486,
+            "h": 22
+          },
+          "width": 486,
+          "height": 22
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 175,
+    "page_span": [
+      29
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 29,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 548,
+        "h": 802
+      },
+      "options": {
+        "A": {
+          "page": 29,
+          "col": 0,
+          "x": 15,
+          "y": 1005,
+          "w": 548,
+          "h": 397
+        },
+        "B": {
+          "page": 29,
+          "col": 0,
+          "x": 15,
+          "y": 1402,
+          "w": 548,
+          "h": 410
+        },
+        "C": {
+          "page": 29,
+          "col": 0,
+          "x": 15,
+          "y": 1812,
+          "w": 548,
+          "h": 289
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 205,
+          "w": 485,
+          "h": 497
+        },
+        {
+          "role": "stem",
+          "x": 79,
+          "y": 740,
+          "w": 484,
+          "h": 451
+        },
+        {
+          "role": "B",
+          "x": 138,
+          "y": 1227,
+          "w": 425,
+          "h": 361
+        },
+        {
+          "role": "B",
+          "x": 144,
+          "y": 1624,
+          "w": 419,
+          "h": 356
+        },
+        {
+          "role": "C",
+          "x": 77,
+          "y": 2063,
+          "w": 486,
+          "h": 22
+        }
+      ]
+    },
+    "source_pages": [
+      29
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 289,
+      "h": 40
+    },
+    "option_issues_raw": [
+      "missing_options: ['D', 'E']"
+    ],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "missing_options: ['D', 'E']",
+      "incomplete_options: ['D', 'E']"
+    ]
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "question_id": "enem2020_d2_q175",
+  "stem": {
+    "text": "Um administrador resolve estudar o lucro de sua empresa e, para isso, traça o gráfico da receita e do custo de\nprodução de seus itens, em real, em função da quantidade de itens produzidos.\nR$\n55\nReceita\n50\n45\n40\nCusto\n35\n30\n25\n20\n15\n10\n5\nQuantidade de\n0\n5\n10\n15\n20\n25\n30\nitens produzidos\nO lucro é determinado pela diferença: Receita – Custo.\nO gráfico que representa o lucro dessa empresa, em função da quantidade de itens produzidos, é\nR$\nR$\n40\n55\n35\n50\n30\n45\n25\n40\n20\n35\n15\n30",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q175\\stem_01.webp",
+        "bbox": {
+          "page": 29,
+          "col": 0,
+          "x": 145,
+          "y": 363,
+          "w": 305,
+          "h": 113
+        },
+        "width": 305,
+        "height": 113
+      },
+      {
+        "path": "assets\\enem2020_d2_q175\\stem_02.webp",
+        "bbox": {
+          "page": 29,
+          "col": 0,
+          "x": 1758,
+          "y": 423,
+          "w": 162,
+          "h": 62
+        },
+        "width": 162,
+        "height": 62
+      },
+      {
+        "path": "assets\\enem2020_d2_q175\\stem_03.webp",
+        "bbox": {
+          "page": 29,
+          "col": 0,
+          "x": 1481,
+          "y": 431,
+          "w": 165,
+          "h": 54
+        },
+        "width": 165,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q175\\stem_04.webp",
+        "bbox": {
+          "page": 29,
+          "col": 0,
+          "x": 889,
+          "y": 574,
+          "w": 942,
+          "h": 693
+        },
+        "width": 942,
+        "height": 693
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q175\\A_01.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 236,
+            "y": 1459,
+            "w": 847,
+            "h": 616
+          },
+          "width": 847,
+          "height": 616
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\A_02.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 1500,
+            "y": 1480,
+            "w": 420,
+            "h": 594
+          },
+          "width": 420,
+          "height": 594
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\A_03.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 168,
+            "y": 1753,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\A_04.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 1394,
+            "y": 1753,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        }
+      ]
+    },
+    "B": {
+      "text": "B",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q175\\B_01.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 248,
+            "y": 2155,
+            "w": 848,
+            "h": 616
+          },
+          "width": 848,
+          "height": 616
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\B_02.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 1498,
+            "y": 2182,
+            "w": 422,
+            "h": 594
+          },
+          "width": 422,
+          "height": 594
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\B_03.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 168,
+            "y": 2447,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\B_04.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 1394,
+            "y": 2447,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q175\\B_05.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 168,
+            "y": 2848,
+            "w": 927,
+            "h": 608
+          },
+          "width": 927,
+          "height": 608
+        }
+      ]
+    },
+    "C": {
+      "text": "20\n15\n10\n5\n0\n5\n10\n20\n25\n30\n15\nQuantidade de\n5\n−\nitens produzidos\n25\n30\nQuantidade de\nitens produzidos\n25\n30\nQuantidade de\nitens produzidos",
+      "images": []
+    },
+    "D": {
+      "text": "10\n25\n5\n20\n0\n15\n15\n5\n10\n20\n25\n30\nQuantidade de\n5\n−\n10\nitens produzidos\n10\n−\n5\n15\n−\n0\n5\n10\n20\n15\n20\n−\n5\n−\nR$\nR$\n20\n55\n15\n50\n10\n45\n5\n40\n0\n5\n10\n20\n25\n30\n15\nQuantidade de\n35\n5\n−\nitens produzidos\n30",
+      "images": []
+    },
+    "E": {
+      "text": "10\n−\n25\n15\n−\n20\n20\n−\n15\n25\n−\n10\n30\n−\n5\n35\n−\n0\n15\n5\n10\n20\n40\n−\n5\n−\nR$\n55\n50\n45\n40\n35\n30\n25",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q175\\E_01.webp",
+          "bbox": {
+            "page": 29,
+            "col": 0,
+            "x": 1855,
+            "y": 3644,
+            "w": 65,
+            "h": 32
+          },
+          "width": 65,
+          "height": 32
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 175,
+    "page_span": [
+      29
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 29,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1893,
+        "h": 1404
+      },
+      "options": {
+        "A": {
+          "page": 29,
+          "col": 0,
+          "x": 27,
+          "y": 1760,
+          "w": 1893,
+          "h": 694
+        },
+        "B": {
+          "page": 29,
+          "col": 0,
+          "x": 27,
+          "y": 2454,
+          "w": 1893,
+          "h": 717
+        },
+        "C": {
+          "page": 29,
+          "col": 0,
+          "x": 27,
+          "y": 3171,
+          "w": 1893,
+          "h": -1411
+        },
+        "D": {
+          "page": 29,
+          "col": 0,
+          "x": 27,
+          "y": 1760,
+          "w": 1893,
+          "h": 694
+        },
+        "E": {
+          "page": 29,
+          "col": 0,
+          "x": 27,
+          "y": 2454,
+          "w": 1893,
+          "h": 1222
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 145,
+          "y": 363,
+          "w": 305,
+          "h": 113
+        },
+        {
+          "role": "stem",
+          "x": 1758,
+          "y": 423,
+          "w": 162,
+          "h": 62
+        },
+        {
+          "role": "stem",
+          "x": 1481,
+          "y": 431,
+          "w": 165,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 889,
+          "y": 574,
+          "w": 942,
+          "h": 693
+        },
+        {
+          "role": "A",
+          "x": 236,
+          "y": 1459,
+          "w": 847,
+          "h": 616
+        },
+        {
+          "role": "A",
+          "x": 1500,
+          "y": 1480,
+          "w": 420,
+          "h": 594
+        },
+        {
+          "role": "A",
+          "x": 168,
+          "y": 1753,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1394,
+          "y": 1753,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 248,
+          "y": 2155,
+          "w": 848,
+          "h": 616
+        },
+        {
+          "role": "B",
+          "x": 1498,
+          "y": 2182,
+          "w": 422,
+          "h": 594
+        },
+        {
+          "role": "B",
+          "x": 168,
+          "y": 2447,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 1394,
+          "y": 2447,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "B",
+          "x": 168,
+          "y": 2848,
+          "w": 927,
+          "h": 608
+        },
+        {
+          "role": "E",
+          "x": 1855,
+          "y": 3644,
+          "w": 65,
+          "h": 32
+        }
+      ]
+    },
+    "source_pages": [
+      29
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

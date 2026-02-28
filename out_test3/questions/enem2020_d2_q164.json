@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q164",
+  "stem": {
+    "text": "Questão 164",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "exposição a barulhos excessivos, como os que\npercebemos em geral em trânsitos intensos, casas\nnoturnas e espetáculos musicais, podem provocar\ninsônia, estresse, infarto, perda de audição, entre outras\nenfermidades. De acordo com a Organização Mundial\nda Saúde, todo e qualquer som que ultrapasse os 55\ndecibéis (unidade de intensidade do som) já pode ser\nconsiderado nocivo para a saúde. O gráfico foi elaborado\n1\nLote\na partir da medição do ruído produzido, durante um dia,\nem um canteiro de obras.\nRua\nDecibel\n2\nLote\n55\n0\nHora\n0  1  2  3  4  5  6  7  8  9 10 11 12  13  14  15  16 17  18 19 20  21  22  23 24\nDisponível em: www.revistaencontro.com.br. Acesso em: 12 ago. 2020 (adaptado).\nNesse dia, durante quantas horas o ruído esteve acima\nde 55 decibéis?\n5\nA",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q164\\A_01.webp",
+          "bbox": {
+            "page": 24,
+            "col": 1,
+            "x": 523,
+            "y": 1013,
+            "w": 975,
+            "h": 1072
+          },
+          "width": 975,
+          "height": 1072
+        }
+      ]
+    },
+    "B": {
+      "text": "8\nB",
+      "images": []
+    },
+    "C": {
+      "text": "10\nC",
+      "images": []
+    },
+    "D": {
+      "text": "11\nD",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 164,
+    "page_span": [
+      24,
+      25
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 24,
+        "col": 1,
+        "x": 523,
+        "y": 1013,
+        "w": 1037,
+        "h": 20
+      },
+      "options": {
+        "A": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 1033,
+          "w": 1037,
+          "h": 837
+        },
+        "B": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 1870,
+          "w": 1037,
+          "h": 43
+        },
+        "C": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 1913,
+          "w": 1037,
+          "h": 44
+        },
+        "D": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 1957,
+          "w": 1037,
+          "h": 43
+        },
+        "E": {
+          "page": 24,
+          "col": 1,
+          "x": 523,
+          "y": 2000,
+          "w": 1037,
+          "h": -1797
+        }
+      },
+      "images": [
+        {
+          "role": "A",
+          "x": 523,
+          "y": 1013,
+          "w": 975,
+          "h": 1072
+        }
+      ]
+    },
+    "source_pages": [
+      24,
+      25
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 1013,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q141",
+  "stem": {
+    "text": "Um hotel de 3 andares está sendo construído. Cada\nandar terá 100 quartos. Os quartos serão numerados de\n100 a 399 e cada um terá seu número afixado à porta.\nCada número será composto por peças individuais, cada\numa simbolizando um único algarismo.\nQual a quantidade mínima de peças, simbolizando o\nalgarismo 2, necessárias para identificar o número de\ntodos os quartos?\n160",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "157",
+      "images": []
+    },
+    "B": {
+      "text": "130",
+      "images": []
+    },
+    "C": {
+      "text": "120",
+      "images": []
+    },
+    "D": {
+      "text": "60",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 141,
+    "page_span": [
+      17
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 17,
+        "col": 1,
+        "x": 1384,
+        "y": 1951,
+        "w": 1345,
+        "h": 672
+      },
+      "options": {
+        "A": {
+          "page": 17,
+          "col": 1,
+          "x": 1384,
+          "y": 2623,
+          "w": 1345,
+          "h": 86
+        },
+        "B": {
+          "page": 17,
+          "col": 1,
+          "x": 1384,
+          "y": 2709,
+          "w": 1345,
+          "h": 87
+        },
+        "C": {
+          "page": 17,
+          "col": 1,
+          "x": 1384,
+          "y": 2796,
+          "w": 1345,
+          "h": 86
+        },
+        "D": {
+          "page": 17,
+          "col": 1,
+          "x": 1384,
+          "y": 2882,
+          "w": 1345,
+          "h": 86
+        },
+        "E": {
+          "page": 17,
+          "col": 1,
+          "x": 1384,
+          "y": 2968,
+          "w": 1345,
+          "h": 708
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      17
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1951,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "question_id": "enem2020_d2_q097",
+  "stem": {
+    "text": "Questão 97\nGrandes reservatórios de óleo leve de melhor\nqualidade e que produz petróleo mais fino foram\ndescobertos\nno\nlitoral\nbrasileiro\nnuma\ncamada\ndenominada pré-sal, formada há 150 milhões de anos.\nA utilização desse recurso energético acarreta para o\nambiente um desequilíbrio no ciclo do",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q097\\stem_01.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1398,
+          "y": 363,
+          "w": 1217,
+          "h": 260
+        },
+        "width": 1217,
+        "height": 260
+      },
+      {
+        "path": "assets\\enem2020_d2_q097\\stem_02.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1396,
+          "y": 713,
+          "w": 420,
+          "h": 63
+        },
+        "width": 420,
+        "height": 63
+      },
+      {
+        "path": "assets\\enem2020_d2_q097\\stem_03.webp",
+        "bbox": {
+          "page": 4,
+          "col": 1,
+          "x": 1826,
+          "y": 713,
+          "w": 735,
+          "h": 63
+        },
+        "width": 735,
+        "height": 63
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "nitrogênio,\ndevido\nà\nnitrificação\nambiental\nA\ntransformando amônia em nitrito.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q097\\A_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 889,
+            "w": 62,
+            "h": 63
+          },
+          "width": 62,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\A_02.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 2092,
+            "y": 893,
+            "w": 241,
+            "h": 64
+          },
+          "width": 241,
+          "height": 64
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\A_03.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1482,
+            "y": 894,
+            "w": 234,
+            "h": 63
+          },
+          "width": 234,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\A_04.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1776,
+            "y": 894,
+            "w": 156,
+            "h": 54
+          },
+          "width": 156,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\A_05.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1990,
+            "y": 894,
+            "w": 42,
+            "h": 54
+          },
+          "width": 42,
+          "height": 54
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\A_06.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 2391,
+            "y": 894,
+            "w": 220,
+            "h": 54
+          },
+          "width": 220,
+          "height": 54
+        }
+      ]
+    },
+    "B": {
+      "text": "nitrogênio, devido ao aumento dos compostos\nB\nnitrogenados no ambiente terrestre.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q097\\B_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 1035,
+            "w": 500,
+            "h": 68
+          },
+          "width": 500,
+          "height": 68
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\B_02.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1926,
+            "y": 1040,
+            "w": 687,
+            "h": 63
+          },
+          "width": 687,
+          "height": 63
+        }
+      ]
+    },
+    "C": {
+      "text": "carbono, devido ao aumento dos carbonatos\nC\ndissolvidos no ambiente marinho.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q097\\C_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 1181,
+            "w": 469,
+            "h": 65
+          },
+          "width": 469,
+          "height": 65
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\C_02.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1902,
+            "y": 1186,
+            "w": 711,
+            "h": 54
+          },
+          "width": 711,
+          "height": 54
+        }
+      ]
+    },
+    "D": {
+      "text": "carbono, devido à liberação das cadeias carbônicas\nD\naprisionadas abaixo dos sedimentos.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q097\\D_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 1326,
+            "w": 1213,
+            "h": 68
+          },
+          "width": 1213,
+          "height": 68
+        }
+      ]
+    },
+    "E": {
+      "text": "fósforo, devido à liberação dos fosfatos acumulados\nE\nno ambiente marinho.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q097\\E_01.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1400,
+            "y": 1472,
+            "w": 252,
+            "h": 65
+          },
+          "width": 252,
+          "height": 65
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\E_02.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 2065,
+            "y": 1476,
+            "w": 275,
+            "h": 55
+          },
+          "width": 275,
+          "height": 55
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\E_03.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 1655,
+            "y": 1477,
+            "w": 409,
+            "h": 63
+          },
+          "width": 409,
+          "height": 63
+        },
+        {
+          "path": "assets\\enem2020_d2_q097\\E_04.webp",
+          "bbox": {
+            "page": 4,
+            "col": 1,
+            "x": 2341,
+            "y": 1477,
+            "w": 272,
+            "h": 54
+          },
+          "width": 272,
+          "height": 54
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 97,
+    "page_span": [
+      4
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 4,
+        "col": 1,
+        "x": 1384,
+        "y": 356,
+        "w": 1345,
+        "h": 520
+      },
+      "options": {
+        "A": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 876,
+          "w": 1345,
+          "h": 146
+        },
+        "B": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1022,
+          "w": 1345,
+          "h": 146
+        },
+        "C": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1168,
+          "w": 1345,
+          "h": 145
+        },
+        "D": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1313,
+          "w": 1345,
+          "h": 146
+        },
+        "E": {
+          "page": 4,
+          "col": 1,
+          "x": 1384,
+          "y": 1459,
+          "w": 1345,
+          "h": 167
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1398,
+          "y": 363,
+          "w": 1217,
+          "h": 260
+        },
+        {
+          "role": "stem",
+          "x": 1396,
+          "y": 713,
+          "w": 420,
+          "h": 63
+        },
+        {
+          "role": "stem",
+          "x": 1826,
+          "y": 713,
+          "w": 735,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1400,
+          "y": 889,
+          "w": 62,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 2092,
+          "y": 893,
+          "w": 241,
+          "h": 64
+        },
+        {
+          "role": "A",
+          "x": 1482,
+          "y": 894,
+          "w": 234,
+          "h": 63
+        },
+        {
+          "role": "A",
+          "x": 1776,
+          "y": 894,
+          "w": 156,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 1990,
+          "y": 894,
+          "w": 42,
+          "h": 54
+        },
+        {
+          "role": "A",
+          "x": 2391,
+          "y": 894,
+          "w": 220,
+          "h": 54
+        },
+        {
+          "role": "B",
+          "x": 1400,
+          "y": 1035,
+          "w": 500,
+          "h": 68
+        },
+        {
+          "role": "B",
+          "x": 1926,
+          "y": 1040,
+          "w": 687,
+          "h": 63
+        },
+        {
+          "role": "C",
+          "x": 1400,
+          "y": 1181,
+          "w": 469,
+          "h": 65
+        },
+        {
+          "role": "C",
+          "x": 1902,
+          "y": 1186,
+          "w": 711,
+          "h": 54
+        },
+        {
+          "role": "D",
+          "x": 1400,
+          "y": 1326,
+          "w": 1213,
+          "h": 68
+        },
+        {
+          "role": "E",
+          "x": 1400,
+          "y": 1472,
+          "w": 252,
+          "h": 65
+        },
+        {
+          "role": "E",
+          "x": 2065,
+          "y": 1476,
+          "w": 275,
+          "h": 55
+        },
+        {
+          "role": "E",
+          "x": 1655,
+          "y": 1477,
+          "w": 409,
+          "h": 63
+        },
+        {
+          "role": "E",
+          "x": 2341,
+          "y": 1477,
+          "w": 272,
+          "h": 54
+        }
+      ]
+    },
+    "source_pages": [
+      4
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 356,
+      "w": 370,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

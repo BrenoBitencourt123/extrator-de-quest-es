@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q160",
+  "stem": {
+    "text": "Um motociclista planeja realizar uma viagem cujo\ndestino fica a 500 km de sua casa. Sua moto consome\n5 litros de gasolina para cada 100 km rodados, e o\ntanque da moto tem capacidade para 22 litros. Pelo\nmapa, observou que no trajeto da viagem o último posto\ndisponível para reabastecimento, chamado Estrela, fica a\n80 km do seu destino. Ele pretende partir com o tanque\nda moto cheio e planeja fazer somente duas paradas para\nreabastecimento, uma na ida e outra na volta, ambas no\nposto Estrela. No reabastecimento para a viagem de ida,\ndeve considerar também combustível suficiente para se\ndeslocar por 200 km no seu destino.\nA quantidade mínima de combustível, em litro, que\nesse motociclista deve reabastecer no posto Estrela na\nviagem de ida, que seja suficiente para fazer o segundo\nreabastecimento, é\n13.",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "14.",
+      "images": []
+    },
+    "B": {
+      "text": "17.",
+      "images": []
+    },
+    "C": {
+      "text": "18.",
+      "images": []
+    },
+    "D": {
+      "text": "21.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 160,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 1,
+        "x": 1384,
+        "y": 2131,
+        "w": 1345,
+        "h": 1053
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 3184,
+          "w": 1345,
+          "h": 90
+        },
+        "B": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 3274,
+          "w": 1345,
+          "h": 90
+        },
+        "C": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 3364,
+          "w": 1345,
+          "h": 90
+        },
+        "D": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 3454,
+          "w": 1345,
+          "h": 90
+        },
+        "E": {
+          "page": 23,
+          "col": 1,
+          "x": 1384,
+          "y": 3544,
+          "w": 1345,
+          "h": 132
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 2131,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

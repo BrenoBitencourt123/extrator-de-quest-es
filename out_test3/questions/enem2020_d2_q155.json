@@ -1,0 +1,180 @@
+{
+  "question_id": "enem2020_d2_q155",
+  "stem": {
+    "text": "Questão 155\nna figura.\nP\n1\nT\n1/2\n1/4\nO quadrado\nPRST\nrepete recursivamente.\n100\n1\n�\n�",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q155\\stem_01.webp",
+        "bbox": {
+          "page": 22,
+          "col": 0,
+          "x": 77,
+          "y": 205,
+          "w": 406,
+          "h": 894
+        },
+        "width": 406,
+        "height": 894
+      },
+      {
+        "path": "assets\\enem2020_d2_q155\\stem_02.webp",
+        "bbox": {
+          "page": 22,
+          "col": 0,
+          "x": 78,
+          "y": 1190,
+          "w": 405,
+          "h": 281
+        },
+        "width": 405,
+        "height": 281
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "�\n�\nA\n2\n�\n�\n99\n1\n�\n�",
+      "images": []
+    },
+    "B": {
+      "text": "��\n��\nB\n2\n97\n1\n�\n�",
+      "images": []
+    },
+    "C": {
+      "text": "�\n�\nC\n2\n�\n�\n98\n�\n1\n�\n�",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q155\\C_01.webp",
+          "bbox": {
+            "page": 22,
+            "col": 0,
+            "x": 125,
+            "y": 1503,
+            "w": 100,
+            "h": 543
+          },
+          "width": 100,
+          "height": 543
+        }
+      ]
+    },
+    "D": {
+      "text": "�\n�\nD\n2\n�\n�\n99\n�\n1\n�\n�",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 155,
+    "page_span": [
+      22
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 22,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 468,
+        "h": 1318
+      },
+      "options": {
+        "A": {
+          "page": 22,
+          "col": 0,
+          "x": 15,
+          "y": 1521,
+          "w": 468,
+          "h": 110
+        },
+        "B": {
+          "page": 22,
+          "col": 0,
+          "x": 15,
+          "y": 1631,
+          "w": 468,
+          "h": 111
+        },
+        "C": {
+          "page": 22,
+          "col": 0,
+          "x": 15,
+          "y": 1742,
+          "w": 468,
+          "h": 110
+        },
+        "D": {
+          "page": 22,
+          "col": 0,
+          "x": 15,
+          "y": 1852,
+          "w": 468,
+          "h": 110
+        },
+        "E": {
+          "page": 22,
+          "col": 0,
+          "x": 15,
+          "y": 1962,
+          "w": 468,
+          "h": -1759
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 77,
+          "y": 205,
+          "w": 406,
+          "h": 894
+        },
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 1190,
+          "w": 405,
+          "h": 281
+        },
+        {
+          "role": "C",
+          "x": 125,
+          "y": 1503,
+          "w": 100,
+          "h": 543
+        }
+      ]
+    },
+    "source_pages": [
+      22
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

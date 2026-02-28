@@ -1,0 +1,141 @@
+{
+  "question_id": "enem2020_d2_q156",
+  "stem": {
+    "text": "Questão 156\nO gerente de uma loja de cosméticos colocou à venda\ncinco diferentes tipos de perfume, tendo em estoque na\nloja as mesmas quantidades de cada um deles. O setor\nde controle de estoque encaminhou ao gerente registros\ngráficos descrevendo os preços unitários de cada\nperfume, em real, e a quantidade vendida de cada um\ndeles, em percentual, ocorrida no mês de novembro.\nPreço do perfume por unidade (R$)\nR\n200\n170\n150\n100\n80\nS\nPerfume I\nPerfume II\nPerfume III\nPerfume IV\nPerfume V\nPorcentagem da quantidade vendida de\ncada perfume\nPerfume I\n13%\nPerfume II\nPerfume V\n10%\n32%\nPerfume III\n16%\nPerfume IV\n29%\nDados a chegada do final de ano e o aumento das\nvendas, a gerência pretende aumentar a quantidade\nestocada do perfume do tipo que gerou a maior\narrecadação em espécie, em real, no mês de novembro.\nNessas condições, qual o tipo de perfume que deverá ter\nmaior reposição no estoque?\nI",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q156\\stem_01.webp",
+        "bbox": {
+          "page": 22,
+          "col": 1,
+          "x": 483,
+          "y": 204,
+          "w": 1015,
+          "h": 1897
+        },
+        "width": 1015,
+        "height": 1897
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "II",
+      "images": []
+    },
+    "B": {
+      "text": "III",
+      "images": []
+    },
+    "C": {
+      "text": "IV",
+      "images": []
+    },
+    "D": {
+      "text": "V",
+      "images": []
+    },
+    "E": {
+      "text": "",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 156,
+    "page_span": [
+      22,
+      23
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 22,
+        "col": 1,
+        "x": 483,
+        "y": 203,
+        "w": 1077,
+        "h": 1625
+      },
+      "options": {
+        "A": {
+          "page": 22,
+          "col": 1,
+          "x": 483,
+          "y": 1828,
+          "w": 1077,
+          "h": 50
+        },
+        "B": {
+          "page": 22,
+          "col": 1,
+          "x": 483,
+          "y": 1878,
+          "w": 1077,
+          "h": 50
+        },
+        "C": {
+          "page": 22,
+          "col": 1,
+          "x": 483,
+          "y": 1928,
+          "w": 1077,
+          "h": 50
+        },
+        "D": {
+          "page": 22,
+          "col": 1,
+          "x": 483,
+          "y": 1978,
+          "w": 1077,
+          "h": 50
+        },
+        "E": {
+          "page": 22,
+          "col": 1,
+          "x": 483,
+          "y": 2028,
+          "w": 1077,
+          "h": -1825
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 483,
+          "y": 204,
+          "w": 1015,
+          "h": 1897
+        }
+      ]
+    },
+    "source_pages": [
+      22,
+      23
+    ],
+    "anchor_bbox": {
+      "x": 803,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)",
+      "incomplete_options: ['E']",
+      "option_E_empty"
+    ]
+  }
+}

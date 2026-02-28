@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q158",
+  "stem": {
+    "text": "Três amigos, André, Bernardo e Carlos, moram em\num condomínio fechado de uma cidade. O quadriculado\nrepresenta a localização das ruas paralelas e\nperpendiculares, delimitando quadras de mesmo\ntamanho nesse condomínio, em que nos pontos\n,\ne\nA\nB\nC\nestão localizadas as casas de André, Bernardo e Carlos,\nrespectivamente.\nB\nC\nA\nAndré deseja deslocar-se da sua casa até a casa\nde Bernardo, sem passar pela casa de Carlos, seguindo\nao longo das ruas do condomínio, fazendo sempre\ndeslocamentos para a direita ( → ) ou para cima ( ↑ ),\nsegundo o esquema da figura.\nO número de diferentes caminhos que André poderá\nutilizar para realizar o deslocamento nas condições\npropostas é\n4.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q158\\stem_01.webp",
+        "bbox": {
+          "page": 23,
+          "col": 0,
+          "x": 482,
+          "y": 2354,
+          "w": 540,
+          "h": 448
+        },
+        "width": 540,
+        "height": 448
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "14.",
+      "images": []
+    },
+    "B": {
+      "text": "17.",
+      "images": []
+    },
+    "C": {
+      "text": "35.",
+      "images": []
+    },
+    "D": {
+      "text": "48.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 158,
+    "page_span": [
+      23
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 23,
+        "col": 0,
+        "x": 27,
+        "y": 1883,
+        "w": 1357,
+        "h": 1407
+      },
+      "options": {
+        "A": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 3290,
+          "w": 1357,
+          "h": 63
+        },
+        "B": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 3353,
+          "w": 1357,
+          "h": 63
+        },
+        "C": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 3416,
+          "w": 1357,
+          "h": 63
+        },
+        "D": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 3479,
+          "w": 1357,
+          "h": 64
+        },
+        "E": {
+          "page": 23,
+          "col": 0,
+          "x": 27,
+          "y": 3543,
+          "w": 1357,
+          "h": 133
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 482,
+          "y": 2354,
+          "w": 540,
+          "h": 448
+        }
+      ]
+    },
+    "source_pages": [
+      23
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1883,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

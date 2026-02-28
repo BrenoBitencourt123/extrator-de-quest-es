@@ -1,0 +1,115 @@
+{
+  "question_id": "enem2020_d2_q153",
+  "stem": {
+    "text": "Velocidade média\nDia da semana\nÔnibus (km/h)\nBicicleta (km/h)\nSegunda-feira\n9\n15\nTerça-feira\n20\n22\nQuarta-feira\n15\n24\nQuinta-feira\n12\n15\nSexta-feira\n10\n18\nSábado\n30\n16",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "fim de poupar tempo no deslocamento para a\nuniversidade, em quais dias o aluno deve seguir pela\nciclovia?\nÀs segundas, quintas e sextas-feiras.\nA\nÀs terças e quintas-feiras e aos sábados.",
+      "images": []
+    },
+    "B": {
+      "text": "T2\nÀs segundas, quartas e sextas-feiras.",
+      "images": []
+    },
+    "C": {
+      "text": "Às terças, quartas e sextas-feiras.",
+      "images": []
+    },
+    "D": {
+      "text": "Às terças e quartas-feiras e aos sábados.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 153,
+    "page_span": [
+      21
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 21,
+        "col": 0,
+        "x": 15,
+        "y": 1639,
+        "w": 561,
+        "h": -1083
+      },
+      "options": {
+        "A": {
+          "page": 21,
+          "col": 1,
+          "x": 576,
+          "y": 556,
+          "w": 984,
+          "h": 166
+        },
+        "B": {
+          "page": 21,
+          "col": 1,
+          "x": 576,
+          "y": 722,
+          "w": 984,
+          "h": 38
+        },
+        "C": {
+          "page": 21,
+          "col": 1,
+          "x": 576,
+          "y": 760,
+          "w": 984,
+          "h": 38
+        },
+        "D": {
+          "page": 21,
+          "col": 1,
+          "x": 576,
+          "y": 798,
+          "w": 984,
+          "h": 38
+        },
+        "E": {
+          "page": 21,
+          "col": 1,
+          "x": 576,
+          "y": 836,
+          "w": 984,
+          "h": 43
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      21
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1639,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 2 imagem(ns) não atribuída(s)"
+    ]
+  }
+}

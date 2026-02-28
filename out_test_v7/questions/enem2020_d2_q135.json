@@ -1,0 +1,110 @@
+{
+  "question_id": "enem2020_d2_q135",
+  "stem": {
+    "text": "Os diferentes tipos de café que consumimos nem\nsempre vêm da mesma espécie de planta. As duas\nespécies de café mais utilizadas são\nCoffea canephora\ne\n. A primeira é diploide (2n = 22) e a\nCoffea arabica\nsegunda é tetraploide (2n = 44). Acredita-se que a\nespécie tetraploide surgiu de um cruzamento natural\nentre\n.\ne\n.\n, ambas diploides,\nC\ncanephora\nC\neugenioides\nhá milhões de anos. De fato, as análises genéticas atuais\nnos cromossomos de\n.\ndetectam os alelos de\nC\narabica\nambas as origens.\nA alteração cromossômica que poderia explicar o\nsurgimento do café da espécie\n.\né:\nC\narabica\nDuplicação em uma das plantas parentais antes do",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "cruzamento.\nInversão durante a meiose gamética em ambas as",
+      "images": []
+    },
+    "B": {
+      "text": "plantas parentais.\nSeparação desigual na meiose gamética de uma das",
+      "images": []
+    },
+    "C": {
+      "text": "plantas parentais.\nFalha na separação durante a meiose gamética em",
+      "images": []
+    },
+    "D": {
+      "text": "ambas as plantas parentais.\nDeleções durante as primeiras mitoses zigóticas na",
+      "images": []
+    },
+    "E": {
+      "text": "planta descendente\n.\n.\nC\narabica\nMATEMÁTICA E SUAS TECNOLOGIAS\nQuestões de 136 a 180",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 135,
+    "page_span": [
+      15
+    ],
+    "column_span": [
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 15,
+        "col": 1,
+        "x": 1384,
+        "y": 1997,
+        "w": 1345,
+        "h": 910
+      },
+      "options": {
+        "A": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 2907,
+          "w": 1345,
+          "h": 141
+        },
+        "B": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3048,
+          "w": 1345,
+          "h": 141
+        },
+        "C": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3189,
+          "w": 1345,
+          "h": 141
+        },
+        "D": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3330,
+          "w": 1345,
+          "h": 141
+        },
+        "E": {
+          "page": 15,
+          "col": 1,
+          "x": 1384,
+          "y": 3471,
+          "w": 1345,
+          "h": 205
+        }
+      },
+      "images": []
+    },
+    "source_pages": [
+      15
+    ],
+    "anchor_bbox": {
+      "x": 1405,
+      "y": 1997,
+      "w": 397,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

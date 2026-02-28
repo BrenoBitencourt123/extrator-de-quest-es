@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q131",
+  "stem": {
+    "text": "Questão 131",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q131\\stem_01.webp",
+        "bbox": {
+          "page": 14,
+          "col": 0,
+          "x": 78,
+          "y": 1571,
+          "w": 514,
+          "h": 482
+        },
+        "width": 514,
+        "height": 482
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "A",
+      "images": []
+    },
+    "B": {
+      "text": "B",
+      "images": []
+    },
+    "C": {
+      "text": "C",
+      "images": []
+    },
+    "D": {
+      "text": "1−\nA +",
+      "images": []
+    },
+    "E": {
+      "text": "2",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 131,
+    "page_span": [
+      14
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 14,
+        "col": 0,
+        "x": 15,
+        "y": 1570,
+        "w": 577,
+        "h": 259
+      },
+      "options": {
+        "A": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1829,
+          "w": 577,
+          "h": 39
+        },
+        "B": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1868,
+          "w": 577,
+          "h": 39
+        },
+        "C": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1907,
+          "w": 577,
+          "h": 39
+        },
+        "D": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 1946,
+          "w": 577,
+          "h": 54
+        },
+        "E": {
+          "page": 14,
+          "col": 0,
+          "x": 15,
+          "y": 2000,
+          "w": 577,
+          "h": 101
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 78,
+          "y": 1571,
+          "w": 514,
+          "h": 482
+        }
+      ]
+    },
+    "source_pages": [
+      14
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1570,
+      "w": 289,
+      "h": 39
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

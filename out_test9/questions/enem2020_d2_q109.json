@@ -1,0 +1,253 @@
+{
+  "question_id": "enem2020_d2_q109",
+  "stem": {
+    "text": "Questão 109\nAs panelas de pressão reduzem o tempo de\ncozimento dos alimentos por elevar a temperatura de\nebulição da água. Os usuários conhecedores do utensílio\nnormalmente abaixam a intensidade do fogo em panelas\nde pressão após estas iniciarem a saída dos vapores.\nAo abaixar o fogo, reduz-se a chama, pois assim evita-se o(a)",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q109\\stem_01.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 1366,
+          "y": 1746,
+          "w": 18,
+          "h": 788
+        },
+        "width": 18,
+        "height": 788
+      },
+      {
+        "path": "assets\\enem2020_d2_q109\\stem_02.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 144,
+          "y": 1754,
+          "w": 882,
+          "h": 170
+        },
+        "width": 882,
+        "height": 170
+      },
+      {
+        "path": "assets\\enem2020_d2_q109\\stem_03.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 1009,
+          "y": 1813,
+          "w": 350,
+          "h": 120
+        },
+        "width": 350,
+        "height": 120
+      },
+      {
+        "path": "assets\\enem2020_d2_q109\\stem_04.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 384,
+          "y": 1870,
+          "w": 93,
+          "h": 54
+        },
+        "width": 93,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q109\\stem_05.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 806,
+          "y": 1870,
+          "w": 147,
+          "h": 54
+        },
+        "width": 147,
+        "height": 54
+      },
+      {
+        "path": "assets\\enem2020_d2_q109\\stem_06.webp",
+        "bbox": {
+          "page": 8,
+          "col": 0,
+          "x": 144,
+          "y": 1870,
+          "w": 1215,
+          "h": 233
+        },
+        "width": 1215,
+        "height": 233
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "aumento da pressão interna e os riscos de explosão.",
+      "images": []
+    },
+    "B": {
+      "text": "dilatação da panela e a desconexão com sua tampa.",
+      "images": []
+    },
+    "C": {
+      "text": "perda da qualidade nutritiva do alimento.",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q109\\C_01.webp",
+          "bbox": {
+            "page": 8,
+            "col": 0,
+            "x": 146,
+            "y": 2200,
+            "w": 62,
+            "h": 330
+          },
+          "width": 62,
+          "height": 330
+        }
+      ]
+    },
+    "D": {
+      "text": "deformação da borracha de vedação.",
+      "images": []
+    },
+    "E": {
+      "text": "consumo de gás desnecessário.",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 109,
+    "page_span": [
+      8
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 8,
+        "col": 0,
+        "x": 27,
+        "y": 1746,
+        "w": 1357,
+        "h": 441
+      },
+      "options": {
+        "A": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2187,
+          "w": 1357,
+          "h": 67
+        },
+        "B": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2254,
+          "w": 1357,
+          "h": 66
+        },
+        "C": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2320,
+          "w": 1357,
+          "h": 67
+        },
+        "D": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2387,
+          "w": 1357,
+          "h": 67
+        },
+        "E": {
+          "page": 8,
+          "col": 0,
+          "x": 27,
+          "y": 2454,
+          "w": 1357,
+          "h": 80
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 1366,
+          "y": 1746,
+          "w": 18,
+          "h": 788
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1754,
+          "w": 882,
+          "h": 170
+        },
+        {
+          "role": "stem",
+          "x": 1009,
+          "y": 1813,
+          "w": 350,
+          "h": 120
+        },
+        {
+          "role": "stem",
+          "x": 384,
+          "y": 1870,
+          "w": 93,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 806,
+          "y": 1870,
+          "w": 147,
+          "h": 54
+        },
+        {
+          "role": "stem",
+          "x": 144,
+          "y": 1870,
+          "w": 1215,
+          "h": 233
+        },
+        {
+          "role": "C",
+          "x": 146,
+          "y": 2200,
+          "w": 62,
+          "h": 330
+        }
+      ]
+    },
+    "source_pages": [
+      8
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 1746,
+      "w": 397,
+      "h": 70
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

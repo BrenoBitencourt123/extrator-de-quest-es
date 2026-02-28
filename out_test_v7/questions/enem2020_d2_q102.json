@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q102",
+  "stem": {
+    "text": "A obtenção de óleos vegetais, de maneira geral, passa pelas etapas descritas no quadro.\nEtapa\nSubetapa\nSeleção dos grãos\nDescascamento\nPreparação da\nmatéria-prima\nTrituração\nCozimento\nPrensagem\nExtração do\nExtração\nóleo bruto\nDestilação\nQual das subetapas do processo é realizada em função apenas da polaridade das substâncias?\nTrituração.",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q102\\stem_01.webp",
+        "bbox": {
+          "page": 6,
+          "col": 0,
+          "x": 142,
+          "y": 537,
+          "w": 1244,
+          "h": 616
+        },
+        "width": 1244,
+        "height": 616
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "Cozimento.",
+      "images": []
+    },
+    "B": {
+      "text": "Prensagem.",
+      "images": []
+    },
+    "C": {
+      "text": "Extração.",
+      "images": []
+    },
+    "D": {
+      "text": "Destilação.",
+      "images": []
+    },
+    "E": {
+      "text": "E",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 102,
+    "page_span": [
+      6
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 6,
+        "col": 0,
+        "x": 27,
+        "y": 356,
+        "w": 1359,
+        "h": 952
+      },
+      "options": {
+        "A": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1308,
+          "w": 1359,
+          "h": 87
+        },
+        "B": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1395,
+          "w": 1359,
+          "h": 88
+        },
+        "C": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1483,
+          "w": 1359,
+          "h": 87
+        },
+        "D": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1570,
+          "w": 1359,
+          "h": 88
+        },
+        "E": {
+          "page": 6,
+          "col": 0,
+          "x": 27,
+          "y": 1658,
+          "w": 1359,
+          "h": 74
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 142,
+          "y": 537,
+          "w": 1244,
+          "h": 616
+        }
+      ]
+    },
+    "source_pages": [
+      6
+    ],
+    "anchor_bbox": {
+      "x": 151,
+      "y": 356,
+      "w": 505,
+      "h": 69
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

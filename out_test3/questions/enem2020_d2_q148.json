@@ -1,0 +1,132 @@
+{
+  "question_id": "enem2020_d2_q148",
+  "stem": {
+    "text": "Questão 148\n45,2\n21,6\n13,6\nSomente estuda\nTrabalha e estuda\nSomente\ntrabalha\njovens entrevistados que trabalha é",
+    "images": [
+      {
+        "path": "assets\\enem2020_d2_q148\\stem_01.webp",
+        "bbox": {
+          "page": 20,
+          "col": 0,
+          "x": 76,
+          "y": 205,
+          "w": 482,
+          "h": 841
+        },
+        "width": 482,
+        "height": 841
+      }
+    ]
+  },
+  "options": {
+    "A": {
+      "text": "114 708.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "164 076.\nB",
+      "images": []
+    },
+    "C": {
+      "text": "213 444.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "284 592.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "291 582.\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 148,
+    "page_span": [
+      20
+    ],
+    "column_span": [
+      0
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 20,
+        "col": 0,
+        "x": 15,
+        "y": 203,
+        "w": 543,
+        "h": 636
+      },
+      "options": {
+        "A": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 839,
+          "w": 543,
+          "h": 38
+        },
+        "B": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 877,
+          "w": 543,
+          "h": 38
+        },
+        "C": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 915,
+          "w": 543,
+          "h": 38
+        },
+        "D": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 953,
+          "w": 543,
+          "h": 38
+        },
+        "E": {
+          "page": 20,
+          "col": 0,
+          "x": 15,
+          "y": 991,
+          "w": 543,
+          "h": 55
+        }
+      },
+      "images": [
+        {
+          "role": "stem",
+          "x": 76,
+          "y": 205,
+          "w": 482,
+          "h": 841
+        }
+      ]
+    },
+    "source_pages": [
+      20
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 203,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": []
+  },
+  "validation": {
+    "status": "ok",
+    "issues": []
+  }
+}

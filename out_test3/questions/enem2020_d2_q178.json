@@ -1,0 +1,137 @@
+{
+  "question_id": "enem2020_d2_q178",
+  "stem": {
+    "text": "O pneu escolhido foi",
+    "images": []
+  },
+  "options": {
+    "A": {
+      "text": "I.\nA",
+      "images": []
+    },
+    "B": {
+      "text": "II.\nB",
+      "images": [
+        {
+          "path": "assets\\enem2020_d2_q178\\B_01.webp",
+          "bbox": {
+            "page": 31,
+            "col": 1,
+            "x": 515,
+            "y": 181,
+            "w": 983,
+            "h": 265
+          },
+          "width": 983,
+          "height": 265
+        }
+      ]
+    },
+    "C": {
+      "text": "III.\nC",
+      "images": []
+    },
+    "D": {
+      "text": "IV.\nD",
+      "images": []
+    },
+    "E": {
+      "text": "V.\nE",
+      "images": []
+    }
+  },
+  "metadata": {
+    "year": 2020,
+    "exam_day": 2,
+    "question_number": 178,
+    "page_span": [
+      31
+    ],
+    "column_span": [
+      0,
+      1
+    ]
+  },
+  "debug": {
+    "bboxes": {
+      "stem": {
+        "page": 31,
+        "col": 0,
+        "x": 15,
+        "y": 1337,
+        "w": 500,
+        "h": -1098
+      },
+      "options": {
+        "A": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 239,
+          "w": 1045,
+          "h": 38
+        },
+        "B": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 277,
+          "w": 1045,
+          "h": 38
+        },
+        "C": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 315,
+          "w": 1045,
+          "h": 38
+        },
+        "D": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 353,
+          "w": 1045,
+          "h": 38
+        },
+        "E": {
+          "page": 31,
+          "col": 1,
+          "x": 515,
+          "y": 391,
+          "w": 1045,
+          "h": 55
+        }
+      },
+      "images": [
+        {
+          "role": "B",
+          "x": 515,
+          "y": 181,
+          "w": 983,
+          "h": 265
+        }
+      ]
+    },
+    "source_pages": [
+      31
+    ],
+    "anchor_bbox": {
+      "x": 86,
+      "y": 1337,
+      "w": 227,
+      "h": 40
+    },
+    "option_issues_raw": [],
+    "image_issues_raw": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  },
+  "validation": {
+    "status": "needs_review",
+    "issues": [
+      "orphan_image: 1 imagem(ns) não atribuída(s)"
+    ]
+  }
+}
